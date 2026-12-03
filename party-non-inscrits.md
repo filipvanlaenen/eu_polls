@@ -18,7 +18,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Non-Inscrits | EU | 32 | 25 | 22–27 | 21–28 | 20–29 | 19–30 |
+| Non-Inscrits | EU | 32 | 25 | 22–27 | 21–28 | 20–29 | 18–30 |
 | Прогресивна България | BG | | 7 | 7–8 | 6–8 | 6–9 | 6–9 |
 | Konfederacja Korony Polskiej | PL | | 5 | 4–6 | 3–7 | 3–7 | 0–8 |
 | Bündnis Sahra Wagenknecht | DE | | 3 | 2–5 | 2–5 | 2–5 | 1–6 |
@@ -44,9 +44,9 @@ At least one member in **7 countries** have a median of 1 seat or more:
 
 ### Probability Mass Function
 
-![Graph with seats probability mass function not yet produced](average-2026-11-30-seats-pmf-non-inscrits.png "Seats Probability Mass Function")
+![Graph with seats probability mass function not yet produced](average-2026-12-31-seats-pmf-non-inscrits.png "Seats Probability Mass Function")
 
-The following table shows the probability mass function per seat for the [poll average](average-2026-11-30.html) for Non-Inscrits.
+The following table shows the probability mass function per seat for the [poll average](average-2026-12-31.html) for Non-Inscrits.
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
@@ -56,13 +56,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 19 | 0.7% | 99.5% |  |
 | 20 | 2% | 98.8% |  |
 | 21 | 4% | 97% |  |
-| 22 | 8% | 93% |  |
-| 23 | 13% | 85% |  |
-| 24 | 18% | 72% |  |
-| 25 | 19% | 54% | Median |
-| 26 | 16% | 36% |  |
-| 27 | 11% | 20% |  |
-| 28 | 6% | 9% |  |
+| 22 | 9% | 93% |  |
+| 23 | 14% | 84% |  |
+| 24 | 18% | 70% |  |
+| 25 | 18% | 52% | Median |
+| 26 | 15% | 34% |  |
+| 27 | 10% | 19% |  |
+| 28 | 5% | 9% |  |
 | 29 | 2% | 3% |  |
 | 30 | 0.8% | 1.0% |  |
 | 31 | 0.2% | 0.2% |  |

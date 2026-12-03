@@ -18,16 +18,16 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 56 | 52–60 | 50–61 | 49–62 | 48–65 |
-| Renaissance–Mouvement démocrate–Horizons | FR | | 11 | 8–12 | 7–13 | 7–13 | 6–14 |
+| Renew Europe | EU | 77 | 56 | 52–60 | 51–62 | 50–63 | 49–65 |
+| Renaissance–Mouvement démocrate–Horizons | FR | | 11 | 9–12 | 9–13 | 8–13 | 8–14 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Freie Demokratische Partei | DE | | 4 | 3–5 | 3–6 | 2–6 | 2–6 |
+| Freie Demokratische Partei | DE | | 4 | 3–5 | 3–5 | 2–6 | 2–6 |
 | Progresívne Slovensko | SK | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Fianna Fáil | IE | | 3 | 2–3 | 1–3 | 1–3 | 1–4 |
 | Gibanje Svoboda | SI | | 3 | 3 | 3 | 2–4 | 2–4 |
 | Uniunea Salvați România | RO | | 3 | 3–5 | 2–5 | 2–5 | 2–5 |
 | Volkspartij voor Vrijheid en Democratie | NL | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
-| Freie Wähler | DE | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
+| Freie Wähler | DE | | 2 | 1–3 | 1–3 | 1–3 | 1–3 |
 | Mouvement Réformateur | BE-FRC | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Suomen Keskusta | FI | | 2 | 2 | 2 | 2 | 2–3 |
 | Продължаваме промяната | BG | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -43,17 +43,17 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Moderaterne | DK | | 1 | 1 | 1 | 1 | 0–1 |
 | NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Radikale Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
-| Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
-| Azione | IT | | 0 | 0–3 | 0–4 | 0–4 | 0–5 |
+| Venstre | DK | | 1 | 1 | 1 | 0–1 | 0–1 |
+| Azione | IT | | 0 | 0–4 | 0–4 | 0–4 | 0–5 |
 | Centar | HR | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
-| Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0 | 0–1 | 0–1 |
+| Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Fokus na bitno | HR | | 0 | 0 | 0 | 0 | 0 |
 | Hrvatska narodna stranka–liberalni demokrati | HR | | 0 | 0 | 0 | 0 | 0 |
 | Hrvatska socijalno-liberalna stranka | HR | | 0 | 0 | 0 | 0 | 0 |
 | Independents | IE | | 0 | 0 | 0 | 0 | 0 |
 | Istarski demokratski sabor | HR | | 0 | 0 | 0 | 0 | 0 |
-| Italia Viva | IT | | 0 | 0 | 0 | 0 | 0–4 |
+| Italia Viva | IT | | 0 | 0 | 0 | 0 | 0 |
 | Laisvės partija | LT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Latvijas attīstībai | LV | | 0 | 0 | 0 | 0 | 0 |
 | Liberalerna | SE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -68,34 +68,32 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 ### Probability Mass Function
 
-![Graph with seats probability mass function not yet produced](average-2026-11-30-seats-pmf-reneweurope.png "Seats Probability Mass Function")
+![Graph with seats probability mass function not yet produced](average-2026-12-31-seats-pmf-reneweurope.png "Seats Probability Mass Function")
 
-The following table shows the probability mass function per seat for the [poll average](average-2026-11-30.html) for Renew Europe.
+The following table shows the probability mass function per seat for the [poll average](average-2026-12-31.html) for Renew Europe.
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 45 | 0% | 100% |  |
-| 46 | 0.1% | 99.9% |  |
-| 47 | 0.3% | 99.8% |  |
-| 48 | 0.7% | 99.5% |  |
-| 49 | 1.5% | 98.8% |  |
-| 50 | 3% | 97% |  |
-| 51 | 4% | 95% |  |
-| 52 | 7% | 90% |  |
-| 53 | 9% | 83% |  |
-| 54 | 11% | 75% |  |
-| 55 | 12% | 64% |  |
-| 56 | 12% | 51% | Median |
-| 57 | 11% | 39% |  |
-| 58 | 9% | 28% |  |
-| 59 | 7% | 19% |  |
-| 60 | 5% | 12% |  |
-| 61 | 3% | 7% |  |
-| 62 | 2% | 4% |  |
-| 63 | 1.0% | 2% |  |
-| 64 | 0.6% | 1.1% |  |
-| 65 | 0.3% | 0.5% |  |
-| 66 | 0.1% | 0.2% |  |
+| 47 | 0.1% | 100% |  |
+| 48 | 0.3% | 99.9% |  |
+| 49 | 0.7% | 99.6% |  |
+| 50 | 2% | 98.9% |  |
+| 51 | 3% | 97% |  |
+| 52 | 5% | 94% |  |
+| 53 | 8% | 89% |  |
+| 54 | 10% | 81% |  |
+| 55 | 12% | 71% |  |
+| 56 | 13% | 59% | Median |
+| 57 | 12% | 46% |  |
+| 58 | 10% | 34% |  |
+| 59 | 8% | 23% |  |
+| 60 | 6% | 15% |  |
+| 61 | 4% | 9% |  |
+| 62 | 2% | 5% |  |
+| 63 | 1.4% | 3% |  |
+| 64 | 0.8% | 1.4% |  |
+| 65 | 0.4% | 0.6% |  |
+| 66 | 0.2% | 0.3% |  |
 | 67 | 0.1% | 0.1% |  |
 | 68 | 0% | 0% |  |
 | 69 | 0% | 0% |  |
