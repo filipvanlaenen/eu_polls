@@ -27,7 +27,6 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Nieuw-Vlaamse Alliantie | BE-VLG | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Občanská demokratická strana | CZ | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Perussuomalaiset | FI | | 3 | 3 | 3 | 2–3 | 2–3 |
-| Ελληνική Λύση | GR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Alternativ Demokratesch Reformpartei | LU | | 1 | 1 | 1 | 1 | 0–1 |
 | Danmarksdemokraterne | DK | | 1 | 1 | 1 | 1 | 1 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1–2 |
@@ -37,6 +36,7 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Nacionālā apvienība „Visu Latvijai!”–„Tēvzemei un Brīvībai/LNNK” | LV | | 1 | 1 | 1 | 1 | 1 |
 | Sloboda a Solidarita | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Εθνικό Λαϊκό Μέτωπο | CY | | 1 | 1 | 1 | 1 | 1 |
+| Ελληνική Λύση | GR | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Движение за права и свободи | BG | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Debout la France | FR | | 0 | 0 | 0 | 0 | 0 |
 | Dom i Nacionalno Okupljanje | HR | | 0 | 0 | 0 | 0 | 0 |
@@ -64,18 +64,18 @@ The following table shows the probability mass function per seat for the [poll a
 | 75 | 1.3% | 99.1% |  |
 | 76 | 3% | 98% |  |
 | 77 | 5% | 95% |  |
-| 78 | 7% | 91% | Last Result |
-| 79 | 10% | 84% |  |
-| 80 | 12% | 74% |  |
-| 81 | 13% | 62% | Median |
-| 82 | 13% | 48% |  |
-| 83 | 11% | 35% |  |
-| 84 | 9% | 24% |  |
-| 85 | 6% | 15% |  |
+| 78 | 7% | 90% | Last Result |
+| 79 | 10% | 83% |  |
+| 80 | 12% | 73% |  |
+| 81 | 13% | 61% | Median |
+| 82 | 13% | 47% |  |
+| 83 | 11% | 34% |  |
+| 84 | 9% | 23% |  |
+| 85 | 6% | 14% |  |
 | 86 | 4% | 8% |  |
 | 87 | 2% | 4% |  |
 | 88 | 1.1% | 2% |  |
-| 89 | 0.5% | 0.9% |  |
+| 89 | 0.5% | 0.8% |  |
 | 90 | 0.2% | 0.3% |  |
 | 91 | 0.1% | 0.1% |  |
 | 92 | 0% | 0% |  |

@@ -8,7 +8,7 @@ Members registered from **17 countries**:
 
 Last result: **84** seats (General Election of 26 May 2019)
 
-Current median: **95** seats (+11 seats)
+Current median: **96** seats (+12 seats)
 
 At least one member in **15 countries** have a median of 1 seat or more:
 
@@ -18,18 +18,18 @@ At least one member in **15 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Patriots for Europe | EU | 84 | 95 | 91–99 | 90–101 | 89–102 | 87–103 |
-| Rassemblement national | FR | | 31 | 28–33 | 27–34 | 27–34 | 26–35 |
-| Vox | ES | | 12 | 11–14 | 11–14 | 10–15 | 10–15 |
+| Patriots for Europe | EU | 84 | 96 | 92–100 | 90–101 | 89–102 | 87–104 |
+| Rassemblement national | FR | | 31 | 28–34 | 27–34 | 27–35 | 26–36 |
+| Vox | ES | | 12 | 11–14 | 10–14 | 10–14 | 10–15 |
 | ANO 2011 | CZ | | 9 | 8–10 | 8–10 | 8–10 | 7–10 |
 | Freiheitliche Partei Österreichs | AT | | 9 | 8–9 | 8–9 | 8–10 | 7–10 |
 | Chega | PT | | 6 | 5–7 | 5–7 | 5–7 | 4–8 |
 | Fidesz–Kereszténydemokrata Néppárt | HU | | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
-| Lega Nord | IT | | 5 | 4–6 | 4–7 | 0–7 | 0–8 |
+| Lega Nord | IT | | 5 | 4–6 | 4–7 | 3–7 | 0–8 |
 | Partij voor de Vrijheid | NL | | 5 | 5 | 5 | 4–5 | 4–6 |
 | Vlaams Belang | BE-VLG | | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
 | Ruch Narodowy | PL | | 3 | 2–4 | 2–4 | 2–4 | 2–5 |
-| Dansk Folkeparti | DK | | 2 | 2 | 2 | 2 | 2 |
+| Dansk Folkeparti | DK | | 2 | 2 | 2 | 2 | 2–3 |
 | Eesti Konservatiivne Rahvaerakond | EE | | 1 | 1 | 1 | 1 | 0–1 |
 | Latvija pirmajā vietā | LV | | 1 | 1 | 1 | 1 | 1 |
 | Nemuno aušra | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
@@ -50,28 +50,28 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 84 | 0% | 100% | Last Result |
-| 85 | 0.1% | 99.9% |  |
+| 85 | 0.1% | 100% |  |
 | 86 | 0.2% | 99.9% |  |
-| 87 | 0.4% | 99.7% |  |
-| 88 | 0.8% | 99.3% |  |
-| 89 | 2% | 98% |  |
-| 90 | 3% | 97% |  |
-| 91 | 5% | 94% |  |
-| 92 | 7% | 89% |  |
-| 93 | 9% | 83% |  |
-| 94 | 11% | 73% |  |
-| 95 | 13% | 62% | Median |
-| 96 | 13% | 49% |  |
-| 97 | 11% | 37% |  |
-| 98 | 9% | 25% |  |
-| 99 | 7% | 16% |  |
-| 100 | 4% | 10% |  |
-| 101 | 3% | 5% |  |
-| 102 | 1.4% | 3% |  |
-| 103 | 0.7% | 1.1% |  |
-| 104 | 0.3% | 0.4% |  |
-| 105 | 0.1% | 0.2% |  |
-| 106 | 0% | 0.1% |  |
+| 87 | 0.3% | 99.7% |  |
+| 88 | 0.7% | 99.4% |  |
+| 89 | 1.4% | 98.7% |  |
+| 90 | 2% | 97% |  |
+| 91 | 4% | 95% |  |
+| 92 | 6% | 91% |  |
+| 93 | 8% | 85% |  |
+| 94 | 10% | 77% |  |
+| 95 | 12% | 67% |  |
+| 96 | 12% | 55% | Median |
+| 97 | 12% | 43% |  |
+| 98 | 10% | 31% |  |
+| 99 | 8% | 21% |  |
+| 100 | 6% | 13% |  |
+| 101 | 4% | 8% |  |
+| 102 | 2% | 4% |  |
+| 103 | 1.1% | 2% |  |
+| 104 | 0.5% | 0.8% |  |
+| 105 | 0.2% | 0.3% |  |
+| 106 | 0.1% | 0.1% |  |
 | 107 | 0% | 0% |  |
 
 

@@ -19,19 +19,19 @@ At least one member in **27 countries** have a median of 1 seat or more:
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | European People’s Party | EU | 188 | 175 | 169–181 | 168–183 | 166–184 | 164–187 |
-| Partido Popular | ES | | 21 | 19–23 | 18–24 | 17–24 | 17–25 |
+| Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
 | Koalicja Obywatelska | PL | | 20 | 18–23 | 17–23 | 17–24 | 17–27 |
 | Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 14–17 | 13–17 | 13–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–15 | 13–15 | 13–16 | 13–16 |
-| Les Républicains | FR | | 13 | 9–15 | 9–16 | 9–16 | 8–17 |
-| Aliança Democrática | PT | | 6 | 4–6 | 4–7 | 4–7 | 4–7 |
+| Les Républicains | FR | | 12 | 9–15 | 9–16 | 9–16 | 8–17 |
+| Aliança Democrática | PT | | 6 | 5–6 | 4–6 | 4–7 | 4–7 |
 | Partidul Național Liberal | RO | | 6 | 5–6 | 5–7 | 5–7 | 4–7 |
-| Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 6–7 | 5–7 |
+| Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
 | Forza Italia | IT | | 5 | 4–6 | 4–6 | 3–7 | 3–7 |
 | Hrvatska demokratska zajednica | HR | | 5 | 5 | 5 | 4–5 | 4–6 |
 | Moderata samlingspartiet | SE | | 5 | 5–6 | 5–6 | 4–6 | 4–7 |
 | Starostové a nezávislí | CZ | | 5 | 4–7 | 4–7 | 4–7 | 4–7 |
-| Christlich-Soziale Union in Bayern | DE | | 4 | 3–5 | 3–5 | 3–6 | 3–6 |
+| Christlich-Soziale Union in Bayern | DE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Latvijas Reģionu Apvienība | LV | | 4 | 4 | 4 | 4 | 4 |
 | Österreichische Volkspartei | AT | | 4 | 4–5 | 4–5 | 3–5 | 3–5 |
 | Christen-Democratisch Appèl | NL | | 3 | 3 | 3 | 3–4 | 3–4 |
@@ -42,13 +42,13 @@ At least one member in **27 countries** have a median of 1 seat or more:
 | Граждани за европейско развитие на България | BG | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Christen-Democratisch en Vlaams | BE-VLG | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Chrëschtlech-Sozial Vollekspartei | LU | | 2 | 2 | 2 | 1–2 | 1–2 |
-| Det Konservative Folkeparti | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Erakond Isamaa | EE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Slovensko | SK | | 2 | 2 | 2 | 1–2 | 1–3 |
 | Tėvynės sąjunga–Lietuvos krikščionys demokratai | LT | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Δημοκρατικός Συναγερμός | CY | | 2 | 2 | 2 | 2 | 2 |
 | 50Plus | NL | | 1 | 1 | 1 | 0–2 | 0–2 |
 | Christlich-Soziale Partei | BE-DEG | | 1 | 1 | 1 | 1 | 1 |
+| Det Konservative Folkeparti | DK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Jaunā VIENOTĪBA | LV | | 1 | 1 | 1 | 1 | 1 |
 | Kresťanskodemokratické hnutie | SK | | 1 | 1 | 0–1 | 0–2 | 0–2 |
 | Kristdemokraterna | SE | | 1 | 1 | 1 | 1–2 | 0–2 |
@@ -82,36 +82,36 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 161 | 0.1% | 100% |  |
+| 161 | 0% | 100% |  |
 | 162 | 0.1% | 99.9% |  |
 | 163 | 0.2% | 99.8% |  |
 | 164 | 0.4% | 99.6% |  |
 | 165 | 0.7% | 99.2% |  |
-| 166 | 1.1% | 98% |  |
+| 166 | 1.1% | 98.6% |  |
 | 167 | 2% | 97% |  |
 | 168 | 3% | 96% |  |
-| 169 | 3% | 93% |  |
+| 169 | 4% | 93% |  |
 | 170 | 5% | 90% |  |
 | 171 | 6% | 85% |  |
 | 172 | 7% | 79% |  |
-| 173 | 8% | 73% |  |
-| 174 | 8% | 65% |  |
-| 175 | 9% | 57% | Median |
-| 176 | 9% | 48% |  |
-| 177 | 8% | 40% |  |
-| 178 | 7% | 32% |  |
-| 179 | 6% | 24% |  |
-| 180 | 5% | 18% |  |
-| 181 | 4% | 13% |  |
-| 182 | 3% | 9% |  |
-| 183 | 2% | 6% |  |
-| 184 | 1.5% | 4% |  |
-| 185 | 0.9% | 2% |  |
-| 186 | 0.6% | 1.3% |  |
-| 187 | 0.3% | 0.7% |  |
-| 188 | 0.2% | 0.4% | Last Result |
+| 173 | 8% | 72% |  |
+| 174 | 9% | 64% |  |
+| 175 | 9% | 56% | Median |
+| 176 | 9% | 47% |  |
+| 177 | 8% | 38% |  |
+| 178 | 7% | 30% |  |
+| 179 | 6% | 23% |  |
+| 180 | 5% | 17% |  |
+| 181 | 4% | 12% |  |
+| 182 | 3% | 8% |  |
+| 183 | 2% | 5% |  |
+| 184 | 1.3% | 3% |  |
+| 185 | 0.8% | 2% |  |
+| 186 | 0.5% | 1.1% |  |
+| 187 | 0.3% | 0.6% |  |
+| 188 | 0.2% | 0.3% | Last Result |
 | 189 | 0.1% | 0.2% |  |
-| 190 | 0.1% | 0.1% |  |
+| 190 | 0% | 0.1% |  |
 | 191 | 0% | 0% |  |
 
 
