@@ -41,7 +41,7 @@ At least one member in **14 countries** have a median of 1 seat or more:
 | Erakond Eestimaa Rohelised | EE | | 0 | 0 | 0 | 0 | 0 |
 | Green Party | IE | | 0 | 0 | 0 | 0 | 0 |
 | Groen | BE-VLG | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Les Écologistes – Europe Écologie Les Verts | FR | | 0 | 0 | 0 | 0 | 0–5 |
+| Les Écologistes – Europe Écologie Les Verts | FR | | 0 | 0 | 0 | 0 | 0–4 |
 | Moravané | CZ | | 0 | 0 | 0 | 0 | 0 |
 | Partia Zieloni | PL | | 0 | 0 | 0 | 0 | 0–1 |
 | Pessoas–Animais–Natureza | PT | | 0 | 0 | 0 | 0 | 0–1 |
@@ -68,14 +68,14 @@ The following table shows the probability mass function per seat for the [poll a
 | 33 | 0.1% | 100% |  |
 | 34 | 0.3% | 99.9% |  |
 | 35 | 0.9% | 99.6% |  |
-| 36 | 2% | 98.7% |  |
-| 37 | 5% | 96% |  |
-| 38 | 9% | 91% |  |
-| 39 | 13% | 83% |  |
-| 40 | 16% | 70% |  |
-| 41 | 16% | 54% | Median |
-| 42 | 15% | 38% |  |
-| 43 | 11% | 23% |  |
+| 36 | 2% | 98.8% |  |
+| 37 | 5% | 97% |  |
+| 38 | 8% | 92% |  |
+| 39 | 12% | 83% |  |
+| 40 | 16% | 71% |  |
+| 41 | 17% | 55% | Median |
+| 42 | 15% | 39% |  |
+| 43 | 11% | 24% |  |
 | 44 | 7% | 13% |  |
 | 45 | 4% | 6% |  |
 | 46 | 2% | 3% |  |

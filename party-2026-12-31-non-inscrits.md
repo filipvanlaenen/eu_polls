@@ -21,7 +21,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 | Non-Inscrits | EU | 32 | 25 | 22–27 | 21–28 | 20–29 | 18–30 |
 | Прогресивна България | BG | | 7 | 7–8 | 6–8 | 6–9 | 6–9 |
 | Konfederacja Korony Polskiej | PL | | 5 | 4–6 | 3–7 | 3–7 | 0–8 |
-| Bündnis Sahra Wagenknecht | DE | | 3 | 2–5 | 2–5 | 2–5 | 1–6 |
+| Bündnis Sahra Wagenknecht | DE | | 3 | 2–5 | 2–5 | 2–5 | 2–6 |
 | SMER–sociálna demokracia | SK | | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
 | Die PARTEI | DE | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | HLAS–sociálna demokracia | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
@@ -50,21 +50,21 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 16 | 0.1% | 100% |  |
-| 17 | 0.2% | 99.9% |  |
+| 16 | 0% | 100% |  |
+| 17 | 0.1% | 99.9% |  |
 | 18 | 0.3% | 99.8% |  |
-| 19 | 0.8% | 99.4% |  |
-| 20 | 2% | 98.7% |  |
-| 21 | 5% | 97% |  |
-| 22 | 9% | 92% |  |
-| 23 | 14% | 83% |  |
-| 24 | 18% | 69% |  |
-| 25 | 18% | 51% | Median |
-| 26 | 15% | 33% |  |
+| 19 | 0.7% | 99.5% |  |
+| 20 | 2% | 98.8% |  |
+| 21 | 4% | 97% |  |
+| 22 | 9% | 93% |  |
+| 23 | 14% | 84% |  |
+| 24 | 18% | 70% |  |
+| 25 | 18% | 52% | Median |
+| 26 | 15% | 34% |  |
 | 27 | 10% | 18% |  |
-| 28 | 5% | 9% |  |
+| 28 | 5% | 8% |  |
 | 29 | 2% | 3% |  |
-| 30 | 0.8% | 1.0% |  |
+| 30 | 0.7% | 0.9% |  |
 | 31 | 0.2% | 0.2% |  |
 | 32 | 0% | 0% | Last Result |
 
