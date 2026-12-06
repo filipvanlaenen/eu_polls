@@ -18,42 +18,42 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 55 | 51–59 | 50–61 | 49–62 | 47–64 |
-| Renaissance–Mouvement démocrate–Horizons | FR | | 10 | 8–12 | 7–13 | 7–13 | 6–14 |
+| Renew Europe | EU | 77 | 55 | 50–59 | 49–60 | 48–62 | 47–64 |
+| Renaissance–Mouvement démocrate–Horizons | FR | | 9 | 7–12 | 7–13 | 6–13 | 6–14 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Freie Demokratische Partei | DE | | 4 | 3–5 | 3–5 | 2–6 | 2–6 |
-| Progresívne Slovensko | SK | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Fianna Fáil | IE | | 3 | 2–3 | 1–3 | 1–3 | 1–4 |
-| Gibanje Svoboda | SI | | 3 | 3 | 3 | 2–4 | 2–4 |
+| Freie Demokratische Partei | DE | | 4 | 3–5 | 2–5 | 2–6 | 2–6 |
+| Fianna Fáil | IE | | 3 | 2–3 | 2–3 | 1–3 | 1–4 |
+| Gibanje Svoboda | SI | | 3 | 3 | 3 | 3–4 | 2–4 |
+| Progresívne Slovensko | SK | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Uniunea Salvați România | RO | | 3 | 3–5 | 2–5 | 2–5 | 2–5 |
-| Volkspartij voor Vrijheid en Democratie | NL | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
-| Freie Wähler | DE | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
+| Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
+| Freie Wähler | DE | | 2 | 1–2 | 1–2 | 1–3 | 1–3 |
 | Mouvement Réformateur | BE-FRC | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Suomen Keskusta | FI | | 2 | 2 | 2 | 2 | 2–3 |
-| Продължаваме промяната | BG | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
+| Suomen Keskusta | FI | | 2 | 2 | 2–3 | 2–3 | 2–3 |
+| Продължаваме промяната | BG | | 2 | 2–3 | 1–3 | 1–3 | 1–3 |
 | Anders | BE-VLG | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Centerpartiet | SE | | 1 | 1–2 | 1–2 | 0–2 | 0–2 |
+| Centerpartiet | SE | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Demokratesch Partei | LU | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1 |
 | Eesti Reformierakond | EE | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Independent Ireland | IE | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Iniciativa Liberal | PT | | 1 | 0–2 | 0–2 | 0–2 | 0–3 |
 | Les Engagés | BE-FRC | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Liberalų Sąjūdis | LT | | 1 | 1 | 1 | 1–2 | 1–2 |
 | Moderaterne | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
-| NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
 | Radikale Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
 | Venstre | DK | | 1 | 1 | 1 | 1 | 0–1 |
-| Azione | IT | | 0 | 0–4 | 0–4 | 0–4 | 0–5 |
+| Azione | IT | | 0 | 0–3 | 0–4 | 0–4 | 0–4 |
 | Centar | HR | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
 | Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0 | 0–1 | 0–1 |
 | Fokus na bitno | HR | | 0 | 0 | 0 | 0 | 0 |
 | Hrvatska narodna stranka–liberalni demokrati | HR | | 0 | 0 | 0 | 0 | 0 |
 | Hrvatska socijalno-liberalna stranka | HR | | 0 | 0 | 0 | 0 | 0 |
-| Independents | IE | | 0 | 0 | 0 | 0 | 0 |
+| Independent Ireland | IE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Independents | IE | | 0 | 0 | 0 | 0 | 0–1 |
 | Istarski demokratski sabor | HR | | 0 | 0 | 0 | 0 | 0 |
-| Italia Viva | IT | | 0 | 0 | 0 | 0 | 0 |
+| Italia Viva | IT | | 0 | 0 | 0 | 0–4 | 0–4 |
 | Laisvės partija | LT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Latvijas attīstībai | LV | | 0 | 0 | 0 | 0 | 0 |
 | Liberalerna | SE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -74,27 +74,27 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 45 | 0% | 100% |  |
-| 46 | 0.1% | 99.9% |  |
-| 47 | 0.4% | 99.8% |  |
-| 48 | 0.9% | 99.4% |  |
-| 49 | 2% | 98% |  |
-| 50 | 4% | 96% |  |
-| 51 | 6% | 93% |  |
-| 52 | 8% | 87% |  |
-| 53 | 10% | 79% |  |
-| 54 | 12% | 69% |  |
-| 55 | 12% | 57% | Median |
-| 56 | 12% | 45% |  |
-| 57 | 10% | 34% |  |
-| 58 | 8% | 24% |  |
-| 59 | 6% | 16% |  |
-| 60 | 4% | 10% |  |
-| 61 | 3% | 6% |  |
-| 62 | 2% | 3% |  |
-| 63 | 0.8% | 2% |  |
-| 64 | 0.4% | 0.8% |  |
-| 65 | 0.2% | 0.3% |  |
+| 45 | 0.1% | 100% |  |
+| 46 | 0.3% | 99.9% |  |
+| 47 | 0.7% | 99.6% |  |
+| 48 | 2% | 98.9% |  |
+| 49 | 3% | 97% |  |
+| 50 | 5% | 95% |  |
+| 51 | 7% | 90% |  |
+| 52 | 9% | 83% |  |
+| 53 | 11% | 74% |  |
+| 54 | 12% | 63% |  |
+| 55 | 12% | 51% | Median |
+| 56 | 11% | 40% |  |
+| 57 | 9% | 29% |  |
+| 58 | 7% | 20% |  |
+| 59 | 5% | 13% |  |
+| 60 | 3% | 8% |  |
+| 61 | 2% | 5% |  |
+| 62 | 1.3% | 3% |  |
+| 63 | 0.7% | 1.3% |  |
+| 64 | 0.3% | 0.6% |  |
+| 65 | 0.2% | 0.2% |  |
 | 66 | 0.1% | 0.1% |  |
 | 67 | 0% | 0% |  |
 | 68 | 0% | 0% |  |

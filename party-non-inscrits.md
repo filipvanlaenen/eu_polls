@@ -18,12 +18,12 @@ At least one member in **7 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Non-Inscrits | EU | 32 | 25 | 22–27 | 21–28 | 20–29 | 18–30 |
-| Прогресивна България | BG | | 7 | 7–8 | 6–8 | 6–9 | 6–9 |
-| Konfederacja Korony Polskiej | PL | | 5 | 4–6 | 3–7 | 3–7 | 0–8 |
-| Bündnis Sahra Wagenknecht | DE | | 3 | 2–5 | 2–5 | 2–5 | 2–6 |
+| Non-Inscrits | EU | 32 | 25 | 22–28 | 21–28 | 21–29 | 19–30 |
+| Прогресивна България | BG | | 7 | 7–8 | 7–9 | 6–9 | 6–9 |
+| Konfederacja Korony Polskiej | PL | | 5 | 3–6 | 3–6 | 3–6 | 0–7 |
+| Bündnis Sahra Wagenknecht | DE | | 3 | 2–5 | 2–5 | 2–6 | 2–6 |
 | SMER–sociálna demokracia | SK | | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
-| Die PARTEI | DE | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
+| Die PARTEI | DE | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | HLAS–sociálna demokracia | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Se Acabó La Fiesta | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Slovenska demokratska stranka | SI | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -50,22 +50,22 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 16 | 0% | 100% |  |
-| 17 | 0.1% | 99.9% |  |
+| 17 | 0.1% | 100% |  |
 | 18 | 0.3% | 99.8% |  |
-| 19 | 0.7% | 99.5% |  |
-| 20 | 2% | 98.8% |  |
-| 21 | 4% | 97% |  |
-| 22 | 9% | 93% |  |
-| 23 | 14% | 84% |  |
-| 24 | 18% | 70% |  |
-| 25 | 18% | 52% | Median |
-| 26 | 15% | 34% |  |
-| 27 | 10% | 18% |  |
-| 28 | 5% | 8% |  |
-| 29 | 2% | 3% |  |
-| 30 | 0.7% | 0.9% |  |
-| 31 | 0.2% | 0.2% |  |
-| 32 | 0% | 0% | Last Result |
+| 19 | 0.6% | 99.6% |  |
+| 20 | 1.4% | 99.0% |  |
+| 21 | 4% | 98% |  |
+| 22 | 7% | 94% |  |
+| 23 | 13% | 87% |  |
+| 24 | 17% | 74% |  |
+| 25 | 19% | 57% | Median |
+| 26 | 16% | 38% |  |
+| 27 | 11% | 22% |  |
+| 28 | 6% | 11% |  |
+| 29 | 3% | 4% |  |
+| 30 | 1.0% | 1.3% |  |
+| 31 | 0.3% | 0.3% |  |
+| 32 | 0.1% | 0.1% | Last Result |
+| 33 | 0% | 0% |  |
 
 

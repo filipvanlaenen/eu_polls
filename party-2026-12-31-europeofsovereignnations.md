@@ -18,17 +18,17 @@ At least one member in **8 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Europe of Sovereign Nations | EU | 25 | 45 | 42–48 | 41–49 | 40–50 | 39–52 |
-| Alternative für Deutschland | DE | | 26 | 24–28 | 24–29 | 23–29 | 22–29 |
-| Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–8 | 4–8 |
-| Nowa Nadzieja | PL | | 5 | 4–6 | 3–6 | 3–6 | 3–6 |
+| Europe of Sovereign Nations | EU | 25 | 45 | 42–49 | 42–50 | 41–50 | 39–52 |
+| Alternative für Deutschland | DE | | 27 | 25–28 | 24–29 | 24–29 | 22–30 |
+| Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–8 | 3–8 |
+| Nowa Nadzieja | PL | | 5 | 4–6 | 3–6 | 3–6 | 3–7 |
 | Forum voor Democratie | NL | | 2 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Mi Hazánk Mozgalom | HU | | 2 | 1–2 | 1–2 | 1–2 | 0–2 |
 | REPUBLIKA | SK | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Svoboda a přímá demokracie | CZ | | 2 | 1–2 | 1–2 | 0–2 | 0–3 |
 | Възраждане | BG | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
-| Reconquête | FR | | 0 | 0 | 0 | 0 | 0–4 |
-| Resni.ca | SI | | 0 | 0 | 0 | 0 | 0–1 |
+| Reconquête | FR | | 0 | 0 | 0 | 0–4 | 0–5 |
+| Resni.ca | SI | | 0 | 0 | 0 | 0 | 0 |
 | Tautos ir teisingumo sąjunga (centristai, tautininkai) | LT | | 0 | 0 | 0 | 0 | 0 |
 | Trikolóra hnutí občanů | CZ | | 0 | 0 | 0 | 0 | 0 |
 
@@ -53,23 +53,24 @@ The following table shows the probability mass function per seat for the [poll a
 | 35 | 0% | 100% |  |
 | 36 | 0% | 100% |  |
 | 37 | 0.1% | 100% |  |
-| 38 | 0.3% | 99.9% |  |
-| 39 | 0.7% | 99.6% |  |
-| 40 | 2% | 98.9% |  |
-| 41 | 4% | 97% |  |
-| 42 | 7% | 93% |  |
-| 43 | 11% | 86% |  |
-| 44 | 15% | 74% |  |
-| 45 | 16% | 59% | Median |
-| 46 | 15% | 43% |  |
-| 47 | 12% | 28% |  |
-| 48 | 8% | 16% |  |
-| 49 | 4% | 8% |  |
-| 50 | 2% | 3% |  |
-| 51 | 0.9% | 1.4% |  |
-| 52 | 0.3% | 0.5% |  |
-| 53 | 0.1% | 0.2% |  |
-| 54 | 0% | 0.1% |  |
-| 55 | 0% | 0% |  |
+| 38 | 0.2% | 99.9% |  |
+| 39 | 0.5% | 99.7% |  |
+| 40 | 1.2% | 99.3% |  |
+| 41 | 3% | 98% |  |
+| 42 | 6% | 95% |  |
+| 43 | 10% | 90% |  |
+| 44 | 14% | 80% |  |
+| 45 | 17% | 66% | Median |
+| 46 | 16% | 49% |  |
+| 47 | 13% | 33% |  |
+| 48 | 9% | 19% |  |
+| 49 | 5% | 10% |  |
+| 50 | 3% | 5% |  |
+| 51 | 1.3% | 2% |  |
+| 52 | 0.6% | 1.1% |  |
+| 53 | 0.3% | 0.5% |  |
+| 54 | 0.1% | 0.2% |  |
+| 55 | 0% | 0.1% |  |
+| 56 | 0% | 0% |  |
 
 

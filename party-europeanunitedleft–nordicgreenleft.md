@@ -18,29 +18,29 @@ At least one member in **12 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 64 | 60–69 | 59–70 | 58–71 | 56–73 |
-| La France insoumise | FR | | 17 | 14–20 | 14–20 | 14–21 | 13–22 |
-| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 9–14 | 8–15 |
-| Die Linke | DE | | 10 | 9–11 | 8–11 | 8–12 | 8–13 |
+| European United Left–Nordic Green Left | EU | 46 | 64 | 60–68 | 58–70 | 58–71 | 56–73 |
+| La France insoumise | FR | | 17 | 14–19 | 14–20 | 14–21 | 13–22 |
+| Movimento 5 Stelle | IT | | 11 | 10–13 | 10–13 | 9–14 | 8–15 |
+| Die Linke | DE | | 9 | 8–11 | 8–11 | 7–11 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
 | Parti du Travail de Belgique | BE-FRC | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Sinistra Italiana | IT | | 2 | 1–3 | 1–3 | 1–3 | 1–4 |
 | Social Democrats | IE | | 2 | 1–3 | 1–3 | 1–3 | 0–3 |
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
-| Vänsterpartiet | SE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Vänsterpartiet | SE | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Ανορθωτικό Κόμμα Εργαζόμενου Λαού | CY | | 2 | 2 | 2 | 2 | 2 |
 | Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1 | 1–2 | 1–2 |
 | Euskal Herria Bildu | ES | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Levica | SI | | 1 | 1 | 1 | 1 | 1 |
-| Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 0–2 | 0–2 |
+| Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
+| Partei Mensch Klima Tierschutz | DE | | 1 | 1 | 1–2 | 0–2 | 0–2 |
 | Partij van de Arbeid van België | BE-VLG | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής | GR | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Bloco de Esquerda | PT | | 0 | 0 | 0 | 0 | 0–1 |
 | Coligação Democrática Unitária | PT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Eesti Vasakliit | EE | | 0 | 0 | 0 | 0 | 0 |
 | Independents 4 Change | IE | | 0 | 0 | 0 | 0 | 0 |
-| Independents | IE | | 0 | 0 | 0–1 | 0–1 | 0–1 |
+| Independents | IE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Kommunistische Partei Österreichs | AT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Lewica Razem | PL | | 0 | 0–3 | 0–3 | 0–4 | 0–4 |
 | Parti communiste français | FR | | 0 | 0 | 0 | 0 | 0 |
@@ -48,7 +48,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Podemos | ES | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Potere al Popolo | IT | | 0 | 0 | 0 | 0 | 0 |
 | Socialistische Partij | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Solidarity–People Before Profit | IE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Solidarity–People Before Profit | IE | | 0 | 0 | 0 | 0–1 | 0–1 |
 | déi Lénk | LU | | 0 | 0 | 0 | 0 | 0 |
 | Νέα Αριστερά | GR | | 0 | 0 | 0 | 0 | 0 |
 | Συνασπισμός Ριζοσπαστικής Αριστεράς | GR | | 0 | 0 | 0–1 | 0–1 | 0–1 |
@@ -70,28 +70,28 @@ The following table shows the probability mass function per seat for the [poll a
 | 52 | 0% | 100% |  |
 | 53 | 0% | 100% |  |
 | 54 | 0.1% | 100% |  |
-| 55 | 0.2% | 99.9% |  |
-| 56 | 0.5% | 99.7% |  |
-| 57 | 1.1% | 99.2% |  |
-| 58 | 2% | 98% |  |
-| 59 | 4% | 96% |  |
-| 60 | 6% | 92% |  |
-| 61 | 8% | 86% |  |
-| 62 | 10% | 78% |  |
-| 63 | 11% | 68% |  |
-| 64 | 12% | 57% | Median |
-| 65 | 11% | 45% |  |
-| 66 | 10% | 34% |  |
-| 67 | 8% | 24% |  |
-| 68 | 6% | 17% |  |
-| 69 | 4% | 11% |  |
+| 55 | 0.3% | 99.9% |  |
+| 56 | 0.7% | 99.6% |  |
+| 57 | 1.4% | 99.0% |  |
+| 58 | 3% | 98% |  |
+| 59 | 4% | 95% |  |
+| 60 | 6% | 90% |  |
+| 61 | 9% | 84% |  |
+| 62 | 10% | 75% |  |
+| 63 | 11% | 65% |  |
+| 64 | 11% | 54% | Median |
+| 65 | 11% | 42% |  |
+| 66 | 9% | 32% |  |
+| 67 | 7% | 23% |  |
+| 68 | 6% | 15% |  |
+| 69 | 4% | 10% |  |
 | 70 | 3% | 6% |  |
-| 71 | 2% | 4% |  |
-| 72 | 1.0% | 2% |  |
-| 73 | 0.5% | 1.0% |  |
-| 74 | 0.3% | 0.5% |  |
+| 71 | 2% | 3% |  |
+| 72 | 0.9% | 2% |  |
+| 73 | 0.5% | 0.9% |  |
+| 74 | 0.2% | 0.4% |  |
 | 75 | 0.1% | 0.2% |  |
-| 76 | 0.1% | 0.1% |  |
+| 76 | 0% | 0.1% |  |
 | 77 | 0% | 0% |  |
 
 

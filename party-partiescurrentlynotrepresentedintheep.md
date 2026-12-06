@@ -25,9 +25,8 @@ At least one member in **4 countries** have a median of 1 seat or more:
 | Suverēnā vara–Apvienība Jaunlatvieši [LV] (*) | LV | | 1 | 1 | 1 | 1 | 1 |
 | Ελπίδα για την Δημοκρατία [GR] (*) | GR | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Συμμαχία Ελλήνων [GR] (*) | GR | | 1 | 1 | 0–2 | 0–2 | 0–2 |
-| Associazione Schierarsi [IT] (*) | IT | | 0 | 0 | 0 | 0 | 0 |
 | Austošā Saule Latvijai [LV] (*) | LV | | 0 | 0 | 0 | 0 | 0 |
-| Basisdemokratische Partei Deutschland [DE] (*) | DE | | 0 | 0 | 0 | 0–1 | 0–1 |
+| Basisdemokratische Partei Deutschland [DE] (*) | DE | | 0 | 0 | 0 | 0 | 0–1 |
 | DENK [NL] (*) | NL | | 0 | 0 | 0 | 0 | 0 |
 | De Nederlandse Alliantie [NL] (*) | NL | | 0 | 0 | 0 | 0 | 0 |
 | DéFI [BE-FRC] (*) | BE-FRC | | 0 | 0 | 0 | 0 | 0 |
@@ -80,11 +79,11 @@ The following table shows the probability mass function per seat for the [poll a
 | 4 | 0% | 100% |  |
 | 5 | 0.4% | 100% |  |
 | 6 | 8% | 99.6% |  |
-| 7 | 28% | 92% |  |
-| 8 | 34% | 64% | Median |
-| 9 | 21% | 30% |  |
-| 10 | 8% | 9% |  |
-| 11 | 1.5% | 2% |  |
+| 7 | 29% | 91% |  |
+| 8 | 35% | 62% | Median |
+| 9 | 20% | 27% |  |
+| 10 | 7% | 8% |  |
+| 11 | 1.1% | 1.2% |  |
 | 12 | 0.1% | 0.1% |  |
 | 13 | 0% | 0% |  |
 
