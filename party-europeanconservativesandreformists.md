@@ -18,15 +18,16 @@ At least one member in **18 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European Conservatives and Reformists | EU | 78 | 81 | 77–85 | 76–86 | 75–87 | 73–88 |
-| Fratelli d’Italia | IT | | 23 | 21–25 | 20–25 | 20–26 | 19–27 |
-| Zjednoczona Prawica | PL | | 14 | 10–16 | 10–17 | 9–17 | 8–18 |
+| European Conservatives and Reformists | EU | 78 | 81 | 77–85 | 76–86 | 75–87 | 73–89 |
+| Fratelli d’Italia | IT | | 23 | 21–25 | 20–25 | 20–26 | 19–28 |
+| Zjednoczona Prawica | PL | | 14 | 10–16 | 10–16 | 9–17 | 8–18 |
 | Alianța pentru Unirea Românilor | RO | | 13 | 12–14 | 12–14 | 12–15 | 12–15 |
 | Juiste Antwoord 2021 | NL | | 4 | 3–6 | 3–6 | 3–6 | 3–6 |
 | Sverigedemokraterna | SE | | 4 | 3–4 | 3–4 | 3–4 | 3–5 |
 | Nieuw-Vlaamse Alliantie | BE-VLG | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Občanská demokratická strana | CZ | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Perussuomalaiset | FI | | 3 | 3 | 3 | 2–3 | 2–3 |
+| Rozwój Plus | PL | | 3 | 0–4 | 0–4 | 0–4 | 0–5 |
 | Ελληνική Λύση | GR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Alternativ Demokratesch Reformpartei | LU | | 1 | 1 | 1 | 1 | 0–1 |
 | Danmarksdemokraterne | DK | | 1 | 1 | 1 | 1 | 1 |
@@ -47,7 +48,6 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Kresťanská únia | SK | | 0 | 0 | 0 | 0 | 0 |
 | Lietuvos lenkų rinkimų akcija | LT | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Partidul Oamenilor Tineri | RO | | 0 | 0 | 0 | 0 | 0 |
-| Rozwój Plus | PL | | 0 | 0–4 | 0–4 | 0–4 | 0–5 |
 | Staatkundig Gereformeerde Partij | NL | | 0 | 0 | 0 | 0 | 0–1 |
 
 ### Probability Mass Function
@@ -61,24 +61,24 @@ The following table shows the probability mass function per seat for the [poll a
 | 71 | 0% | 100% |  |
 | 72 | 0.1% | 99.9% |  |
 | 73 | 0.4% | 99.8% |  |
-| 74 | 0.8% | 99.5% |  |
+| 74 | 0.9% | 99.4% |  |
 | 75 | 2% | 98.6% |  |
 | 76 | 3% | 97% |  |
-| 77 | 5% | 94% |  |
+| 77 | 5% | 93% |  |
 | 78 | 8% | 88% | Last Result |
 | 79 | 11% | 80% |  |
-| 80 | 13% | 69% |  |
+| 80 | 12% | 69% |  |
 | 81 | 13% | 57% | Median |
-| 82 | 13% | 43% |  |
-| 83 | 11% | 30% |  |
-| 84 | 8% | 20% |  |
-| 85 | 5% | 12% |  |
-| 86 | 3% | 6% |  |
-| 87 | 2% | 3% |  |
-| 88 | 0.8% | 1.2% |  |
-| 89 | 0.3% | 0.5% |  |
-| 90 | 0.1% | 0.2% |  |
-| 91 | 0% | 0.1% |  |
+| 82 | 12% | 44% |  |
+| 83 | 11% | 31% |  |
+| 84 | 8% | 21% |  |
+| 85 | 6% | 13% |  |
+| 86 | 3% | 7% |  |
+| 87 | 2% | 4% |  |
+| 88 | 1.0% | 2% |  |
+| 89 | 0.5% | 0.8% |  |
+| 90 | 0.2% | 0.3% |  |
+| 91 | 0.1% | 0.1% |  |
 | 92 | 0% | 0% |  |
 
 

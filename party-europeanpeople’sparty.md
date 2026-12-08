@@ -8,22 +8,21 @@ Members registered from **27 countries**:
 
 Last result: **188** seats (General Election of 26 May 2019)
 
-Current median: **176** seats (-12 seats)
+Current median: **163** seats (-25 seats)
 
-At least one member in **27 countries** have a median of 1 seat or more:
+At least one member in **26 countries** have a median of 1 seat or more:
 
-> AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IE, IT, LT, LU, LV, MT, NL, PL, PT, RO, SE, SI, SK
+> AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, GR, HR, HU, IE, IT, LT, LU, LV, MT, NL, PL, PT, RO, SE, SI, SK
 
 ### Confidence Intervals
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 176 | 170–183 | 168–185 | 167–187 | 164–190 |
+| European People’s Party | EU | 188 | 163 | 158–168 | 157–170 | 156–171 | 153–173 |
 | Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
 | Koalicja Obywatelska | PL | | 20 | 18–23 | 17–23 | 17–24 | 17–27 |
-| Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 14–17 | 13–17 | 12–18 |
+| Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–15 | 13–15 | 13–16 | 13–16 |
-| Les Républicains | FR | | 12 | 10–19 | 9–20 | 9–20 | 8–21 |
 | Aliança Democrática | PT | | 6 | 5–6 | 4–6 | 4–7 | 4–7 |
 | Partidul Național Liberal | RO | | 6 | 5–6 | 5–7 | 5–7 | 4–7 |
 | Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
@@ -63,7 +62,8 @@ At least one member in **27 countries** have a median of 1 seat or more:
 | Inicjatywa Polska | PL | | 0 | 0 | 0 | 0 | 0–1 |
 | Jaunā konservatīvā partija | LV | | 0 | 0 | 0 | 0 | 0 |
 | Kristillisdemokraatit | FI | | 0 | 0 | 0 | 0 | 0 |
-| Křesťanská a demokratická unie–Československá strana lidová | CZ | | 0 | 0 | 0 | 0–1 | 0–1 |
+| Křesťanská a demokratická unie–Československá strana lidová | CZ | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Les Républicains | FR | | 0 | 0 | 0 | 0 | 0–5 |
 | Magyar Szövetség | SK | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Noi Moderati | IT | | 0 | 0 | 0 | 0 | 0 |
 | Nova Slovenija–Krščanski demokrati | SI | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -82,39 +82,43 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 161 | 0% | 100% |  |
-| 162 | 0.1% | 99.9% |  |
-| 163 | 0.2% | 99.9% |  |
-| 164 | 0.3% | 99.7% |  |
-| 165 | 0.6% | 99.4% |  |
-| 166 | 1.0% | 98.8% |  |
-| 167 | 2% | 98% |  |
-| 168 | 2% | 96% |  |
-| 169 | 3% | 94% |  |
-| 170 | 4% | 91% |  |
-| 171 | 5% | 87% |  |
-| 172 | 6% | 81% |  |
-| 173 | 7% | 75% |  |
-| 174 | 8% | 68% |  |
-| 175 | 8% | 60% |  |
-| 176 | 8% | 52% | Median |
-| 177 | 7% | 44% |  |
-| 178 | 7% | 37% |  |
-| 179 | 6% | 30% |  |
-| 180 | 5% | 24% |  |
-| 181 | 4% | 19% |  |
-| 182 | 4% | 15% |  |
-| 183 | 3% | 11% |  |
-| 184 | 2% | 8% |  |
-| 185 | 2% | 6% |  |
-| 186 | 1.3% | 4% |  |
-| 187 | 1.0% | 3% |  |
-| 188 | 0.7% | 2% | Last Result |
-| 189 | 0.4% | 1.1% |  |
-| 190 | 0.3% | 0.6% |  |
-| 191 | 0.2% | 0.4% |  |
-| 192 | 0.1% | 0.2% |  |
-| 193 | 0.1% | 0.1% |  |
-| 194 | 0% | 0% |  |
+| 151 | 0.1% | 100% |  |
+| 152 | 0.1% | 99.9% |  |
+| 153 | 0.3% | 99.8% |  |
+| 154 | 0.6% | 99.5% |  |
+| 155 | 1.0% | 98.9% |  |
+| 156 | 2% | 98% |  |
+| 157 | 3% | 96% |  |
+| 158 | 4% | 93% |  |
+| 159 | 6% | 89% |  |
+| 160 | 7% | 83% |  |
+| 161 | 9% | 76% |  |
+| 162 | 10% | 67% |  |
+| 163 | 10% | 57% | Median |
+| 164 | 10% | 46% |  |
+| 165 | 9% | 36% |  |
+| 166 | 8% | 27% |  |
+| 167 | 6% | 19% |  |
+| 168 | 5% | 13% |  |
+| 169 | 3% | 8% |  |
+| 170 | 2% | 5% |  |
+| 171 | 1.4% | 3% |  |
+| 172 | 0.8% | 2% |  |
+| 173 | 0.4% | 0.9% |  |
+| 174 | 0.2% | 0.5% |  |
+| 175 | 0.1% | 0.2% |  |
+| 176 | 0.1% | 0.1% |  |
+| 177 | 0% | 0% |  |
+| 178 | 0% | 0% |  |
+| 179 | 0% | 0% |  |
+| 180 | 0% | 0% |  |
+| 181 | 0% | 0% |  |
+| 182 | 0% | 0% |  |
+| 183 | 0% | 0% |  |
+| 184 | 0% | 0% |  |
+| 185 | 0% | 0% |  |
+| 186 | 0% | 0% |  |
+| 187 | 0% | 0% |  |
+| 188 | 0% | 0% | Last Result |
 
 

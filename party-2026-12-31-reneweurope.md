@@ -8,7 +8,7 @@ Members registered from **24 countries**:
 
 Last result: **77** seats (General Election of 26 May 2019)
 
-Current median: **55** seats (-22 seats)
+Current median: **53** seats (-24 seats)
 
 At least one member in **17 countries** have a median of 1 seat or more:
 
@@ -18,16 +18,15 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 55 | 50–59 | 49–60 | 48–62 | 47–64 |
-| Renaissance–Mouvement démocrate–Horizons | FR | | 9 | 7–12 | 7–13 | 6–13 | 6–14 |
+| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–59 | 45–61 |
+| Renaissance–Mouvement démocrate–Horizons | FR | | 8 | 7–9 | 6–10 | 6–10 | 6–10 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Freie Demokratische Partei | DE | | 4 | 3–5 | 2–5 | 2–6 | 2–6 |
+| Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
 | Fianna Fáil | IE | | 3 | 2–3 | 2–3 | 1–3 | 1–4 |
 | Gibanje Svoboda | SI | | 3 | 3 | 3 | 3–4 | 2–4 |
 | Progresívne Slovensko | SK | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Uniunea Salvați România | RO | | 3 | 3–5 | 2–5 | 2–5 | 2–5 |
 | Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Freie Wähler | DE | | 2 | 1–2 | 1–2 | 1–3 | 1–3 |
 | Mouvement Réformateur | BE-FRC | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Suomen Keskusta | FI | | 2 | 2 | 2–3 | 2–3 | 2–3 |
 | Продължаваме промяната | BG | | 2 | 2–3 | 1–3 | 1–3 | 1–3 |
@@ -36,6 +35,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Demokratesch Partei | LU | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1 |
 | Eesti Reformierakond | EE | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Freie Wähler | DE | | 1 | 1–2 | 1–2 | 1–3 | 1–3 |
 | Iniciativa Liberal | PT | | 1 | 0–2 | 0–2 | 0–2 | 0–3 |
 | Les Engagés | BE-FRC | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Liberalų Sąjūdis | LT | | 1 | 1 | 1 | 1–2 | 1–2 |
@@ -43,7 +43,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
 | Radikale Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
 | Venstre | DK | | 1 | 1 | 1 | 1 | 0–1 |
-| Azione | IT | | 0 | 0–3 | 0–4 | 0–4 | 0–4 |
+| Azione | IT | | 0 | 0–3 | 0–3 | 0–4 | 0–4 |
 | Centar | HR | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
 | Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0 | 0–1 | 0–1 |
@@ -74,28 +74,29 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 45 | 0.1% | 100% |  |
-| 46 | 0.3% | 99.9% |  |
-| 47 | 0.7% | 99.6% |  |
-| 48 | 2% | 98.9% |  |
-| 49 | 3% | 97% |  |
-| 50 | 5% | 95% |  |
-| 51 | 7% | 90% |  |
-| 52 | 9% | 83% |  |
-| 53 | 11% | 74% |  |
-| 54 | 12% | 63% |  |
-| 55 | 12% | 51% | Median |
-| 56 | 11% | 40% |  |
-| 57 | 9% | 29% |  |
-| 58 | 7% | 20% |  |
-| 59 | 5% | 13% |  |
-| 60 | 3% | 8% |  |
-| 61 | 2% | 5% |  |
-| 62 | 1.3% | 3% |  |
-| 63 | 0.7% | 1.3% |  |
-| 64 | 0.3% | 0.6% |  |
-| 65 | 0.2% | 0.2% |  |
-| 66 | 0.1% | 0.1% |  |
+| 44 | 0.1% | 100% |  |
+| 45 | 0.4% | 99.8% |  |
+| 46 | 1.0% | 99.4% |  |
+| 47 | 2% | 98% |  |
+| 48 | 4% | 96% |  |
+| 49 | 7% | 92% |  |
+| 50 | 9% | 86% |  |
+| 51 | 12% | 76% |  |
+| 52 | 13% | 65% |  |
+| 53 | 13% | 51% | Median |
+| 54 | 12% | 38% |  |
+| 55 | 9% | 26% |  |
+| 56 | 7% | 17% |  |
+| 57 | 4% | 10% |  |
+| 58 | 3% | 6% |  |
+| 59 | 2% | 3% |  |
+| 60 | 0.8% | 1.5% |  |
+| 61 | 0.4% | 0.7% |  |
+| 62 | 0.2% | 0.3% |  |
+| 63 | 0.1% | 0.1% |  |
+| 64 | 0% | 0% |  |
+| 65 | 0% | 0% |  |
+| 66 | 0% | 0% |  |
 | 67 | 0% | 0% |  |
 | 68 | 0% | 0% |  |
 | 69 | 0% | 0% |  |
