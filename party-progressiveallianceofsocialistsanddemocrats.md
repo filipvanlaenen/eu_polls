@@ -18,15 +18,15 @@ At least one member in **21 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Progressive Alliance of Socialists and Democrats | EU | 136 | 122 | 117–127 | 116–129 | 115–130 | 112–132 |
+| Progressive Alliance of Socialists and Democrats | EU | 136 | 122 | 117–127 | 116–129 | 114–130 | 112–132 |
 | Partido Socialista Obrero Español | ES | | 20 | 18–23 | 17–24 | 17–24 | 16–25 |
 | Partito Democratico | IT | | 17 | 16–19 | 15–19 | 15–20 | 14–21 |
-| Sozialdemokratische Partei Deutschlands | DE | | 14 | 12–16 | 12–16 | 11–16 | 11–17 |
+| Sozialdemokratische Partei Deutschlands | DE | | 14 | 12–16 | 12–16 | 11–16 | 11–16 |
 | Parti socialiste–Place Publique | FR | | 11 | 9–12 | 8–13 | 8–13 | 7–14 |
 | Partidul Social Democrat | RO | | 10 | 9–11 | 9–11 | 9–11 | 8–11 |
 | Partido Socialista | PT | | 7 | 6–7 | 5–8 | 5–8 | 5–8 |
 | Sveriges socialdemokratiska arbetareparti | SE | | 6 | 5–6 | 5–6 | 5–6 | 5–7 |
-| Nowa Lewica | PL | | 4 | 0–5 | 0–5 | 0–6 | 0–6 |
+| Nowa Lewica | PL | | 4 | 0–5 | 0–6 | 0–6 | 0–6 |
 | Socialdemokraterne | DK | | 4 | 3–4 | 3–4 | 3–4 | 3–5 |
 | Suomen Sosialidemokraattinen Puolue | FI | | 4 | 4 | 4 | 4 | 3–5 |
 | Parti Socialiste | BE-FRC | | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -60,29 +60,29 @@ The following table shows the probability mass function per seat for the [poll a
 | 109 | 0% | 100% |  |
 | 110 | 0.1% | 99.9% |  |
 | 111 | 0.2% | 99.8% |  |
-| 112 | 0.4% | 99.7% |  |
-| 113 | 0.6% | 99.3% |  |
-| 114 | 1.1% | 98.7% |  |
-| 115 | 2% | 98% |  |
+| 112 | 0.4% | 99.6% |  |
+| 113 | 0.7% | 99.3% |  |
+| 114 | 1.2% | 98.6% |  |
+| 115 | 2% | 97% |  |
 | 116 | 3% | 96% |  |
 | 117 | 4% | 93% |  |
-| 118 | 5% | 89% |  |
-| 119 | 7% | 84% |  |
-| 120 | 8% | 77% |  |
-| 121 | 9% | 69% |  |
-| 122 | 10% | 59% | Median |
-| 123 | 10% | 49% |  |
-| 124 | 9% | 39% |  |
-| 125 | 8% | 29% |  |
-| 126 | 7% | 21% |  |
-| 127 | 5% | 15% |  |
-| 128 | 4% | 9% |  |
-| 129 | 2% | 6% |  |
-| 130 | 2% | 3% |  |
-| 131 | 0.9% | 2% |  |
-| 132 | 0.5% | 0.9% |  |
-| 133 | 0.2% | 0.4% |  |
-| 134 | 0.1% | 0.2% |  |
+| 118 | 6% | 88% |  |
+| 119 | 7% | 83% |  |
+| 120 | 9% | 75% |  |
+| 121 | 10% | 67% |  |
+| 122 | 10% | 57% | Median |
+| 123 | 10% | 47% |  |
+| 124 | 9% | 37% |  |
+| 125 | 8% | 27% |  |
+| 126 | 6% | 19% |  |
+| 127 | 5% | 13% |  |
+| 128 | 3% | 8% |  |
+| 129 | 2% | 5% |  |
+| 130 | 1.3% | 3% |  |
+| 131 | 0.8% | 1.5% |  |
+| 132 | 0.4% | 0.7% |  |
+| 133 | 0.2% | 0.3% |  |
+| 134 | 0.1% | 0.1% |  |
 | 135 | 0% | 0.1% |  |
 | 136 | 0% | 0% | Last Result |
 
