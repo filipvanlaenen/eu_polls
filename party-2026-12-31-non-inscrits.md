@@ -22,7 +22,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 | Прогресивна България | BG | | 7 | 7–8 | 7–9 | 6–9 | 6–9 |
 | Konfederacja Korony Polskiej | PL | | 5 | 3–6 | 3–6 | 3–6 | 0–7 |
 | Bündnis Sahra Wagenknecht | DE | | 3 | 2–5 | 2–5 | 1–6 | 1–6 |
-| SMER–sociálna demokracia | SK | | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
+| SMER–sociálna demokracia | SK | | 3 | 3 | 3–4 | 3–4 | 2–4 |
 | Die PARTEI | DE | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | HLAS–sociálna demokracia | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Se Acabó La Fiesta | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
@@ -40,7 +40,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 | Stabilitātei! | LV | | 0 | 0 | 0 | 0 | 0 |
 | Strana svobodných občanů | CZ | | 0 | 0 | 0 | 0 | 0 |
 | Άμεσης Δημοκρατίας | CY | | 0 | 0 | 0 | 0 | 0 |
-| Δημοκρατικό Πατριωτικό Κίνημα ΝΙΚΗ | GR | | 0 | 0 | 0 | 0 | 0–1 |
+| Δημοκρατικό Πατριωτικό Κίνημα ΝΙΚΗ | GR | | 0 | 0 | 0 | 0 | 0 |
 
 ### Probability Mass Function
 
@@ -50,17 +50,18 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 17 | 0.1% | 100% |  |
+| 16 | 0% | 100% |  |
+| 17 | 0.1% | 99.9% |  |
 | 18 | 0.3% | 99.8% |  |
 | 19 | 0.7% | 99.5% |  |
-| 20 | 2% | 98.8% |  |
+| 20 | 2% | 98.7% |  |
 | 21 | 5% | 97% |  |
-| 22 | 9% | 92% |  |
-| 23 | 15% | 83% |  |
-| 24 | 18% | 68% | Median |
-| 25 | 18% | 50% |  |
-| 26 | 14% | 32% |  |
-| 27 | 10% | 18% |  |
+| 22 | 10% | 92% |  |
+| 23 | 15% | 82% |  |
+| 24 | 18% | 67% | Median |
+| 25 | 18% | 49% |  |
+| 26 | 14% | 31% |  |
+| 27 | 9% | 17% |  |
 | 28 | 5% | 8% |  |
 | 29 | 2% | 3% |  |
 | 30 | 0.7% | 0.9% |  |

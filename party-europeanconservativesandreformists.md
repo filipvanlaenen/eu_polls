@@ -28,12 +28,12 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Občanská demokratická strana | CZ | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Perussuomalaiset | FI | | 3 | 3 | 3 | 2–3 | 2–3 |
 | Rozwój Plus | PL | | 3 | 0–4 | 0–4 | 0–4 | 0–5 |
+| Most nezavisnih lista | HR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Ελληνική Λύση | GR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Alternativ Demokratesch Reformpartei | LU | | 1 | 1 | 1 | 1 | 0–1 |
-| Danmarksdemokraterne | DK | | 1 | 1 | 1 | 1 | 1 |
+| Danmarksdemokraterne | DK | | 1 | 1 | 1 | 1 | 0–1 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1–2 |
 | Lietuvos valstiečių ir žaliųjų sąjunga | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Most nezavisnih lista | HR | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Nacionalinis Susivienijimas | LT | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Nacionālā apvienība „Visu Latvijai!”–„Tēvzemei un Brīvībai/LNNK” | LV | | 1 | 1 | 1 | 1 | 1 |
 | Sloboda a Solidarita | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
@@ -60,22 +60,22 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 71 | 0% | 100% |  |
 | 72 | 0.1% | 99.9% |  |
-| 73 | 0.4% | 99.8% |  |
+| 73 | 0.3% | 99.8% |  |
 | 74 | 0.8% | 99.5% |  |
-| 75 | 2% | 98.6% |  |
+| 75 | 2% | 98.7% |  |
 | 76 | 3% | 97% |  |
 | 77 | 5% | 94% |  |
-| 78 | 8% | 88% | Last Result |
-| 79 | 10% | 80% |  |
-| 80 | 12% | 70% |  |
+| 78 | 8% | 89% | Last Result |
+| 79 | 10% | 81% |  |
+| 80 | 12% | 71% |  |
 | 81 | 13% | 58% | Median |
-| 82 | 12% | 45% |  |
-| 83 | 11% | 32% |  |
+| 82 | 13% | 45% |  |
+| 83 | 11% | 33% |  |
 | 84 | 8% | 22% |  |
 | 85 | 6% | 14% |  |
 | 86 | 4% | 8% |  |
 | 87 | 2% | 4% |  |
-| 88 | 1.2% | 2% |  |
+| 88 | 1.1% | 2% |  |
 | 89 | 0.6% | 1.0% |  |
 | 90 | 0.3% | 0.4% |  |
 | 91 | 0.1% | 0.2% |  |

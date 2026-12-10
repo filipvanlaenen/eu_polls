@@ -8,7 +8,7 @@ Members registered from **24 countries**:
 
 Last result: **77** seats (General Election of 26 May 2019)
 
-Current median: **53** seats (-24 seats)
+Current median: **54** seats (-23 seats)
 
 At least one member in **17 countries** have a median of 1 seat or more:
 
@@ -18,11 +18,11 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 53 | 49–58 | 48–59 | 48–60 | 46–62 |
-| Renaissance–Mouvement démocrate–Horizons | FR | | 9 | 7–11 | 7–12 | 6–13 | 6–14 |
+| Renew Europe | EU | 77 | 54 | 50–59 | 49–60 | 48–61 | 46–63 |
+| Renaissance–Mouvement démocrate–Horizons | FR | | 9 | 7–13 | 7–13 | 6–13 | 6–15 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
-| Fianna Fáil | IE | | 3 | 2–3 | 2–3 | 1–3 | 1–4 |
+| Fianna Fáil | IE | | 3 | 2–3 | 2–3 | 1–4 | 1–4 |
 | Gibanje Svoboda | SI | | 3 | 3 | 3 | 3–4 | 2–4 |
 | Progresívne Slovensko | SK | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Uniunea Salvați România | RO | | 3 | 3–5 | 2–5 | 2–5 | 2–5 |
@@ -39,11 +39,11 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Iniciativa Liberal | PT | | 1 | 0–2 | 0–2 | 0–2 | 0–3 |
 | Les Engagés | BE-FRC | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Liberalų Sąjūdis | LT | | 1 | 1 | 1 | 1–2 | 1–2 |
-| Moderaterne | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
+| Moderaterne | DK | | 1 | 1 | 1 | 1 | 0–1 |
 | NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
-| Radikale Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
+| Radikale Venstre | DK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Venstre | DK | | 1 | 1 | 1 | 1 | 0–1 |
-| Azione | IT | | 0 | 0–3 | 0–3 | 0–4 | 0–4 |
+| Azione | IT | | 0 | 0–3 | 0–4 | 0–4 | 0–4 |
 | Centar | HR | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
 | Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0 | 0–1 | 0–1 |
@@ -76,27 +76,27 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 44 | 0.1% | 100% |  |
 | 45 | 0.2% | 99.9% |  |
-| 46 | 0.6% | 99.7% |  |
-| 47 | 1.4% | 99.1% |  |
-| 48 | 3% | 98% |  |
-| 49 | 5% | 95% |  |
-| 50 | 7% | 90% |  |
-| 51 | 10% | 82% |  |
-| 52 | 12% | 72% |  |
-| 53 | 13% | 60% | Median |
-| 54 | 12% | 48% |  |
-| 55 | 11% | 36% |  |
-| 56 | 8% | 25% |  |
-| 57 | 6% | 17% |  |
-| 58 | 4% | 11% |  |
-| 59 | 3% | 6% |  |
-| 60 | 2% | 4% |  |
-| 61 | 0.9% | 2% |  |
-| 62 | 0.5% | 0.9% |  |
-| 63 | 0.2% | 0.4% |  |
-| 64 | 0.1% | 0.2% |  |
-| 65 | 0.1% | 0.1% |  |
-| 66 | 0% | 0% |  |
+| 46 | 0.5% | 99.7% |  |
+| 47 | 1.2% | 99.2% |  |
+| 48 | 2% | 98% |  |
+| 49 | 4% | 96% |  |
+| 50 | 6% | 91% |  |
+| 51 | 9% | 85% |  |
+| 52 | 10% | 76% |  |
+| 53 | 11% | 66% |  |
+| 54 | 11% | 55% | Median |
+| 55 | 11% | 43% |  |
+| 56 | 9% | 32% |  |
+| 57 | 7% | 23% |  |
+| 58 | 6% | 16% |  |
+| 59 | 4% | 10% |  |
+| 60 | 3% | 6% |  |
+| 61 | 2% | 4% |  |
+| 62 | 0.9% | 2% |  |
+| 63 | 0.5% | 1.0% |  |
+| 64 | 0.3% | 0.5% |  |
+| 65 | 0.1% | 0.2% |  |
+| 66 | 0.1% | 0.1% |  |
 | 67 | 0% | 0% |  |
 | 68 | 0% | 0% |  |
 | 69 | 0% | 0% |  |

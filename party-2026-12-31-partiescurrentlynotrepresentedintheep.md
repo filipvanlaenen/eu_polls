@@ -8,7 +8,7 @@ Members registered from **17 countries**:
 
 Last result: **1** seats (General Election of 26 May 2019)
 
-Current median: **19** seats (+18 seats)
+Current median: **18** seats (+17 seats)
 
 At least one member in **5 countries** have a median of 1 seat or more:
 
@@ -18,13 +18,13 @@ At least one member in **5 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Parties currently not represented in the EP | EU | 1 | 19 | 17–23 | 16–24 | 16–25 | 15–27 |
-| Nouvelle Énergie [FR] (*) | FR | | 11 | 10–15 | 9–17 | 9–17 | 8–18 |
+| Parties currently not represented in the EP | EU | 1 | 18 | 13–23 | 10–24 | 8–25 | 6–26 |
+| Nouvelle Énergie [FR] (*) | FR | | 11 | 5–15 | 0–16 | 0–17 | 0–17 |
 | Ελληνική Αριστερή Συμπαράταξη [GR] (*) | GR | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Adelante Andalucía [ES] (*) | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Aontú [IE] (*) | IE | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Suverēnā vara–Apvienība Jaunlatvieši [LV] (*) | LV | | 1 | 1 | 1 | 1 | 1 |
-| Ελπίδα για την Δημοκρατία [GR] (*) | GR | | 1 | 1 | 1 | 0–1 | 0–1 |
+| Ελπίδα για την Δημοκρατία [GR] (*) | GR | | 1 | 1 | 0–1 | 0–1 | 0–1 |
 | Συμμαχία Ελλήνων [GR] (*) | GR | | 1 | 1 | 0–2 | 0–2 | 0–2 |
 | Austošā Saule Latvijai [LV] (*) | LV | | 0 | 0 | 0 | 0 | 0 |
 | Basisdemokratische Partei Deutschland [DE] (*) | DE | | 0 | 0 | 0–1 | 0–1 | 0–1 |
@@ -79,28 +79,28 @@ The following table shows the probability mass function per seat for the [poll a
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
-| 6 | 0% | 100% |  |
-| 7 | 0% | 100% |  |
-| 8 | 0% | 100% |  |
-| 9 | 0% | 100% |  |
-| 10 | 0% | 100% |  |
-| 11 | 0% | 100% |  |
-| 12 | 0% | 100% |  |
-| 13 | 0% | 100% |  |
-| 14 | 0.2% | 100% |  |
-| 15 | 1.3% | 99.8% |  |
-| 16 | 5% | 98% |  |
-| 17 | 12% | 94% |  |
-| 18 | 17% | 82% |  |
-| 19 | 17% | 65% | Median |
-| 20 | 15% | 48% |  |
-| 21 | 11% | 33% |  |
-| 22 | 8% | 22% |  |
-| 23 | 5% | 14% |  |
-| 24 | 4% | 9% |  |
-| 25 | 3% | 5% |  |
-| 26 | 1.4% | 2% |  |
-| 27 | 0.5% | 0.6% |  |
+| 6 | 0.5% | 100% |  |
+| 7 | 2% | 99.5% |  |
+| 8 | 2% | 98% |  |
+| 9 | 1.0% | 96% |  |
+| 10 | 0.5% | 95% |  |
+| 11 | 1.1% | 95% |  |
+| 12 | 3% | 94% |  |
+| 13 | 4% | 91% |  |
+| 14 | 4% | 87% |  |
+| 15 | 4% | 82% |  |
+| 16 | 6% | 78% |  |
+| 17 | 10% | 72% |  |
+| 18 | 13% | 62% | Median |
+| 19 | 13% | 48% |  |
+| 20 | 11% | 36% |  |
+| 21 | 8% | 25% |  |
+| 22 | 6% | 16% |  |
+| 23 | 4% | 11% |  |
+| 24 | 3% | 7% |  |
+| 25 | 2% | 4% |  |
+| 26 | 1.0% | 1.5% |  |
+| 27 | 0.4% | 0.5% |  |
 | 28 | 0.1% | 0.1% |  |
 | 29 | 0% | 0% |  |
 
