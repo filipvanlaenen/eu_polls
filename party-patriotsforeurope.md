@@ -8,7 +8,7 @@ Members registered from **17 countries**:
 
 Last result: **84** seats (General Election of 26 May 2019)
 
-Current median: **97** seats (+13 seats)
+Current median: **96** seats (+12 seats)
 
 At least one member in **15 countries** have a median of 1 seat or more:
 
@@ -18,7 +18,7 @@ At least one member in **15 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Patriots for Europe | EU | 84 | 97 | 93–101 | 91–102 | 91–103 | 89–105 |
+| Patriots for Europe | EU | 84 | 96 | 93–101 | 91–102 | 90–103 | 88–105 |
 | Rassemblement national | FR | | 31 | 29–34 | 29–35 | 28–35 | 27–36 |
 | Vox | ES | | 12 | 11–14 | 10–14 | 10–14 | 10–15 |
 | ANO 2011 | CZ | | 9 | 8–10 | 8–10 | 8–10 | 7–10 |
@@ -54,15 +54,15 @@ The following table shows the probability mass function per seat for the [poll a
 | 86 | 0.1% | 100% |  |
 | 87 | 0.1% | 99.9% |  |
 | 88 | 0.3% | 99.8% |  |
-| 89 | 0.6% | 99.5% |  |
-| 90 | 1.3% | 98.9% |  |
-| 91 | 3% | 98% |  |
-| 92 | 4% | 95% |  |
+| 89 | 0.7% | 99.5% |  |
+| 90 | 1.4% | 98.8% |  |
+| 91 | 3% | 97% |  |
+| 92 | 5% | 95% |  |
 | 93 | 7% | 90% |  |
-| 94 | 9% | 84% |  |
+| 94 | 9% | 83% |  |
 | 95 | 11% | 74% |  |
-| 96 | 12% | 63% |  |
-| 97 | 12% | 50% | Median |
+| 96 | 12% | 62% | Median |
+| 97 | 12% | 50% |  |
 | 98 | 11% | 38% |  |
 | 99 | 9% | 27% |  |
 | 100 | 7% | 18% |  |
@@ -70,8 +70,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 102 | 3% | 6% |  |
 | 103 | 2% | 3% |  |
 | 104 | 0.9% | 2% |  |
-| 105 | 0.4% | 0.7% |  |
-| 106 | 0.2% | 0.3% |  |
+| 105 | 0.4% | 0.6% |  |
+| 106 | 0.2% | 0.2% |  |
 | 107 | 0.1% | 0.1% |  |
 | 108 | 0% | 0% |  |
 

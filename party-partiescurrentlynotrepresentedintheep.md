@@ -18,7 +18,7 @@ At least one member in **5 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Parties currently not represented in the EP | EU | 1 | 18 | 13–23 | 10–24 | 8–25 | 6–26 |
+| Parties currently not represented in the EP | EU | 1 | 18 | 12–23 | 9–24 | 7–25 | 6–26 |
 | Nouvelle Énergie [FR] (*) | FR | | 11 | 5–15 | 0–16 | 0–17 | 0–17 |
 | Ελληνική Αριστερή Συμπαράταξη [GR] (*) | GR | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Adelante Andalucía [ES] (*) | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
@@ -79,15 +79,15 @@ The following table shows the probability mass function per seat for the [poll a
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
-| 6 | 0.5% | 100% |  |
-| 7 | 2% | 99.5% |  |
-| 8 | 2% | 98% |  |
-| 9 | 1.0% | 96% |  |
-| 10 | 0.5% | 95% |  |
-| 11 | 1.1% | 95% |  |
-| 12 | 3% | 94% |  |
-| 13 | 4% | 91% |  |
-| 14 | 4% | 87% |  |
+| 6 | 0.6% | 100% |  |
+| 7 | 2% | 99.3% |  |
+| 8 | 2% | 97% |  |
+| 9 | 1.3% | 95% |  |
+| 10 | 0.6% | 94% |  |
+| 11 | 0.9% | 93% |  |
+| 12 | 2% | 92% |  |
+| 13 | 4% | 90% |  |
+| 14 | 4% | 86% |  |
 | 15 | 4% | 82% |  |
 | 16 | 6% | 78% |  |
 | 17 | 10% | 72% |  |
@@ -99,7 +99,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 23 | 4% | 11% |  |
 | 24 | 3% | 7% |  |
 | 25 | 2% | 4% |  |
-| 26 | 1.0% | 1.5% |  |
+| 26 | 1.0% | 2% |  |
 | 27 | 0.4% | 0.5% |  |
 | 28 | 0.1% | 0.1% |  |
 | 29 | 0% | 0% |  |

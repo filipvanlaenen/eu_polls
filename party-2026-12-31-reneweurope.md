@@ -18,7 +18,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 54 | 50–59 | 49–60 | 48–61 | 46–63 |
+| Renew Europe | EU | 77 | 54 | 50–58 | 49–60 | 48–61 | 46–63 |
 | Renaissance–Mouvement démocrate–Horizons | FR | | 9 | 7–13 | 7–13 | 6–13 | 6–15 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
@@ -84,16 +84,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 51 | 9% | 85% |  |
 | 52 | 10% | 76% |  |
 | 53 | 11% | 66% |  |
-| 54 | 11% | 55% | Median |
+| 54 | 12% | 54% | Median |
 | 55 | 11% | 43% |  |
 | 56 | 9% | 32% |  |
 | 57 | 7% | 23% |  |
 | 58 | 6% | 16% |  |
 | 59 | 4% | 10% |  |
 | 60 | 3% | 6% |  |
-| 61 | 2% | 4% |  |
+| 61 | 2% | 3% |  |
 | 62 | 0.9% | 2% |  |
-| 63 | 0.5% | 1.0% |  |
+| 63 | 0.5% | 0.9% |  |
 | 64 | 0.3% | 0.5% |  |
 | 65 | 0.1% | 0.2% |  |
 | 66 | 0.1% | 0.1% |  |

@@ -22,7 +22,7 @@ At least one member in **21 countries** have a median of 1 seat or more:
 | Partido Socialista Obrero Español | ES | | 20 | 18–23 | 17–24 | 17–24 | 16–25 |
 | Partito Democratico | IT | | 17 | 16–19 | 15–19 | 15–20 | 14–21 |
 | Sozialdemokratische Partei Deutschlands | DE | | 14 | 12–16 | 12–16 | 11–16 | 11–16 |
-| Parti socialiste–Place Publique | FR | | 11 | 9–12 | 8–13 | 8–13 | 7–14 |
+| Parti socialiste–Place Publique | FR | | 11 | 9–13 | 8–13 | 8–14 | 7–14 |
 | Partidul Social Democrat | RO | | 10 | 9–11 | 9–11 | 9–11 | 8–11 |
 | Partido Socialista | PT | | 7 | 6–7 | 5–8 | 5–8 | 5–8 |
 | Sveriges socialdemokratiska arbetareparti | SE | | 6 | 5–6 | 5–6 | 5–6 | 5–7 |
@@ -68,22 +68,22 @@ The following table shows the probability mass function per seat for the [poll a
 | 117 | 4% | 93% |  |
 | 118 | 5% | 89% |  |
 | 119 | 7% | 83% |  |
-| 120 | 8% | 76% |  |
+| 120 | 8% | 77% |  |
 | 121 | 9% | 68% |  |
 | 122 | 10% | 59% | Median |
 | 123 | 10% | 49% |  |
 | 124 | 9% | 39% |  |
-| 125 | 8% | 29% |  |
+| 125 | 8% | 30% |  |
 | 126 | 7% | 21% |  |
 | 127 | 5% | 15% |  |
-| 128 | 4% | 9% |  |
+| 128 | 4% | 10% |  |
 | 129 | 2% | 6% |  |
 | 130 | 2% | 3% |  |
 | 131 | 0.9% | 2% |  |
-| 132 | 0.5% | 0.9% |  |
-| 133 | 0.2% | 0.4% |  |
+| 132 | 0.5% | 1.0% |  |
+| 133 | 0.3% | 0.5% |  |
 | 134 | 0.1% | 0.2% |  |
-| 135 | 0% | 0.1% |  |
+| 135 | 0.1% | 0.1% |  |
 | 136 | 0% | 0% | Last Result |
 
 

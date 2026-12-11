@@ -18,7 +18,7 @@ At least one member in **18 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European Conservatives and Reformists | EU | 78 | 81 | 77–85 | 76–86 | 75–87 | 73–89 |
+| European Conservatives and Reformists | EU | 78 | 81 | 77–85 | 76–86 | 75–87 | 74–89 |
 | Fratelli d’Italia | IT | | 23 | 21–25 | 20–25 | 20–26 | 19–28 |
 | Zjednoczona Prawica | PL | | 14 | 10–16 | 10–17 | 9–17 | 8–18 |
 | Alianța pentru Unirea Românilor | RO | | 13 | 12–14 | 12–14 | 12–15 | 12–15 |
@@ -62,22 +62,22 @@ The following table shows the probability mass function per seat for the [poll a
 | 72 | 0.1% | 99.9% |  |
 | 73 | 0.3% | 99.8% |  |
 | 74 | 0.8% | 99.5% |  |
-| 75 | 2% | 98.7% |  |
+| 75 | 2% | 98.8% |  |
 | 76 | 3% | 97% |  |
 | 77 | 5% | 94% |  |
 | 78 | 8% | 89% | Last Result |
 | 79 | 10% | 81% |  |
 | 80 | 12% | 71% |  |
-| 81 | 13% | 58% | Median |
-| 82 | 13% | 45% |  |
+| 81 | 13% | 59% | Median |
+| 82 | 13% | 46% |  |
 | 83 | 11% | 33% |  |
-| 84 | 8% | 22% |  |
+| 84 | 8% | 23% |  |
 | 85 | 6% | 14% |  |
 | 86 | 4% | 8% |  |
 | 87 | 2% | 4% |  |
-| 88 | 1.1% | 2% |  |
+| 88 | 1.2% | 2% |  |
 | 89 | 0.6% | 1.0% |  |
-| 90 | 0.3% | 0.4% |  |
+| 90 | 0.3% | 0.5% |  |
 | 91 | 0.1% | 0.2% |  |
 | 92 | 0% | 0.1% |  |
 | 93 | 0% | 0% |  |
