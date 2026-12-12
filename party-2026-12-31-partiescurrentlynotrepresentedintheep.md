@@ -18,14 +18,14 @@ At least one member in **5 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Parties currently not represented in the EP | EU | 1 | 18 | 12–23 | 9–24 | 7–25 | 6–26 |
+| Parties currently not represented in the EP | EU | 1 | 18 | 13–23 | 9–24 | 7–25 | 6–26 |
 | Nouvelle Énergie [FR] (*) | FR | | 11 | 5–15 | 0–16 | 0–17 | 0–17 |
 | Ελληνική Αριστερή Συμπαράταξη [GR] (*) | GR | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Adelante Andalucía [ES] (*) | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Aontú [IE] (*) | IE | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Suverēnā vara–Apvienība Jaunlatvieši [LV] (*) | LV | | 1 | 1 | 1 | 1 | 1 |
 | Ελπίδα για την Δημοκρατία [GR] (*) | GR | | 1 | 1 | 0–1 | 0–1 | 0–1 |
-| Συμμαχία Ελλήνων [GR] (*) | GR | | 1 | 1 | 0–2 | 0–2 | 0–2 |
+| Συμμαχία Ελλήνων [GR] (*) | GR | | 1 | 0–1 | 0–2 | 0–2 | 0–2 |
 | Austošā Saule Latvijai [LV] (*) | LV | | 0 | 0 | 0 | 0 | 0 |
 | Basisdemokratische Partei Deutschland [DE] (*) | DE | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | DENK [NL] (*) | NL | | 0 | 0 | 0 | 0 | 0 |
@@ -80,7 +80,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
 | 6 | 0.6% | 100% |  |
-| 7 | 2% | 99.3% |  |
+| 7 | 2% | 99.4% |  |
 | 8 | 2% | 97% |  |
 | 9 | 1.3% | 95% |  |
 | 10 | 0.6% | 94% |  |
@@ -92,14 +92,14 @@ The following table shows the probability mass function per seat for the [poll a
 | 16 | 6% | 78% |  |
 | 17 | 10% | 72% |  |
 | 18 | 13% | 62% | Median |
-| 19 | 13% | 48% |  |
+| 19 | 13% | 49% |  |
 | 20 | 11% | 36% |  |
 | 21 | 8% | 25% |  |
 | 22 | 6% | 16% |  |
 | 23 | 4% | 11% |  |
 | 24 | 3% | 7% |  |
 | 25 | 2% | 4% |  |
-| 26 | 1.0% | 2% |  |
+| 26 | 1.1% | 2% |  |
 | 27 | 0.4% | 0.5% |  |
 | 28 | 0.1% | 0.1% |  |
 | 29 | 0% | 0% |  |

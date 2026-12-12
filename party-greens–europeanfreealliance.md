@@ -8,7 +8,7 @@ Members registered from **23 countries**:
 
 Last result: **53** seats (General Election of 26 May 2019)
 
-Current median: **40** seats (-13 seats)
+Current median: **41** seats (-12 seats)
 
 At least one member in **14 countries** have a median of 1 seat or more:
 
@@ -18,20 +18,20 @@ At least one member in **14 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Greens–European Free Alliance | EU | 53 | 40 | 38–43 | 37–44 | 36–45 | 35–47 |
-| Bündnis 90/Die Grünen | DE | | 14 | 13–16 | 13–16 | 13–17 | 12–17 |
+| Greens–European Free Alliance | EU | 53 | 41 | 38–44 | 37–45 | 36–46 | 35–48 |
+| Bündnis 90/Die Grünen | DE | | 15 | 13–16 | 13–17 | 13–18 | 12–18 |
 | Progressief Nederland | NL | | 4 | 4 | 3–4 | 3–4 | 3–4 |
 | Die Grünen–Die Grüne Alternative | AT | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–5 | 1–5 |
 | Catalunya en Comú–Més–Compromís–Más País–Chunta | ES | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
 | Miljöpartiet de gröna | SE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Možemo! | HR | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
+| Socialistisk Folkeparti | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Česká pirátská strana | CZ | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Demokratų sąjunga „Vardan Lietuvos“ | LT | | 1 | 1 | 1 | 1 | 0–1 |
+| Demokratų sąjunga „Vardan Lietuvos“ | LT | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Esquerra Republicana de Catalunya–Catalunya Sí | ES | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | LIVRE | PT | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | PROGRESĪVIE | LV | | 1 | 1 | 1 | 1 | 1 |
-| Socialistisk Folkeparti | DK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Vihreä liitto | FI | | 1 | 1 | 1 | 1–2 | 1–2 |
 | Volt Europa | DE | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | déi gréng | LU | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -68,21 +68,21 @@ The following table shows the probability mass function per seat for the [poll a
 | 33 | 0.1% | 100% |  |
 | 34 | 0.3% | 99.9% |  |
 | 35 | 0.9% | 99.7% |  |
-| 36 | 3% | 98.7% |  |
-| 37 | 6% | 96% |  |
-| 38 | 10% | 91% |  |
-| 39 | 15% | 81% |  |
-| 40 | 17% | 66% | Median |
-| 41 | 17% | 49% |  |
-| 42 | 13% | 32% |  |
-| 43 | 9% | 19% |  |
-| 44 | 5% | 10% |  |
-| 45 | 3% | 5% |  |
-| 46 | 1.2% | 2% |  |
-| 47 | 0.5% | 0.9% |  |
-| 48 | 0.2% | 0.4% |  |
+| 36 | 2% | 98.8% |  |
+| 37 | 5% | 96% |  |
+| 38 | 9% | 91% |  |
+| 39 | 14% | 82% |  |
+| 40 | 16% | 68% |  |
+| 41 | 16% | 52% | Median |
+| 42 | 14% | 35% |  |
+| 43 | 10% | 21% |  |
+| 44 | 6% | 12% |  |
+| 45 | 3% | 6% |  |
+| 46 | 2% | 3% |  |
+| 47 | 0.7% | 1.2% |  |
+| 48 | 0.3% | 0.5% |  |
 | 49 | 0.1% | 0.2% |  |
-| 50 | 0% | 0.1% |  |
+| 50 | 0.1% | 0.1% |  |
 | 51 | 0% | 0% |  |
 | 52 | 0% | 0% |  |
 | 53 | 0% | 0% | Last Result |

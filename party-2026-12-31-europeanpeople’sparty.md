@@ -8,7 +8,7 @@ Members registered from **27 countries**:
 
 Last result: **188** seats (General Election of 26 May 2019)
 
-Current median: **164** seats (-24 seats)
+Current median: **165** seats (-23 seats)
 
 At least one member in **26 countries** have a median of 1 seat or more:
 
@@ -18,13 +18,13 @@ At least one member in **26 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 164 | 159–170 | 158–172 | 156–174 | 154–177 |
+| European People’s Party | EU | 188 | 165 | 160–171 | 158–173 | 157–174 | 154–177 |
 | Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
 | Koalicja Obywatelska | PL | | 20 | 18–23 | 17–23 | 17–24 | 17–27 |
 | Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–15 | 13–15 | 13–16 | 13–16 |
 | Aliança Democrática | PT | | 6 | 5–6 | 4–7 | 4–7 | 4–7 |
-| Partidul Național Liberal | RO | | 6 | 5–6 | 5–7 | 5–7 | 4–7 |
+| Partidul Național Liberal | RO | | 6 | 5–7 | 5–7 | 5–7 | 4–8 |
 | Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
 | Forza Italia | IT | | 5 | 4–6 | 4–6 | 3–7 | 3–7 |
 | Hrvatska demokratska zajednica | HR | | 5 | 4–5 | 4–5 | 4–5 | 4–6 |
@@ -67,6 +67,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Magyar Szövetség | SK | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Noi Moderati | IT | | 0 | 0 | 0 | 0 | 0 |
 | Nova Slovenija–Krščanski demokrati | SI | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Partidul Mișcarea Populară | RO | | 0 | 0 | 0 | 0 | 0 |
 | Polskie Stronnictwo Ludowe | PL | | 0 | 0–3 | 0–3 | 0–3 | 0–4 |
 | Slovenska ljudska stranka | SI | | 0 | 0 | 0 | 0 | 0 |
 | TOP 09 | CZ | | 0 | 0 | 0 | 0 | 0 |
@@ -82,36 +83,35 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 151 | 0% | 100% |  |
-| 152 | 0.1% | 99.9% |  |
-| 153 | 0.2% | 99.8% |  |
-| 154 | 0.4% | 99.6% |  |
-| 155 | 0.7% | 99.3% |  |
-| 156 | 1.3% | 98.5% |  |
-| 157 | 2% | 97% |  |
-| 158 | 3% | 95% |  |
-| 159 | 4% | 92% |  |
-| 160 | 6% | 88% |  |
-| 161 | 7% | 82% |  |
-| 162 | 8% | 75% |  |
-| 163 | 9% | 67% |  |
-| 164 | 9% | 58% | Median |
-| 165 | 9% | 49% |  |
-| 166 | 8% | 40% |  |
-| 167 | 7% | 32% |  |
-| 168 | 6% | 25% |  |
-| 169 | 5% | 19% |  |
-| 170 | 4% | 14% |  |
-| 171 | 3% | 10% |  |
-| 172 | 2% | 7% |  |
-| 173 | 2% | 4% |  |
-| 174 | 1.1% | 3% |  |
-| 175 | 0.7% | 2% |  |
-| 176 | 0.4% | 1.0% |  |
-| 177 | 0.3% | 0.5% |  |
-| 178 | 0.1% | 0.3% |  |
-| 179 | 0.1% | 0.1% |  |
-| 180 | 0% | 0.1% |  |
+| 152 | 0.1% | 100% |  |
+| 153 | 0.1% | 99.9% |  |
+| 154 | 0.3% | 99.8% |  |
+| 155 | 0.6% | 99.5% |  |
+| 156 | 1.0% | 98.9% |  |
+| 157 | 2% | 98% |  |
+| 158 | 3% | 96% |  |
+| 159 | 4% | 94% |  |
+| 160 | 5% | 90% |  |
+| 161 | 6% | 85% |  |
+| 162 | 8% | 79% |  |
+| 163 | 9% | 71% |  |
+| 164 | 9% | 63% |  |
+| 165 | 9% | 54% | Median |
+| 166 | 9% | 45% |  |
+| 167 | 8% | 36% |  |
+| 168 | 7% | 28% |  |
+| 169 | 6% | 22% |  |
+| 170 | 5% | 16% |  |
+| 171 | 4% | 12% |  |
+| 172 | 3% | 8% |  |
+| 173 | 2% | 5% |  |
+| 174 | 1.3% | 3% |  |
+| 175 | 0.9% | 2% |  |
+| 176 | 0.6% | 1.3% |  |
+| 177 | 0.3% | 0.7% |  |
+| 178 | 0.2% | 0.4% |  |
+| 179 | 0.1% | 0.2% |  |
+| 180 | 0.1% | 0.1% |  |
 | 181 | 0% | 0% |  |
 | 182 | 0% | 0% |  |
 | 183 | 0% | 0% |  |
