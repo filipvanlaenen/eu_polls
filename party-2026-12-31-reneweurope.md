@@ -8,7 +8,7 @@ Members registered from **24 countries**:
 
 Last result: **77** seats (General Election of 26 May 2019)
 
-Current median: **54** seats (-23 seats)
+Current median: **53** seats (-24 seats)
 
 At least one member in **17 countries** have a median of 1 seat or more:
 
@@ -18,8 +18,8 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 54 | 49–58 | 48–60 | 47–61 | 46–63 |
-| Renaissance–Mouvement démocrate–Horizons | FR | | 9 | 7–13 | 7–13 | 6–13 | 6–15 |
+| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–59 | 45–61 |
+| Renaissance–Mouvement démocrate–Horizons | FR | | 8 | 7–10 | 7–11 | 6–11 | 6–12 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
 | Uniunea Salvați România | RO | | 4 | 3–5 | 2–5 | 2–5 | 2–5 |
@@ -36,14 +36,14 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1 |
 | Eesti Reformierakond | EE | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Freie Wähler | DE | | 1 | 1–2 | 1–2 | 1–3 | 1–3 |
-| Iniciativa Liberal | PT | | 1 | 0–2 | 0–2 | 0–2 | 0–3 |
+| Iniciativa Liberal | PT | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Les Engagés | BE-FRC | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Liberalų Sąjūdis | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Moderaterne | DK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
 | Radikale Venstre | DK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
-| Azione | IT | | 0 | 0–3 | 0–4 | 0–4 | 0–4 |
+| Azione | IT | | 0 | 0–4 | 0–4 | 0–4 | 0–4 |
 | Centar | HR | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
 | Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0 | 0–1 | 0–1 |
@@ -53,7 +53,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Independent Ireland | IE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Independents | IE | | 0 | 0 | 0 | 0 | 0–1 |
 | Istarski demokratski sabor | HR | | 0 | 0 | 0 | 0 | 0 |
-| Italia Viva | IT | | 0 | 0 | 0 | 0–4 | 0–4 |
+| Italia Viva | IT | | 0 | 0 | 0 | 0 | 0 |
 | Laisvės partija | LT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Latvijas attīstībai | LV | | 0 | 0 | 0 | 0 | 0 |
 | Liberalerna | SE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -75,28 +75,28 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 44 | 0.1% | 100% |  |
-| 45 | 0.3% | 99.9% |  |
-| 46 | 0.7% | 99.6% |  |
-| 47 | 2% | 98.9% |  |
-| 48 | 3% | 97% |  |
-| 49 | 5% | 94% |  |
-| 50 | 7% | 90% |  |
-| 51 | 9% | 83% |  |
-| 52 | 11% | 73% |  |
-| 53 | 12% | 62% |  |
-| 54 | 11% | 51% | Median |
-| 55 | 10% | 40% |  |
-| 56 | 9% | 29% |  |
-| 57 | 7% | 21% |  |
-| 58 | 5% | 14% |  |
-| 59 | 4% | 9% |  |
-| 60 | 2% | 5% |  |
-| 61 | 1.4% | 3% |  |
-| 62 | 0.8% | 2% |  |
-| 63 | 0.4% | 0.8% |  |
-| 64 | 0.2% | 0.4% |  |
-| 65 | 0.1% | 0.2% |  |
-| 66 | 0% | 0.1% |  |
+| 45 | 0.4% | 99.8% |  |
+| 46 | 1.0% | 99.4% |  |
+| 47 | 2% | 98% |  |
+| 48 | 4% | 96% |  |
+| 49 | 6% | 92% |  |
+| 50 | 9% | 86% |  |
+| 51 | 12% | 77% |  |
+| 52 | 13% | 65% |  |
+| 53 | 13% | 52% | Median |
+| 54 | 11% | 39% |  |
+| 55 | 9% | 28% |  |
+| 56 | 7% | 18% |  |
+| 57 | 5% | 12% |  |
+| 58 | 3% | 7% |  |
+| 59 | 2% | 4% |  |
+| 60 | 1.0% | 2% |  |
+| 61 | 0.5% | 1.0% |  |
+| 62 | 0.3% | 0.4% |  |
+| 63 | 0.1% | 0.2% |  |
+| 64 | 0% | 0.1% |  |
+| 65 | 0% | 0% |  |
+| 66 | 0% | 0% |  |
 | 67 | 0% | 0% |  |
 | 68 | 0% | 0% |  |
 | 69 | 0% | 0% |  |

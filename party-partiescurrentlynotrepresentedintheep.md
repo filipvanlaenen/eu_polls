@@ -8,7 +8,7 @@ Members registered from **17 countries**:
 
 Last result: **1** seats (General Election of 26 May 2019)
 
-Current median: **18** seats (+17 seats)
+Current median: **21** seats (+20 seats)
 
 At least one member in **5 countries** have a median of 1 seat or more:
 
@@ -18,8 +18,8 @@ At least one member in **5 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Parties currently not represented in the EP | EU | 1 | 18 | 13–23 | 9–24 | 7–25 | 6–26 |
-| Nouvelle Énergie [FR] (*) | FR | | 11 | 5–15 | 0–16 | 0–17 | 0–17 |
+| Parties currently not represented in the EP | EU | 1 | 21 | 16–24 | 14–25 | 13–25 | 12–26 |
+| Nouvelle Énergie [FR] (*) | FR | | 13 | 8–16 | 7–17 | 6–17 | 5–18 |
 | Ελληνική Αριστερή Συμπαράταξη [GR] (*) | GR | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Adelante Andalucía [ES] (*) | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Aontú [IE] (*) | IE | | 1 | 1 | 1 | 0–1 | 0–1 |
@@ -79,27 +79,27 @@ The following table shows the probability mass function per seat for the [poll a
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
-| 6 | 0.6% | 100% |  |
-| 7 | 2% | 99.4% |  |
-| 8 | 2% | 97% |  |
-| 9 | 1.3% | 95% |  |
-| 10 | 0.6% | 94% |  |
-| 11 | 0.9% | 93% |  |
-| 12 | 2% | 92% |  |
-| 13 | 4% | 90% |  |
-| 14 | 4% | 86% |  |
-| 15 | 4% | 82% |  |
-| 16 | 6% | 78% |  |
-| 17 | 10% | 72% |  |
-| 18 | 13% | 62% | Median |
-| 19 | 13% | 49% |  |
-| 20 | 11% | 36% |  |
-| 21 | 8% | 25% |  |
-| 22 | 6% | 16% |  |
-| 23 | 4% | 11% |  |
-| 24 | 3% | 7% |  |
-| 25 | 2% | 4% |  |
-| 26 | 1.1% | 2% |  |
+| 6 | 0% | 100% |  |
+| 7 | 0% | 100% |  |
+| 8 | 0% | 100% |  |
+| 9 | 0% | 100% |  |
+| 10 | 0% | 100% |  |
+| 11 | 0.2% | 100% |  |
+| 12 | 0.8% | 99.8% |  |
+| 13 | 2% | 99.1% |  |
+| 14 | 3% | 97% |  |
+| 15 | 3% | 94% |  |
+| 16 | 4% | 91% |  |
+| 17 | 6% | 87% |  |
+| 18 | 8% | 81% |  |
+| 19 | 10% | 73% |  |
+| 20 | 13% | 63% |  |
+| 21 | 14% | 50% | Median |
+| 22 | 13% | 36% |  |
+| 23 | 10% | 24% |  |
+| 24 | 7% | 13% |  |
+| 25 | 4% | 6% |  |
+| 26 | 1.5% | 2% |  |
 | 27 | 0.4% | 0.5% |  |
 | 28 | 0.1% | 0.1% |  |
 | 29 | 0% | 0% |  |

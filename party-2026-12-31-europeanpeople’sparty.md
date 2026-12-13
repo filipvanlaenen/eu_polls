@@ -18,15 +18,15 @@ At least one member in **26 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 165 | 160–171 | 158–173 | 157–174 | 154–177 |
+| European People’s Party | EU | 188 | 165 | 160–170 | 158–172 | 157–173 | 155–176 |
 | Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
 | Koalicja Obywatelska | PL | | 20 | 18–23 | 17–23 | 17–24 | 17–27 |
 | Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–15 | 13–15 | 13–16 | 13–16 |
-| Aliança Democrática | PT | | 6 | 5–6 | 4–7 | 4–7 | 4–7 |
+| Aliança Democrática | PT | | 6 | 5–6 | 5–7 | 4–7 | 4–7 |
 | Partidul Național Liberal | RO | | 6 | 5–7 | 5–7 | 5–7 | 4–8 |
 | Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
-| Forza Italia | IT | | 5 | 4–6 | 4–6 | 3–7 | 3–7 |
+| Forza Italia | IT | | 5 | 4–6 | 4–7 | 4–7 | 3–8 |
 | Hrvatska demokratska zajednica | HR | | 5 | 4–5 | 4–5 | 4–5 | 4–6 |
 | Moderata samlingspartiet | SE | | 5 | 5–6 | 5–6 | 4–6 | 4–6 |
 | Starostové a nezávislí | CZ | | 5 | 4–7 | 4–7 | 4–7 | 4–7 |
@@ -63,7 +63,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Jaunā konservatīvā partija | LV | | 0 | 0 | 0 | 0 | 0 |
 | Kristillisdemokraatit | FI | | 0 | 0 | 0 | 0 | 0 |
 | Křesťanská a demokratická unie–Československá strana lidová | CZ | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Les Républicains | FR | | 0 | 0–5 | 0–6 | 0–6 | 0–7 |
+| Les Républicains | FR | | 0 | 0–4 | 0–5 | 0–5 | 0–6 |
 | Magyar Szövetség | SK | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Noi Moderati | IT | | 0 | 0 | 0 | 0 | 0 |
 | Nova Slovenija–Krščanski demokrati | SI | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -83,35 +83,35 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 152 | 0.1% | 100% |  |
+| 152 | 0% | 100% |  |
 | 153 | 0.1% | 99.9% |  |
-| 154 | 0.3% | 99.8% |  |
-| 155 | 0.6% | 99.5% |  |
-| 156 | 1.0% | 98.9% |  |
-| 157 | 2% | 98% |  |
-| 158 | 3% | 96% |  |
+| 154 | 0.2% | 99.8% |  |
+| 155 | 0.5% | 99.6% |  |
+| 156 | 0.9% | 99.1% |  |
+| 157 | 1.5% | 98% |  |
+| 158 | 2% | 97% |  |
 | 159 | 4% | 94% |  |
-| 160 | 5% | 90% |  |
-| 161 | 6% | 85% |  |
+| 160 | 5% | 91% |  |
+| 161 | 7% | 86% |  |
 | 162 | 8% | 79% |  |
 | 163 | 9% | 71% |  |
-| 164 | 9% | 63% |  |
-| 165 | 9% | 54% | Median |
-| 166 | 9% | 45% |  |
-| 167 | 8% | 36% |  |
-| 168 | 7% | 28% |  |
-| 169 | 6% | 22% |  |
-| 170 | 5% | 16% |  |
-| 171 | 4% | 12% |  |
-| 172 | 3% | 8% |  |
-| 173 | 2% | 5% |  |
-| 174 | 1.3% | 3% |  |
-| 175 | 0.9% | 2% |  |
-| 176 | 0.6% | 1.3% |  |
-| 177 | 0.3% | 0.7% |  |
-| 178 | 0.2% | 0.4% |  |
-| 179 | 0.1% | 0.2% |  |
-| 180 | 0.1% | 0.1% |  |
+| 164 | 10% | 62% |  |
+| 165 | 10% | 52% | Median |
+| 166 | 9% | 43% |  |
+| 167 | 8% | 33% |  |
+| 168 | 7% | 25% |  |
+| 169 | 5% | 18% |  |
+| 170 | 4% | 13% |  |
+| 171 | 3% | 9% |  |
+| 172 | 2% | 6% |  |
+| 173 | 1.4% | 4% |  |
+| 174 | 0.9% | 2% |  |
+| 175 | 0.6% | 1.3% |  |
+| 176 | 0.3% | 0.8% |  |
+| 177 | 0.2% | 0.4% |  |
+| 178 | 0.1% | 0.2% |  |
+| 179 | 0.1% | 0.1% |  |
+| 180 | 0% | 0.1% |  |
 | 181 | 0% | 0% |  |
 | 182 | 0% | 0% |  |
 | 183 | 0% | 0% |  |

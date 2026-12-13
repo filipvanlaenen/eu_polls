@@ -18,8 +18,8 @@ At least one member in **18 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European Conservatives and Reformists | EU | 78 | 82 | 78–86 | 77–87 | 76–88 | 74–90 |
-| Fratelli d’Italia | IT | | 23 | 21–25 | 20–25 | 20–26 | 19–28 |
+| European Conservatives and Reformists | EU | 78 | 82 | 78–86 | 77–87 | 76–88 | 75–90 |
+| Fratelli d’Italia | IT | | 23 | 21–25 | 21–26 | 20–27 | 20–27 |
 | Alianța pentru Unirea Românilor | RO | | 14 | 13–15 | 12–15 | 12–15 | 12–16 |
 | Zjednoczona Prawica | PL | | 14 | 10–16 | 10–17 | 9–17 | 8–18 |
 | Juiste Antwoord 2021 | NL | | 4 | 3–6 | 3–6 | 3–6 | 3–6 |
@@ -58,25 +58,24 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 72 | 0.1% | 100% |  |
-| 73 | 0.2% | 99.9% |  |
-| 74 | 0.5% | 99.7% |  |
-| 75 | 1.2% | 99.2% |  |
-| 76 | 2% | 98% |  |
-| 77 | 4% | 96% |  |
-| 78 | 7% | 91% | Last Result |
-| 79 | 9% | 85% |  |
-| 80 | 12% | 76% |  |
-| 81 | 13% | 64% |  |
-| 82 | 13% | 51% | Median |
-| 83 | 12% | 38% |  |
-| 84 | 9% | 27% |  |
-| 85 | 7% | 17% |  |
-| 86 | 5% | 10% |  |
-| 87 | 3% | 6% |  |
-| 88 | 2% | 3% |  |
-| 89 | 0.8% | 1.4% |  |
-| 90 | 0.4% | 0.7% |  |
+| 73 | 0.1% | 100% |  |
+| 74 | 0.3% | 99.8% |  |
+| 75 | 0.8% | 99.5% |  |
+| 76 | 2% | 98.7% |  |
+| 77 | 3% | 97% |  |
+| 78 | 6% | 94% | Last Result |
+| 79 | 8% | 88% |  |
+| 80 | 11% | 80% |  |
+| 81 | 12% | 69% |  |
+| 82 | 13% | 57% | Median |
+| 83 | 12% | 44% |  |
+| 84 | 10% | 31% |  |
+| 85 | 8% | 21% |  |
+| 86 | 6% | 13% |  |
+| 87 | 3% | 7% |  |
+| 88 | 2% | 4% |  |
+| 89 | 1.0% | 2% |  |
+| 90 | 0.5% | 0.8% |  |
 | 91 | 0.2% | 0.3% |  |
 | 92 | 0.1% | 0.1% |  |
 | 93 | 0% | 0% |  |

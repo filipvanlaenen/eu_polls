@@ -18,14 +18,14 @@ At least one member in **12 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 60–71 | 59–72 | 57–74 |
-| La France insoumise | FR | | 18 | 16–20 | 15–21 | 15–22 | 14–22 |
-| Movimento 5 Stelle | IT | | 11 | 10–12 | 10–13 | 9–14 | 8–15 |
+| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 59–71 | 58–72 | 57–74 |
+| La France insoumise | FR | | 18 | 15–20 | 15–21 | 15–22 | 14–22 |
+| Movimento 5 Stelle | IT | | 11 | 9–12 | 9–12 | 8–13 | 8–15 |
 | Die Linke | DE | | 9 | 8–11 | 8–11 | 7–11 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
 | Parti du Travail de Belgique | BE-FRC | | 2 | 2 | 1–2 | 1–2 | 1–2 |
-| Sinistra Italiana | IT | | 2 | 1–3 | 1–3 | 1–3 | 1–4 |
+| Sinistra Italiana | IT | | 2 | 1–3 | 1–3 | 1–3 | 1–3 |
 | Social Democrats | IE | | 2 | 1–3 | 1–3 | 1–3 | 0–3 |
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
 | Vänsterpartiet | SE | | 2 | 2 | 1–2 | 1–2 | 1–2 |
@@ -45,6 +45,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Lewica Razem | PL | | 0 | 0–3 | 0–3 | 0–4 | 0–4 |
 | Parti communiste français | FR | | 0 | 0 | 0 | 0 | 0 |
 | Partij voor de Dieren | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Partito della Rifondazione Comunista | IT | | 0 | 0 | 0 | 0 | 0 |
 | Podemos | ES | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Potere al Popolo | IT | | 0 | 0 | 0 | 0 | 0 |
 | Socialistische Partij | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -70,28 +71,28 @@ The following table shows the probability mass function per seat for the [poll a
 | 52 | 0% | 100% |  |
 | 53 | 0% | 100% |  |
 | 54 | 0% | 100% |  |
-| 55 | 0.1% | 100% |  |
-| 56 | 0.2% | 99.9% |  |
-| 57 | 0.5% | 99.7% |  |
-| 58 | 1.1% | 99.2% |  |
-| 59 | 2% | 98% |  |
-| 60 | 4% | 96% |  |
-| 61 | 6% | 92% |  |
-| 62 | 8% | 86% |  |
-| 63 | 10% | 77% |  |
-| 64 | 12% | 67% |  |
-| 65 | 12% | 55% | Median |
-| 66 | 11% | 44% |  |
-| 67 | 10% | 33% |  |
-| 68 | 8% | 23% |  |
-| 69 | 6% | 16% |  |
-| 70 | 4% | 10% |  |
-| 71 | 3% | 6% |  |
-| 72 | 2% | 3% |  |
-| 73 | 0.9% | 2% |  |
-| 74 | 0.5% | 0.9% |  |
-| 75 | 0.2% | 0.4% |  |
-| 76 | 0.1% | 0.2% |  |
+| 55 | 0.1% | 99.9% |  |
+| 56 | 0.3% | 99.8% |  |
+| 57 | 0.7% | 99.5% |  |
+| 58 | 1.4% | 98.8% |  |
+| 59 | 3% | 97% |  |
+| 60 | 4% | 95% |  |
+| 61 | 6% | 91% |  |
+| 62 | 8% | 85% |  |
+| 63 | 10% | 76% |  |
+| 64 | 12% | 66% |  |
+| 65 | 12% | 54% | Median |
+| 66 | 11% | 43% |  |
+| 67 | 9% | 32% |  |
+| 68 | 7% | 22% |  |
+| 69 | 6% | 15% |  |
+| 70 | 4% | 9% |  |
+| 71 | 2% | 5% |  |
+| 72 | 1.5% | 3% |  |
+| 73 | 0.8% | 2% |  |
+| 74 | 0.4% | 0.8% |  |
+| 75 | 0.2% | 0.3% |  |
+| 76 | 0.1% | 0.1% |  |
 | 77 | 0% | 0.1% |  |
 | 78 | 0% | 0% |  |
 
