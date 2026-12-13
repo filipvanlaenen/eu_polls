@@ -18,15 +18,15 @@ At least one member in **15 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Patriots for Europe | EU | 84 | 96 | 92–100 | 91–101 | 90–102 | 88–104 |
-| Rassemblement national | FR | | 31 | 29–33 | 28–33 | 28–34 | 27–35 |
+| Patriots for Europe | EU | 84 | 96 | 92–99 | 91–101 | 90–102 | 88–103 |
+| Rassemblement national | FR | | 31 | 28–33 | 28–33 | 28–34 | 27–35 |
 | Vox | ES | | 12 | 11–14 | 10–14 | 10–14 | 10–15 |
 | ANO 2011 | CZ | | 9 | 8–10 | 8–10 | 8–10 | 7–10 |
 | Freiheitliche Partei Österreichs | AT | | 9 | 8–9 | 8–9 | 8–10 | 7–10 |
 | Chega | PT | | 6 | 5–7 | 5–7 | 5–7 | 4–7 |
 | Fidesz–Kereszténydemokrata Néppárt | HU | | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
 | Partij voor de Vrijheid | NL | | 5 | 5 | 5 | 4–6 | 4–6 |
-| Lega Nord | IT | | 4 | 4–6 | 3–6 | 0–7 | 0–7 |
+| Lega Nord | IT | | 4 | 4–6 | 4–6 | 0–7 | 0–7 |
 | Vlaams Belang | BE-VLG | | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
 | Ruch Narodowy | PL | | 3 | 2–4 | 2–4 | 2–4 | 2–5 |
 | Dansk Folkeparti | DK | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -54,24 +54,24 @@ The following table shows the probability mass function per seat for the [poll a
 | 86 | 0.1% | 99.9% |  |
 | 87 | 0.2% | 99.8% |  |
 | 88 | 0.5% | 99.6% |  |
-| 89 | 1.0% | 99.1% |  |
+| 89 | 1.1% | 99.1% |  |
 | 90 | 2% | 98% |  |
 | 91 | 4% | 96% |  |
 | 92 | 6% | 92% |  |
-| 93 | 9% | 87% |  |
-| 94 | 11% | 78% |  |
-| 95 | 13% | 67% |  |
-| 96 | 13% | 54% | Median |
-| 97 | 12% | 41% |  |
-| 98 | 10% | 28% |  |
-| 99 | 7% | 18% |  |
-| 100 | 5% | 11% |  |
-| 101 | 3% | 6% |  |
-| 102 | 2% | 3% |  |
-| 103 | 0.7% | 1.3% |  |
+| 93 | 9% | 86% |  |
+| 94 | 12% | 77% |  |
+| 95 | 13% | 65% |  |
+| 96 | 13% | 52% | Median |
+| 97 | 12% | 39% |  |
+| 98 | 10% | 27% |  |
+| 99 | 7% | 17% |  |
+| 100 | 5% | 10% |  |
+| 101 | 3% | 5% |  |
+| 102 | 1.4% | 3% |  |
+| 103 | 0.7% | 1.2% |  |
 | 104 | 0.3% | 0.5% |  |
 | 105 | 0.1% | 0.2% |  |
-| 106 | 0.1% | 0.1% |  |
+| 106 | 0% | 0.1% |  |
 | 107 | 0% | 0% |  |
 
 

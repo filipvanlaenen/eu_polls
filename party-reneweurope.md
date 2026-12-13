@@ -18,7 +18,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–59 | 45–61 |
+| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–60 | 45–62 |
 | Renaissance–Mouvement démocrate–Horizons | FR | | 8 | 7–10 | 7–11 | 6–11 | 6–12 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
@@ -53,7 +53,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Independent Ireland | IE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Independents | IE | | 0 | 0 | 0 | 0 | 0–1 |
 | Istarski demokratski sabor | HR | | 0 | 0 | 0 | 0 | 0 |
-| Italia Viva | IT | | 0 | 0 | 0 | 0 | 0 |
+| Italia Viva | IT | | 0 | 0 | 0 | 0 | 0–3 |
 | Laisvės partija | LT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Latvijas attīstībai | LV | | 0 | 0 | 0 | 0 | 0 |
 | Liberalerna | SE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -76,25 +76,25 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 44 | 0.1% | 100% |  |
 | 45 | 0.4% | 99.8% |  |
-| 46 | 1.0% | 99.4% |  |
-| 47 | 2% | 98% |  |
-| 48 | 4% | 96% |  |
-| 49 | 6% | 92% |  |
-| 50 | 9% | 86% |  |
-| 51 | 12% | 77% |  |
-| 52 | 13% | 65% |  |
-| 53 | 13% | 52% | Median |
-| 54 | 11% | 39% |  |
-| 55 | 9% | 28% |  |
-| 56 | 7% | 18% |  |
-| 57 | 5% | 12% |  |
-| 58 | 3% | 7% |  |
-| 59 | 2% | 4% |  |
-| 60 | 1.0% | 2% |  |
-| 61 | 0.5% | 1.0% |  |
-| 62 | 0.3% | 0.4% |  |
-| 63 | 0.1% | 0.2% |  |
-| 64 | 0% | 0.1% |  |
+| 46 | 0.9% | 99.5% |  |
+| 47 | 2% | 98.6% |  |
+| 48 | 4% | 97% |  |
+| 49 | 6% | 93% |  |
+| 50 | 9% | 87% |  |
+| 51 | 11% | 78% |  |
+| 52 | 12% | 67% |  |
+| 53 | 13% | 55% | Median |
+| 54 | 11% | 43% |  |
+| 55 | 10% | 31% |  |
+| 56 | 7% | 21% |  |
+| 57 | 5% | 14% |  |
+| 58 | 4% | 9% |  |
+| 59 | 2% | 5% |  |
+| 60 | 1.3% | 3% |  |
+| 61 | 0.7% | 1.3% |  |
+| 62 | 0.4% | 0.6% |  |
+| 63 | 0.2% | 0.3% |  |
+| 64 | 0.1% | 0.1% |  |
 | 65 | 0% | 0% |  |
 | 66 | 0% | 0% |  |
 | 67 | 0% | 0% |  |
