@@ -24,7 +24,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Die Linke | DE | | 9 | 8–11 | 8–11 | 7–11 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
-| Parti du Travail de Belgique | BE-FRC | | 2 | 2 | 1–2 | 1–2 | 1–2 |
+| Parti du Travail de Belgique | BE-FRC | | 2 | 2 | 1–3 | 1–3 | 1–3 |
 | Sinistra Italiana | IT | | 2 | 1–3 | 1–3 | 1–3 | 1–4 |
 | Social Democrats | IE | | 2 | 1–3 | 1–3 | 1–3 | 0–3 |
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
@@ -34,7 +34,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Euskal Herria Bildu | ES | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
 | Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 0–2 | 0–3 |
-| Partij van de Arbeid van België | BE-VLG | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Partij van de Arbeid van België | BE-VLG | | 1 | 1 | 0–2 | 0–2 | 0–2 |
 | Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής | GR | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Bloco de Esquerda | PT | | 0 | 0 | 0 | 0 | 0–1 |
 | Coligação Democrática Unitária | PT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -72,28 +72,28 @@ The following table shows the probability mass function per seat for the [poll a
 | 53 | 0% | 100% |  |
 | 54 | 0% | 100% |  |
 | 55 | 0.1% | 100% |  |
-| 56 | 0.2% | 99.9% |  |
+| 56 | 0.3% | 99.9% |  |
 | 57 | 0.6% | 99.6% |  |
-| 58 | 1.3% | 99.1% |  |
-| 59 | 2% | 98% |  |
+| 58 | 1.4% | 99.0% |  |
+| 59 | 3% | 98% |  |
 | 60 | 4% | 95% |  |
-| 61 | 6% | 91% |  |
-| 62 | 9% | 85% |  |
-| 63 | 10% | 76% |  |
-| 64 | 11% | 66% |  |
-| 65 | 12% | 55% | Median |
-| 66 | 11% | 43% |  |
-| 67 | 9% | 32% |  |
-| 68 | 7% | 23% |  |
-| 69 | 6% | 15% |  |
-| 70 | 4% | 10% |  |
-| 71 | 3% | 6% |  |
-| 72 | 2% | 3% |  |
-| 73 | 0.9% | 2% |  |
-| 74 | 0.5% | 0.9% |  |
-| 75 | 0.2% | 0.5% |  |
+| 61 | 7% | 91% |  |
+| 62 | 9% | 84% |  |
+| 63 | 11% | 75% |  |
+| 64 | 12% | 64% |  |
+| 65 | 12% | 53% | Median |
+| 66 | 11% | 41% |  |
+| 67 | 9% | 31% |  |
+| 68 | 7% | 22% |  |
+| 69 | 5% | 14% |  |
+| 70 | 4% | 9% |  |
+| 71 | 2% | 5% |  |
+| 72 | 1.4% | 3% |  |
+| 73 | 0.8% | 2% |  |
+| 74 | 0.4% | 0.8% |  |
+| 75 | 0.2% | 0.4% |  |
 | 76 | 0.1% | 0.2% |  |
-| 77 | 0.1% | 0.1% |  |
+| 77 | 0% | 0.1% |  |
 | 78 | 0% | 0% |  |
 
 

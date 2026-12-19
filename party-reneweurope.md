@@ -18,7 +18,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–60 | 45–62 |
+| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–59 | 45–61 |
 | Renaissance–Mouvement démocrate–Horizons | FR | | 8 | 7–10 | 7–11 | 6–11 | 6–12 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
@@ -27,10 +27,9 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Gibanje Svoboda | SI | | 3 | 3 | 3 | 3–4 | 2–4 |
 | Progresívne Slovensko | SK | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Mouvement Réformateur | BE-FRC | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Mouvement Réformateur | BE-FRC | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Suomen Keskusta | FI | | 2 | 2 | 2–3 | 2–3 | 2–3 |
 | Продължаваме промяната | BG | | 2 | 2–3 | 1–3 | 1–3 | 1–3 |
-| Anders | BE-VLG | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Centerpartiet | SE | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Demokratesch Partei | LU | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1 |
@@ -43,6 +42,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
 | Radikale Venstre | DK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
+| Anders | BE-VLG | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Azione | IT | | 0 | 0–4 | 0–4 | 0–4 | 0–4 |
 | Centar | HR | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
@@ -74,27 +74,28 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 44 | 0.1% | 100% |  |
+| 43 | 0% | 100% |  |
+| 44 | 0.1% | 99.9% |  |
 | 45 | 0.4% | 99.8% |  |
-| 46 | 0.9% | 99.5% |  |
-| 47 | 2% | 98.6% |  |
-| 48 | 4% | 97% |  |
-| 49 | 6% | 93% |  |
-| 50 | 9% | 87% |  |
-| 51 | 11% | 78% |  |
-| 52 | 12% | 67% |  |
-| 53 | 13% | 55% | Median |
-| 54 | 11% | 43% |  |
-| 55 | 10% | 31% |  |
-| 56 | 7% | 21% |  |
-| 57 | 5% | 14% |  |
-| 58 | 4% | 9% |  |
-| 59 | 2% | 5% |  |
-| 60 | 1.3% | 3% |  |
-| 61 | 0.7% | 1.3% |  |
-| 62 | 0.4% | 0.6% |  |
-| 63 | 0.2% | 0.3% |  |
-| 64 | 0.1% | 0.1% |  |
+| 46 | 1.1% | 99.4% |  |
+| 47 | 2% | 98% |  |
+| 48 | 4% | 96% |  |
+| 49 | 7% | 92% |  |
+| 50 | 9% | 85% |  |
+| 51 | 12% | 75% |  |
+| 52 | 13% | 64% |  |
+| 53 | 13% | 51% | Median |
+| 54 | 11% | 38% |  |
+| 55 | 9% | 27% |  |
+| 56 | 7% | 18% |  |
+| 57 | 5% | 11% |  |
+| 58 | 3% | 7% |  |
+| 59 | 2% | 4% |  |
+| 60 | 1.0% | 2% |  |
+| 61 | 0.5% | 0.9% |  |
+| 62 | 0.2% | 0.4% |  |
+| 63 | 0.1% | 0.2% |  |
+| 64 | 0% | 0.1% |  |
 | 65 | 0% | 0% |  |
 | 66 | 0% | 0% |  |
 | 67 | 0% | 0% |  |

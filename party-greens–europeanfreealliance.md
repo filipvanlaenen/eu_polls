@@ -10,9 +10,9 @@ Last result: **53** seats (General Election of 26 May 2019)
 
 Current median: **41** seats (-12 seats)
 
-At least one member in **14 countries** have a median of 1 seat or more:
+At least one member in **15 countries** have a median of 1 seat or more:
 
-> AT, CZ, DE, DK, ES, FI, HR, IT, LT, LU, LV, NL, PT, SE
+> AT, BE, CZ, DE, DK, ES, FI, HR, IT, LT, LU, LV, NL, PT, SE
 
 ### Confidence Intervals
 
@@ -22,7 +22,7 @@ At least one member in **14 countries** have a median of 1 seat or more:
 | Bündnis 90/Die Grünen | DE | | 15 | 13–16 | 13–17 | 13–18 | 12–18 |
 | Progressief Nederland | NL | | 4 | 4 | 3–4 | 3–4 | 3–4 |
 | Die Grünen–Die Grüne Alternative | AT | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
-| Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–5 | 1–5 |
+| Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–5 | 2–5 |
 | Catalunya en Comú–Més–Compromís–Más País–Chunta | ES | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
 | Miljöpartiet de gröna | SE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Možemo! | HR | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -30,6 +30,7 @@ At least one member in **14 countries** have a median of 1 seat or more:
 | Česká pirátská strana | CZ | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Demokratų sąjunga „Vardan Lietuvos“ | LT | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Esquerra Republicana de Catalunya–Catalunya Sí | ES | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Groen | BE-VLG | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | LIVRE | PT | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | PROGRESĪVIE | LV | | 1 | 1 | 1 | 1 | 1 |
 | Vihreä liitto | FI | | 1 | 1 | 1 | 1–2 | 1–2 |
@@ -40,7 +41,6 @@ At least one member in **14 countries** have a median of 1 seat or more:
 | Ecolo | BE-FRC | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Erakond Eestimaa Rohelised | EE | | 0 | 0 | 0 | 0 | 0 |
 | Green Party | IE | | 0 | 0 | 0 | 0 | 0–1 |
-| Groen | BE-VLG | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Les Écologistes – Europe Écologie Les Verts | FR | | 0 | 0 | 0 | 0 | 0–5 |
 | Moravané | CZ | | 0 | 0 | 0 | 0 | 0 |
 | Partia Zieloni | PL | | 0 | 0 | 0 | 0 | 0–1 |
@@ -67,16 +67,16 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 33 | 0% | 100% |  |
 | 34 | 0.2% | 99.9% |  |
-| 35 | 0.7% | 99.7% |  |
-| 36 | 2% | 99.0% |  |
-| 37 | 5% | 97% |  |
+| 35 | 0.7% | 99.8% |  |
+| 36 | 2% | 99.1% |  |
+| 37 | 4% | 97% |  |
 | 38 | 8% | 93% |  |
 | 39 | 13% | 84% |  |
-| 40 | 16% | 71% |  |
-| 41 | 17% | 55% | Median |
+| 40 | 16% | 72% |  |
+| 41 | 17% | 56% | Median |
 | 42 | 15% | 39% |  |
 | 43 | 11% | 24% |  |
-| 44 | 7% | 13% |  |
+| 44 | 7% | 14% |  |
 | 45 | 4% | 7% |  |
 | 46 | 2% | 3% |  |
 | 47 | 0.8% | 1.4% |  |

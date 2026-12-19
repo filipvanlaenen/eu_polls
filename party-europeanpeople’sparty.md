@@ -18,7 +18,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 165 | 159–170 | 158–172 | 157–173 | 155–176 |
+| European People’s Party | EU | 188 | 165 | 160–170 | 158–172 | 157–173 | 155–176 |
 | Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
 | Koalicja Obywatelska | PL | | 20 | 18–23 | 17–23 | 17–24 | 17–27 |
 | Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
@@ -95,7 +95,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 161 | 7% | 85% |  |
 | 162 | 8% | 78% |  |
 | 163 | 9% | 70% |  |
-| 164 | 10% | 60% |  |
+| 164 | 10% | 61% |  |
 | 165 | 10% | 51% | Median |
 | 166 | 9% | 41% |  |
 | 167 | 8% | 32% |  |
@@ -105,7 +105,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 171 | 3% | 8% |  |
 | 172 | 2% | 5% |  |
 | 173 | 1.3% | 3% |  |
-| 174 | 0.8% | 2% |  |
+| 174 | 0.9% | 2% |  |
 | 175 | 0.5% | 1.2% |  |
 | 176 | 0.3% | 0.7% |  |
 | 177 | 0.2% | 0.4% |  |

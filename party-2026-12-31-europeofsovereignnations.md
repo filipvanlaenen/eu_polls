@@ -20,7 +20,7 @@ At least one member in **8 countries** have a median of 1 seat or more:
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Europe of Sovereign Nations | EU | 25 | 46 | 43–49 | 42–50 | 41–51 | 39–53 |
 | Alternative für Deutschland | DE | | 27 | 25–29 | 24–29 | 24–30 | 22–30 |
-| Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–7 | 0–8 |
+| Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–8 | 3–8 |
 | Nowa Nadzieja | PL | | 5 | 4–6 | 3–6 | 3–6 | 3–7 |
 | Forum voor Democratie | NL | | 2 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Mi Hazánk Mozgalom | HU | | 2 | 1–2 | 1–2 | 1–2 | 0–2 |
@@ -67,7 +67,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 49 | 6% | 12% |  |
 | 50 | 3% | 6% |  |
 | 51 | 2% | 3% |  |
-| 52 | 0.8% | 1.5% |  |
+| 52 | 0.8% | 2% |  |
 | 53 | 0.4% | 0.7% |  |
 | 54 | 0.2% | 0.3% |  |
 | 55 | 0.1% | 0.1% |  |
