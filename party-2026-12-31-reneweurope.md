@@ -8,7 +8,7 @@ Members registered from **24 countries**:
 
 Last result: **77** seats (General Election of 26 May 2019)
 
-Current median: **53** seats (-24 seats)
+Current median: **52** seats (-25 seats)
 
 At least one member in **17 countries** have a median of 1 seat or more:
 
@@ -18,7 +18,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 53 | 49–57 | 48–58 | 47–59 | 45–61 |
+| Renew Europe | EU | 77 | 52 | 49–57 | 48–58 | 47–59 | 45–61 |
 | Renaissance–Mouvement démocrate–Horizons | FR | | 8 | 7–10 | 7–11 | 6–11 | 6–12 |
 | Democraten 66 | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Demokratische Partei | DE | | 4 | 2–5 | 2–5 | 2–6 | 2–6 |
@@ -39,7 +39,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Les Engagés | BE-FRC | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Liberalų Sąjūdis | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Moderaterne | DK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
-| NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
+| NEOS–Das Neue Österreich und Liberales Forum | AT | | 1 | 1 | 1–2 | 1–2 | 0–2 |
 | Radikale Venstre | DK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Venstre | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
 | Anders | BE-VLG | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -75,27 +75,27 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 43 | 0% | 100% |  |
-| 44 | 0.1% | 99.9% |  |
-| 45 | 0.4% | 99.8% |  |
-| 46 | 1.1% | 99.4% |  |
-| 47 | 2% | 98% |  |
-| 48 | 4% | 96% |  |
-| 49 | 7% | 92% |  |
-| 50 | 9% | 85% |  |
-| 51 | 12% | 75% |  |
-| 52 | 13% | 64% |  |
-| 53 | 13% | 51% | Median |
-| 54 | 11% | 38% |  |
-| 55 | 9% | 27% |  |
-| 56 | 7% | 18% |  |
-| 57 | 5% | 11% |  |
-| 58 | 3% | 7% |  |
-| 59 | 2% | 4% |  |
-| 60 | 1.0% | 2% |  |
-| 61 | 0.5% | 0.9% |  |
-| 62 | 0.2% | 0.4% |  |
-| 63 | 0.1% | 0.2% |  |
-| 64 | 0% | 0.1% |  |
+| 44 | 0.2% | 99.9% |  |
+| 45 | 0.5% | 99.8% |  |
+| 46 | 1.2% | 99.3% |  |
+| 47 | 3% | 98% |  |
+| 48 | 5% | 96% |  |
+| 49 | 7% | 91% |  |
+| 50 | 10% | 84% |  |
+| 51 | 12% | 74% |  |
+| 52 | 13% | 62% | Median |
+| 53 | 13% | 49% |  |
+| 54 | 11% | 36% |  |
+| 55 | 9% | 25% |  |
+| 56 | 6% | 17% |  |
+| 57 | 4% | 10% |  |
+| 58 | 3% | 6% |  |
+| 59 | 2% | 3% |  |
+| 60 | 0.9% | 2% |  |
+| 61 | 0.4% | 0.8% |  |
+| 62 | 0.2% | 0.3% |  |
+| 63 | 0.1% | 0.1% |  |
+| 64 | 0% | 0% |  |
 | 65 | 0% | 0% |  |
 | 66 | 0% | 0% |  |
 | 67 | 0% | 0% |  |

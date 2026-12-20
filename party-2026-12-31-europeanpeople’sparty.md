@@ -32,7 +32,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Starostové a nezávislí | CZ | | 5 | 4–7 | 4–7 | 4–7 | 4–7 |
 | Christlich-Soziale Union in Bayern | DE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Latvijas Reģionu Apvienība | LV | | 4 | 4 | 4 | 4 | 4 |
-| Österreichische Volkspartei | AT | | 4 | 4–5 | 4–5 | 3–5 | 3–5 |
+| Österreichische Volkspartei | AT | | 4 | 4–5 | 3–5 | 3–5 | 3–5 |
 | Christen-Democratisch Appèl | NL | | 3 | 3 | 3 | 3–4 | 3–4 |
 | Fine Gael | IE | | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
 | Kansallinen Kokoomus | FI | | 3 | 3 | 2–3 | 2–3 | 2–3 |
@@ -100,13 +100,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 166 | 9% | 41% |  |
 | 167 | 8% | 32% |  |
 | 168 | 7% | 24% |  |
-| 169 | 5% | 17% |  |
+| 169 | 5% | 18% |  |
 | 170 | 4% | 12% |  |
 | 171 | 3% | 8% |  |
 | 172 | 2% | 5% |  |
 | 173 | 1.3% | 3% |  |
 | 174 | 0.9% | 2% |  |
-| 175 | 0.5% | 1.2% |  |
+| 175 | 0.5% | 1.3% |  |
 | 176 | 0.3% | 0.7% |  |
 | 177 | 0.2% | 0.4% |  |
 | 178 | 0.1% | 0.2% |  |

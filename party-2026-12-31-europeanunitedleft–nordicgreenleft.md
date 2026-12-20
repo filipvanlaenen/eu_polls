@@ -18,7 +18,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 60–71 | 59–72 | 57–74 |
+| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 59–71 | 58–72 | 57–74 |
 | La France insoumise | FR | | 17 | 15–20 | 15–21 | 15–22 | 14–22 |
 | Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 9–14 | 8–15 |
 | Die Linke | DE | | 9 | 8–11 | 8–11 | 7–11 | 7–12 |
@@ -73,18 +73,18 @@ The following table shows the probability mass function per seat for the [poll a
 | 54 | 0% | 100% |  |
 | 55 | 0.1% | 100% |  |
 | 56 | 0.3% | 99.9% |  |
-| 57 | 0.6% | 99.6% |  |
-| 58 | 1.4% | 99.0% |  |
-| 59 | 3% | 98% |  |
-| 60 | 4% | 95% |  |
-| 61 | 7% | 91% |  |
-| 62 | 9% | 84% |  |
-| 63 | 11% | 75% |  |
+| 57 | 0.7% | 99.6% |  |
+| 58 | 1.4% | 98.9% |  |
+| 59 | 3% | 97% |  |
+| 60 | 5% | 95% |  |
+| 61 | 7% | 90% |  |
+| 62 | 9% | 83% |  |
+| 63 | 11% | 74% |  |
 | 64 | 12% | 64% |  |
-| 65 | 12% | 53% | Median |
-| 66 | 11% | 41% |  |
-| 67 | 9% | 31% |  |
-| 68 | 7% | 22% |  |
+| 65 | 12% | 52% | Median |
+| 66 | 11% | 40% |  |
+| 67 | 9% | 30% |  |
+| 68 | 7% | 21% |  |
 | 69 | 5% | 14% |  |
 | 70 | 4% | 9% |  |
 | 71 | 2% | 5% |  |
