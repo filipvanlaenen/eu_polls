@@ -18,9 +18,9 @@ At least one member in **26 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 165 | 160–170 | 158–172 | 157–173 | 155–176 |
+| European People’s Party | EU | 188 | 165 | 160–170 | 158–172 | 157–174 | 155–177 |
 | Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
-| Koalicja Obywatelska | PL | | 20 | 18–23 | 17–23 | 17–24 | 17–27 |
+| Koalicja Obywatelska | PL | | 20 | 17–24 | 17–25 | 17–25 | 16–26 |
 | Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–15 | 13–15 | 13–16 | 13–16 |
 | Aliança Democrática | PT | | 6 | 5–6 | 5–7 | 4–7 | 4–7 |
@@ -42,6 +42,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Christen-Democratisch en Vlaams | BE-VLG | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Chrëschtlech-Sozial Vollekspartei | LU | | 2 | 2 | 2 | 1–2 | 1–2 |
 | Det Konservative Folkeparti | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Liberal Alliance | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Slovensko | SK | | 2 | 1–2 | 1–2 | 1–2 | 1–3 |
 | Tėvynės sąjunga–Lietuvos krikščionys demokratai | LT | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Δημοκρατικός Συναγερμός | CY | | 2 | 2 | 2 | 2 | 2 |
@@ -52,7 +53,6 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Jaunā VIENOTĪBA | LV | | 1 | 1 | 1 | 1 | 1 |
 | Kresťanskodemokratické hnutie | SK | | 1 | 1 | 1–2 | 0–2 | 0–2 |
 | Kristdemokraterna | SE | | 1 | 1 | 1 | 1–2 | 1–2 |
-| Liberal Alliance | DK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Демократична България | BG | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
 | BoerBurgerBeweging | NL | | 0 | 0 | 0 | 0 | 0 |
 | ChristenUnie | NL | | 0 | 0 | 0 | 0–1 | 0–1 |
@@ -70,7 +70,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Partidul Mișcarea Populară | RO | | 0 | 0 | 0 | 0 | 0 |
 | Polskie Stronnictwo Ludowe | PL | | 0 | 0–3 | 0–3 | 0–3 | 0–4 |
 | Slovenska ljudska stranka | SI | | 0 | 0 | 0 | 0 | 0 |
-| TOP 09 | CZ | | 0 | 0 | 0 | 0 | 0 |
+| TOP 09 | CZ | | 0 | 0 | 0 | 0 | 0–1 |
 | Uniunea Democrată Maghiară din România | RO | | 0 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Za ľudí | SK | | 0 | 0 | 0 | 0 | 0 |
 | Zaļo un Zemnieku savienība | LV | | 0 | 0 | 0 | 0 | 0 |
@@ -87,30 +87,30 @@ The following table shows the probability mass function per seat for the [poll a
 | 153 | 0.1% | 99.9% |  |
 | 154 | 0.3% | 99.8% |  |
 | 155 | 0.5% | 99.5% |  |
-| 156 | 1.0% | 99.0% |  |
+| 156 | 0.9% | 99.0% |  |
 | 157 | 2% | 98% |  |
-| 158 | 3% | 96% |  |
+| 158 | 2% | 97% |  |
 | 159 | 4% | 94% |  |
-| 160 | 5% | 90% |  |
-| 161 | 7% | 85% |  |
-| 162 | 8% | 78% |  |
-| 163 | 9% | 70% |  |
-| 164 | 10% | 61% |  |
-| 165 | 10% | 51% | Median |
-| 166 | 9% | 41% |  |
-| 167 | 8% | 32% |  |
-| 168 | 7% | 24% |  |
-| 169 | 5% | 18% |  |
-| 170 | 4% | 12% |  |
-| 171 | 3% | 8% |  |
-| 172 | 2% | 5% |  |
-| 173 | 1.3% | 3% |  |
-| 174 | 0.9% | 2% |  |
-| 175 | 0.5% | 1.3% |  |
-| 176 | 0.3% | 0.7% |  |
-| 177 | 0.2% | 0.4% |  |
-| 178 | 0.1% | 0.2% |  |
-| 179 | 0.1% | 0.1% |  |
+| 160 | 5% | 91% |  |
+| 161 | 6% | 86% |  |
+| 162 | 8% | 79% |  |
+| 163 | 9% | 71% |  |
+| 164 | 9% | 63% |  |
+| 165 | 9% | 53% | Median |
+| 166 | 9% | 44% |  |
+| 167 | 8% | 35% |  |
+| 168 | 7% | 27% |  |
+| 169 | 6% | 20% |  |
+| 170 | 4% | 14% |  |
+| 171 | 3% | 10% |  |
+| 172 | 2% | 7% |  |
+| 173 | 2% | 4% |  |
+| 174 | 1.0% | 3% |  |
+| 175 | 0.7% | 2% |  |
+| 176 | 0.4% | 0.9% |  |
+| 177 | 0.2% | 0.5% |  |
+| 178 | 0.1% | 0.3% |  |
+| 179 | 0.1% | 0.2% |  |
 | 180 | 0% | 0.1% |  |
 | 181 | 0% | 0% |  |
 | 182 | 0% | 0% |  |

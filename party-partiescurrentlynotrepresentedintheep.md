@@ -86,7 +86,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 10 | 0% | 100% |  |
 | 11 | 0.1% | 100% |  |
 | 12 | 0.7% | 99.8% |  |
-| 13 | 2% | 99.2% |  |
+| 13 | 2% | 99.1% |  |
 | 14 | 3% | 97% |  |
 | 15 | 3% | 94% |  |
 | 16 | 4% | 91% |  |

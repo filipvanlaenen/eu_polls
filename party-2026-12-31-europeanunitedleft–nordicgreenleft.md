@@ -18,10 +18,10 @@ At least one member in **12 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 59–71 | 58–72 | 57–74 |
+| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 59–71 | 59–72 | 57–74 |
 | La France insoumise | FR | | 17 | 15–20 | 15–21 | 15–22 | 14–22 |
-| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 9–14 | 8–15 |
-| Die Linke | DE | | 9 | 8–11 | 8–11 | 7–11 | 7–12 |
+| Movimento 5 Stelle | IT | | 11 | 10–12 | 9–13 | 9–14 | 8–15 |
+| Die Linke | DE | | 10 | 8–11 | 8–12 | 7–12 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
 | Parti du Travail de Belgique | BE-FRC | | 2 | 2 | 1–3 | 1–3 | 1–3 |
@@ -30,7 +30,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
 | Vänsterpartiet | SE | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Ανορθωτικό Κόμμα Εργαζόμενου Λαού | CY | | 2 | 2 | 2 | 2 | 2 |
-| Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1 | 1 | 1–2 |
+| Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Euskal Herria Bildu | ES | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
 | Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 0–2 | 0–3 |
@@ -42,7 +42,7 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Independents 4 Change | IE | | 0 | 0 | 0 | 0 | 0 |
 | Independents | IE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Kommunistische Partei Österreichs | AT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Lewica Razem | PL | | 0 | 0–3 | 0–3 | 0–4 | 0–4 |
+| Lewica Razem | PL | | 0 | 0–3 | 0–3 | 0–3 | 0–3 |
 | Parti communiste français | FR | | 0 | 0 | 0 | 0 | 0 |
 | Partij voor de Dieren | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Partito della Rifondazione Comunista | IT | | 0 | 0 | 0 | 0 | 0 |
@@ -75,22 +75,22 @@ The following table shows the probability mass function per seat for the [poll a
 | 56 | 0.3% | 99.9% |  |
 | 57 | 0.7% | 99.6% |  |
 | 58 | 1.4% | 98.9% |  |
-| 59 | 3% | 97% |  |
-| 60 | 5% | 95% |  |
-| 61 | 7% | 90% |  |
-| 62 | 9% | 83% |  |
-| 63 | 11% | 74% |  |
-| 64 | 12% | 64% |  |
-| 65 | 12% | 52% | Median |
-| 66 | 11% | 40% |  |
-| 67 | 9% | 30% |  |
-| 68 | 7% | 21% |  |
-| 69 | 5% | 14% |  |
+| 59 | 3% | 98% |  |
+| 60 | 4% | 95% |  |
+| 61 | 7% | 91% |  |
+| 62 | 9% | 84% |  |
+| 63 | 10% | 75% |  |
+| 64 | 11% | 65% |  |
+| 65 | 11% | 53% | Median |
+| 66 | 11% | 42% |  |
+| 67 | 9% | 31% |  |
+| 68 | 7% | 22% |  |
+| 69 | 5% | 15% |  |
 | 70 | 4% | 9% |  |
-| 71 | 2% | 5% |  |
-| 72 | 1.4% | 3% |  |
-| 73 | 0.8% | 2% |  |
-| 74 | 0.4% | 0.8% |  |
+| 71 | 2% | 6% |  |
+| 72 | 2% | 3% |  |
+| 73 | 0.9% | 2% |  |
+| 74 | 0.5% | 0.9% |  |
 | 75 | 0.2% | 0.4% |  |
 | 76 | 0.1% | 0.2% |  |
 | 77 | 0% | 0.1% |  |

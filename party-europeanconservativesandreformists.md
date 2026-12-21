@@ -8,7 +8,7 @@ Members registered from **19 countries**:
 
 Last result: **78** seats (General Election of 26 May 2019)
 
-Current median: **82** seats (+4 seats)
+Current median: **81** seats (+3 seats)
 
 At least one member in **18 countries** have a median of 1 seat or more:
 
@@ -18,10 +18,10 @@ At least one member in **18 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European Conservatives and Reformists | EU | 78 | 82 | 78–86 | 77–87 | 76–88 | 74–90 |
-| Fratelli d’Italia | IT | | 23 | 21–25 | 21–25 | 20–26 | 19–27 |
+| European Conservatives and Reformists | EU | 78 | 81 | 77–85 | 76–86 | 76–87 | 74–89 |
+| Fratelli d’Italia | IT | | 23 | 21–25 | 20–25 | 20–26 | 19–27 |
 | Alianța pentru Unirea Românilor | RO | | 14 | 13–15 | 12–15 | 12–15 | 12–16 |
-| Zjednoczona Prawica | PL | | 14 | 10–16 | 10–17 | 9–17 | 8–18 |
+| Zjednoczona Prawica | PL | | 13 | 10–16 | 10–17 | 9–17 | 8–18 |
 | Juiste Antwoord 2021 | NL | | 4 | 3–6 | 3–6 | 3–6 | 3–6 |
 | Sverigedemokraterna | SE | | 4 | 3–4 | 3–4 | 3–4 | 3–5 |
 | Nieuw-Vlaamse Alliantie | BE-VLG | | 3 | 3 | 3–4 | 3–4 | 3–4 |
@@ -31,7 +31,7 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Most nezavisnih lista | HR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Ελληνική Λύση | GR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Alternativ Demokratesch Reformpartei | LU | | 1 | 1 | 1 | 1 | 0–1 |
-| Danmarksdemokraterne | DK | | 1 | 1 | 1 | 1 | 0–1 |
+| Danmarksdemokraterne | DK | | 1 | 1 | 0–1 | 0–1 | 0–1 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Lietuvos valstiečių ir žaliųjų sąjunga | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Nacionalinis Susivienijimas | LT | | 1 | 1 | 1 | 1 | 0–1 |
@@ -60,25 +60,25 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 72 | 0.1% | 100% |  |
 | 73 | 0.2% | 99.9% |  |
-| 74 | 0.5% | 99.7% |  |
-| 75 | 1.1% | 99.3% |  |
-| 76 | 2% | 98% |  |
-| 77 | 4% | 96% |  |
-| 78 | 6% | 92% | Last Result |
-| 79 | 9% | 86% |  |
-| 80 | 11% | 77% |  |
-| 81 | 13% | 66% |  |
-| 82 | 13% | 53% | Median |
-| 83 | 12% | 40% |  |
-| 84 | 10% | 28% |  |
-| 85 | 7% | 18% |  |
-| 86 | 5% | 11% |  |
-| 87 | 3% | 6% |  |
-| 88 | 2% | 3% |  |
-| 89 | 0.8% | 1.4% |  |
-| 90 | 0.4% | 0.6% |  |
+| 74 | 0.6% | 99.7% |  |
+| 75 | 1.5% | 99.0% |  |
+| 76 | 3% | 98% |  |
+| 77 | 5% | 95% |  |
+| 78 | 8% | 90% | Last Result |
+| 79 | 11% | 82% |  |
+| 80 | 13% | 71% |  |
+| 81 | 13% | 59% | Median |
+| 82 | 13% | 45% |  |
+| 83 | 11% | 32% |  |
+| 84 | 8% | 22% |  |
+| 85 | 6% | 13% |  |
+| 86 | 4% | 8% |  |
+| 87 | 2% | 4% |  |
+| 88 | 1.1% | 2% |  |
+| 89 | 0.5% | 1.0% |  |
+| 90 | 0.3% | 0.4% |  |
 | 91 | 0.1% | 0.2% |  |
-| 92 | 0.1% | 0.1% |  |
+| 92 | 0% | 0.1% |  |
 | 93 | 0% | 0% |  |
 
 
