@@ -18,19 +18,19 @@ At least one member in **26 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 165 | 160–170 | 158–172 | 157–174 | 155–177 |
+| European People’s Party | EU | 188 | 165 | 159–170 | 158–172 | 157–173 | 154–176 |
 | Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
 | Koalicja Obywatelska | PL | | 20 | 17–24 | 17–25 | 17–25 | 16–26 |
-| Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 12–18 |
+| Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 13–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–15 | 13–15 | 13–16 | 13–16 |
 | Aliança Democrática | PT | | 6 | 5–6 | 5–7 | 4–7 | 4–7 |
 | Partidul Național Liberal | RO | | 6 | 5–7 | 5–7 | 5–7 | 4–8 |
 | Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
-| Forza Italia | IT | | 5 | 4–6 | 4–6 | 3–7 | 3–7 |
+| Forza Italia | IT | | 5 | 4–6 | 4–6 | 3–6 | 3–8 |
 | Hrvatska demokratska zajednica | HR | | 5 | 4–5 | 4–5 | 4–5 | 4–6 |
 | Moderata samlingspartiet | SE | | 5 | 5–6 | 5–6 | 4–6 | 4–6 |
 | Starostové a nezávislí | CZ | | 5 | 4–7 | 4–7 | 4–7 | 4–7 |
-| Christlich-Soziale Union in Bayern | DE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
+| Christlich-Soziale Union in Bayern | DE | | 4 | 3–5 | 3–5 | 3–6 | 3–6 |
 | Latvijas Reģionu Apvienība | LV | | 4 | 4 | 4 | 4 | 4 |
 | Österreichische Volkspartei | AT | | 4 | 4–5 | 3–5 | 3–5 | 3–5 |
 | Christen-Democratisch Appèl | NL | | 3 | 3 | 3 | 3–4 | 3–4 |
@@ -42,23 +42,23 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Christen-Democratisch en Vlaams | BE-VLG | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Chrëschtlech-Sozial Vollekspartei | LU | | 2 | 2 | 2 | 1–2 | 1–2 |
 | Det Konservative Folkeparti | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Liberal Alliance | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Slovensko | SK | | 2 | 1–2 | 1–2 | 1–2 | 1–3 |
 | Tėvynės sąjunga–Lietuvos krikščionys demokratai | LT | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Δημοκρατικός Συναγερμός | CY | | 2 | 2 | 2 | 2 | 2 |
 | 50Plus | NL | | 1 | 1 | 1–2 | 0–2 | 0–2 |
 | Christlich-Soziale Partei | BE-DEG | | 1 | 1 | 1 | 1 | 1 |
 | Demokrati | SK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Erakond Isamaa | EE | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Erakond Isamaa | EE | | 1 | 1 | 1 | 1–2 | 1–2 |
 | Jaunā VIENOTĪBA | LV | | 1 | 1 | 1 | 1 | 1 |
 | Kresťanskodemokratické hnutie | SK | | 1 | 1 | 1–2 | 0–2 | 0–2 |
 | Kristdemokraterna | SE | | 1 | 1 | 1 | 1–2 | 1–2 |
+| Liberal Alliance | DK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Демократична България | BG | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
 | BoerBurgerBeweging | NL | | 0 | 0 | 0 | 0 | 0 |
 | ChristenUnie | NL | | 0 | 0 | 0 | 0–1 | 0–1 |
 | Demokrati | SI | | 0 | 0 | 0 | 0 | 0–1 |
 | Eesti 200 | EE | | 0 | 0 | 0 | 0 | 0 |
-| Erakond Parempoolsed | EE | | 0 | 0 | 0 | 0 | 0–1 |
+| Erakond Parempoolsed | EE | | 0 | 0 | 0 | 0 | 0 |
 | Inicjatywa Polska | PL | | 0 | 0 | 0 | 0 | 0–1 |
 | Jaunā konservatīvā partija | LV | | 0 | 0 | 0 | 0 | 0 |
 | Kristillisdemokraatit | FI | | 0 | 0 | 0 | 0 | 0 |
@@ -85,32 +85,32 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 152 | 0.1% | 100% |  |
 | 153 | 0.1% | 99.9% |  |
-| 154 | 0.3% | 99.8% |  |
-| 155 | 0.5% | 99.5% |  |
-| 156 | 0.9% | 99.0% |  |
+| 154 | 0.3% | 99.7% |  |
+| 155 | 0.6% | 99.4% |  |
+| 156 | 1.0% | 98.8% |  |
 | 157 | 2% | 98% |  |
-| 158 | 2% | 97% |  |
-| 159 | 4% | 94% |  |
-| 160 | 5% | 91% |  |
-| 161 | 6% | 86% |  |
-| 162 | 8% | 79% |  |
-| 163 | 9% | 71% |  |
-| 164 | 9% | 63% |  |
-| 165 | 9% | 53% | Median |
-| 166 | 9% | 44% |  |
-| 167 | 8% | 35% |  |
-| 168 | 7% | 27% |  |
-| 169 | 6% | 20% |  |
-| 170 | 4% | 14% |  |
-| 171 | 3% | 10% |  |
-| 172 | 2% | 7% |  |
-| 173 | 2% | 4% |  |
-| 174 | 1.0% | 3% |  |
-| 175 | 0.7% | 2% |  |
-| 176 | 0.4% | 0.9% |  |
-| 177 | 0.2% | 0.5% |  |
-| 178 | 0.1% | 0.3% |  |
-| 179 | 0.1% | 0.2% |  |
+| 158 | 3% | 96% |  |
+| 159 | 4% | 93% |  |
+| 160 | 5% | 89% |  |
+| 161 | 7% | 84% |  |
+| 162 | 8% | 77% |  |
+| 163 | 9% | 69% |  |
+| 164 | 10% | 60% |  |
+| 165 | 10% | 50% | Median |
+| 166 | 9% | 41% |  |
+| 167 | 8% | 32% |  |
+| 168 | 6% | 24% |  |
+| 169 | 5% | 17% |  |
+| 170 | 4% | 12% |  |
+| 171 | 3% | 8% |  |
+| 172 | 2% | 5% |  |
+| 173 | 1.3% | 3% |  |
+| 174 | 0.9% | 2% |  |
+| 175 | 0.5% | 1.3% |  |
+| 176 | 0.3% | 0.7% |  |
+| 177 | 0.2% | 0.4% |  |
+| 178 | 0.1% | 0.2% |  |
+| 179 | 0.1% | 0.1% |  |
 | 180 | 0% | 0.1% |  |
 | 181 | 0% | 0% |  |
 | 182 | 0% | 0% |  |

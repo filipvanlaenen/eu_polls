@@ -19,8 +19,8 @@ At least one member in **8 countries** have a median of 1 seat or more:
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Europe of Sovereign Nations | EU | 25 | 46 | 43–49 | 42–50 | 41–51 | 40–53 |
-| Alternative für Deutschland | DE | | 27 | 25–29 | 24–29 | 24–30 | 22–30 |
-| Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–8 | 3–8 |
+| Alternative für Deutschland | DE | | 27 | 25–29 | 25–29 | 24–30 | 23–30 |
+| Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–7 | 0–8 |
 | Nowa Nadzieja | PL | | 5 | 4–6 | 3–6 | 3–6 | 3–7 |
 | Forum voor Democratie | NL | | 2 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Mi Hazánk Mozgalom | HU | | 2 | 1–2 | 1–2 | 1–2 | 0–2 |
@@ -54,22 +54,22 @@ The following table shows the probability mass function per seat for the [poll a
 | 37 | 0% | 100% |  |
 | 38 | 0.1% | 99.9% |  |
 | 39 | 0.3% | 99.8% |  |
-| 40 | 0.8% | 99.5% |  |
-| 41 | 2% | 98.8% |  |
+| 40 | 0.7% | 99.6% |  |
+| 41 | 2% | 98.9% |  |
 | 42 | 4% | 97% |  |
 | 43 | 8% | 93% |  |
-| 44 | 12% | 85% |  |
-| 45 | 16% | 73% |  |
-| 46 | 16% | 57% | Median |
-| 47 | 14% | 41% |  |
-| 48 | 11% | 26% |  |
-| 49 | 7% | 15% |  |
-| 50 | 4% | 8% |  |
+| 44 | 13% | 84% |  |
+| 45 | 16% | 72% |  |
+| 46 | 17% | 55% | Median |
+| 47 | 14% | 38% |  |
+| 48 | 10% | 24% |  |
+| 49 | 7% | 14% |  |
+| 50 | 4% | 7% |  |
 | 51 | 2% | 4% |  |
-| 52 | 1.1% | 2% |  |
-| 53 | 0.5% | 0.9% |  |
+| 52 | 0.9% | 2% |  |
+| 53 | 0.5% | 0.8% |  |
 | 54 | 0.2% | 0.4% |  |
-| 55 | 0.1% | 0.2% |  |
+| 55 | 0.1% | 0.1% |  |
 | 56 | 0% | 0.1% |  |
 | 57 | 0% | 0% |  |
 

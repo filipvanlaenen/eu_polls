@@ -24,7 +24,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 | Konfederacja Korony Polskiej | PL | | 4 | 3–6 | 3–6 | 3–6 | 0–7 |
 | SMER–sociálna demokracia | SK | | 3 | 3 | 3–4 | 3–4 | 2–4 |
 | Κομμουνιστικό Κόμμα Ελλάδας | GR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Die PARTEI | DE | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Die PARTEI | DE | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | HLAS–sociálna demokracia | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Se Acabó La Fiesta | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Slovenska demokratska stranka | SI | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -53,16 +53,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 17 | 0.1% | 100% |  |
 | 18 | 0.2% | 99.9% |  |
 | 19 | 0.5% | 99.7% |  |
-| 20 | 1.2% | 99.2% |  |
+| 20 | 1.3% | 99.2% |  |
 | 21 | 3% | 98% |  |
-| 22 | 8% | 95% |  |
-| 23 | 14% | 87% |  |
-| 24 | 18% | 73% |  |
-| 25 | 19% | 55% | Median |
-| 26 | 16% | 35% |  |
-| 27 | 10% | 20% |  |
-| 28 | 6% | 9% |  |
-| 29 | 2% | 4% |  |
+| 22 | 8% | 94% |  |
+| 23 | 14% | 86% |  |
+| 24 | 19% | 72% |  |
+| 25 | 19% | 53% | Median |
+| 26 | 15% | 34% |  |
+| 27 | 10% | 19% |  |
+| 28 | 5% | 9% |  |
+| 29 | 2% | 3% |  |
 | 30 | 0.8% | 1.1% |  |
 | 31 | 0.2% | 0.3% |  |
 | 32 | 0.1% | 0.1% | Last Result |

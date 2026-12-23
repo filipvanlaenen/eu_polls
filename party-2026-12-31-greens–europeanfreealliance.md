@@ -22,7 +22,7 @@ At least one member in **15 countries** have a median of 1 seat or more:
 | Bündnis 90/Die Grünen | DE | | 15 | 13–16 | 13–17 | 12–18 | 12–18 |
 | Progressief Nederland | NL | | 4 | 4 | 3–4 | 3–4 | 3–4 |
 | Die Grünen–Die Grüne Alternative | AT | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
-| Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–5 | 2–5 |
+| Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–4 | 2–5 |
 | Catalunya en Comú–Més–Compromís–Más País–Chunta | ES | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
 | Miljöpartiet de gröna | SE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Možemo! | HR | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -34,7 +34,7 @@ At least one member in **15 countries** have a median of 1 seat or more:
 | LIVRE | PT | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | PROGRESĪVIE | LV | | 1 | 1 | 1 | 1 | 1 |
 | Vihreä liitto | FI | | 1 | 1 | 1 | 1–2 | 1–2 |
-| Volt Europa | DE | | 1 | 1 | 0–1 | 0–2 | 0–2 |
+| Volt Europa | DE | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | déi gréng | LU | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Alternativet | DK | | 0 | 0 | 0 | 0 | 0 |
 | Bloque Nacionalista Galego–Nós Candidatura Galega | ES | | 0 | 0 | 0–1 | 0–1 | 0–1 |
@@ -65,23 +65,22 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 33 | 0% | 100% |  |
-| 34 | 0.2% | 99.9% |  |
-| 35 | 0.6% | 99.8% |  |
-| 36 | 2% | 99.2% |  |
-| 37 | 4% | 98% |  |
-| 38 | 7% | 94% |  |
-| 39 | 11% | 87% |  |
+| 34 | 0.1% | 100% |  |
+| 35 | 0.5% | 99.8% |  |
+| 36 | 1.4% | 99.4% |  |
+| 37 | 3% | 98% |  |
+| 38 | 7% | 95% |  |
+| 39 | 11% | 88% |  |
 | 40 | 15% | 77% |  |
-| 41 | 16% | 62% | Median |
+| 41 | 17% | 63% | Median |
 | 42 | 16% | 46% |  |
-| 43 | 12% | 30% |  |
-| 44 | 8% | 17% |  |
+| 43 | 13% | 31% |  |
+| 44 | 9% | 18% |  |
 | 45 | 5% | 9% |  |
 | 46 | 2% | 4% |  |
 | 47 | 1.1% | 2% |  |
 | 48 | 0.5% | 0.8% |  |
-| 49 | 0.2% | 0.3% |  |
+| 49 | 0.2% | 0.4% |  |
 | 50 | 0.1% | 0.1% |  |
 | 51 | 0% | 0.1% |  |
 | 52 | 0% | 0% |  |

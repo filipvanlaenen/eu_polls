@@ -18,9 +18,9 @@ At least one member in **12 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 59–71 | 59–72 | 57–74 |
+| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 60–71 | 59–72 | 57–74 |
 | La France insoumise | FR | | 17 | 15–20 | 15–21 | 15–22 | 14–22 |
-| Movimento 5 Stelle | IT | | 11 | 10–12 | 9–13 | 9–14 | 8–15 |
+| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 8–13 | 8–15 |
 | Die Linke | DE | | 10 | 8–11 | 8–12 | 7–12 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
@@ -30,10 +30,10 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
 | Vänsterpartiet | SE | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Ανορθωτικό Κόμμα Εργαζόμενου Λαού | CY | | 2 | 2 | 2 | 2 | 2 |
-| Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1–2 | 1–2 | 1–2 |
+| Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1 | 1–2 | 1–2 |
 | Euskal Herria Bildu | ES | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
-| Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 0–2 | 0–3 |
+| Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
 | Partij van de Arbeid van België | BE-VLG | | 1 | 1 | 0–2 | 0–2 | 0–2 |
 | Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής | GR | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Bloco de Esquerda | PT | | 0 | 0 | 0 | 0 | 0–1 |
@@ -72,25 +72,25 @@ The following table shows the probability mass function per seat for the [poll a
 | 53 | 0% | 100% |  |
 | 54 | 0% | 100% |  |
 | 55 | 0.1% | 100% |  |
-| 56 | 0.3% | 99.9% |  |
-| 57 | 0.7% | 99.6% |  |
-| 58 | 1.4% | 98.9% |  |
-| 59 | 3% | 98% |  |
+| 56 | 0.2% | 99.9% |  |
+| 57 | 0.6% | 99.6% |  |
+| 58 | 1.3% | 99.1% |  |
+| 59 | 2% | 98% |  |
 | 60 | 4% | 95% |  |
-| 61 | 7% | 91% |  |
-| 62 | 9% | 84% |  |
-| 63 | 10% | 75% |  |
-| 64 | 11% | 65% |  |
-| 65 | 11% | 53% | Median |
-| 66 | 11% | 42% |  |
-| 67 | 9% | 31% |  |
-| 68 | 7% | 22% |  |
-| 69 | 5% | 15% |  |
-| 70 | 4% | 9% |  |
-| 71 | 2% | 6% |  |
+| 61 | 6% | 91% |  |
+| 62 | 8% | 85% |  |
+| 63 | 10% | 77% |  |
+| 64 | 11% | 66% |  |
+| 65 | 12% | 55% | Median |
+| 66 | 11% | 43% |  |
+| 67 | 9% | 33% |  |
+| 68 | 8% | 23% |  |
+| 69 | 6% | 16% |  |
+| 70 | 4% | 10% |  |
+| 71 | 3% | 6% |  |
 | 72 | 2% | 3% |  |
 | 73 | 0.9% | 2% |  |
-| 74 | 0.5% | 0.9% |  |
+| 74 | 0.5% | 0.8% |  |
 | 75 | 0.2% | 0.4% |  |
 | 76 | 0.1% | 0.2% |  |
 | 77 | 0% | 0.1% |  |
