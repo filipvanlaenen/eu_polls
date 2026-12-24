@@ -20,14 +20,14 @@ At least one member in **21 countries** have a median of 1 seat or more:
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Progressive Alliance of Socialists and Democrats | EU | 136 | 121 | 116–126 | 115–128 | 113–129 | 111–132 |
 | Partido Socialista Obrero Español | ES | | 20 | 18–23 | 17–24 | 17–24 | 16–25 |
-| Partito Democratico | IT | | 17 | 15–18 | 14–19 | 13–20 | 13–20 |
+| Partito Democratico | IT | | 17 | 15–18 | 15–19 | 14–19 | 13–20 |
 | Sozialdemokratische Partei Deutschlands | DE | | 13 | 12–15 | 11–16 | 11–16 | 10–17 |
 | Parti socialiste–Place Publique | FR | | 11 | 9–13 | 8–13 | 8–13 | 7–14 |
 | Partidul Social Democrat | RO | | 9 | 7–10 | 7–11 | 7–11 | 6–11 |
 | Partido Socialista | PT | | 7 | 6–7 | 5–7 | 5–8 | 5–8 |
 | Sveriges socialdemokratiska arbetareparti | SE | | 6 | 5–6 | 5–6 | 5–6 | 5–7 |
 | Nowa Lewica | PL | | 4 | 3–5 | 0–6 | 0–6 | 0–6 |
-| Progressief Nederland | NL | | 4 | 4 | 4 | 4 | 4 |
+| Progressief Nederland | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Socialdemokraterne | DK | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Suomen Sosialidemokraattinen Puolue | FI | | 4 | 4 | 4 | 4 | 3–5 |
 | Parti Socialiste | BE-FRC | | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -57,30 +57,30 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 108 | 0.1% | 100% |  |
+| 108 | 0% | 100% |  |
 | 109 | 0.1% | 99.9% |  |
 | 110 | 0.2% | 99.8% |  |
 | 111 | 0.4% | 99.6% |  |
 | 112 | 0.7% | 99.2% |  |
-| 113 | 1.2% | 98% |  |
+| 113 | 1.2% | 98.5% |  |
 | 114 | 2% | 97% |  |
 | 115 | 3% | 95% |  |
 | 116 | 4% | 92% |  |
 | 117 | 6% | 88% |  |
-| 118 | 7% | 82% |  |
-| 119 | 9% | 75% |  |
+| 118 | 7% | 83% |  |
+| 119 | 8% | 75% |  |
 | 120 | 9% | 67% |  |
-| 121 | 10% | 57% | Median |
-| 122 | 10% | 47% |  |
-| 123 | 9% | 37% |  |
-| 124 | 8% | 28% |  |
+| 121 | 10% | 58% | Median |
+| 122 | 10% | 48% |  |
+| 123 | 9% | 38% |  |
+| 124 | 8% | 29% |  |
 | 125 | 6% | 21% |  |
-| 126 | 5% | 14% |  |
-| 127 | 4% | 9% |  |
+| 126 | 5% | 15% |  |
+| 127 | 4% | 10% |  |
 | 128 | 2% | 6% |  |
-| 129 | 2% | 3% |  |
+| 129 | 2% | 4% |  |
 | 130 | 0.9% | 2% |  |
-| 131 | 0.5% | 1.0% |  |
+| 131 | 0.5% | 1.1% |  |
 | 132 | 0.3% | 0.5% |  |
 | 133 | 0.1% | 0.2% |  |
 | 134 | 0.1% | 0.1% |  |

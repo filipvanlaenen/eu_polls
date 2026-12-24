@@ -18,15 +18,15 @@ At least one member in **17 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Renew Europe | EU | 77 | 52 | 48–56 | 47–57 | 46–58 | 45–60 |
+| Renew Europe | EU | 77 | 52 | 49–57 | 48–58 | 47–59 | 45–61 |
 | Renaissance–Mouvement démocrate–Horizons | FR | | 8 | 7–10 | 7–11 | 6–11 | 6–12 |
 | Uniunea Salvați România | RO | | 4 | 3–5 | 2–5 | 2–5 | 2–5 |
-| Democraten 66 | NL | | 3 | 3 | 3 | 3 | 3 |
+| Democraten 66 | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Fianna Fáil | IE | | 3 | 2–3 | 2–3 | 1–4 | 1–4 |
 | Freie Demokratische Partei | DE | | 3 | 2–5 | 2–5 | 2–5 | 2–6 |
 | Gibanje Svoboda | SI | | 3 | 3 | 3 | 3–4 | 2–4 |
 | Progresívne Slovensko | SK | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3 | 3 | 3 | 3 |
+| Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Wähler | DE | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
 | Mouvement Réformateur | BE-FRC | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Suomen Keskusta | FI | | 2 | 2 | 2–3 | 2–3 | 2–3 |
@@ -76,26 +76,26 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 43 | 0.1% | 100% |  |
-| 44 | 0.3% | 99.9% |  |
-| 45 | 0.8% | 99.6% |  |
-| 46 | 2% | 98.7% |  |
-| 47 | 4% | 97% |  |
-| 48 | 6% | 93% |  |
-| 49 | 9% | 87% |  |
-| 50 | 11% | 77% |  |
-| 51 | 13% | 66% |  |
-| 52 | 13% | 53% | Median |
-| 53 | 11% | 41% |  |
-| 54 | 9% | 29% |  |
-| 55 | 7% | 20% |  |
-| 56 | 5% | 13% |  |
-| 57 | 3% | 8% |  |
-| 58 | 2% | 4% |  |
-| 59 | 1.2% | 2% |  |
-| 60 | 0.6% | 1.0% |  |
-| 61 | 0.3% | 0.4% |  |
-| 62 | 0.1% | 0.2% |  |
-| 63 | 0% | 0.1% |  |
+| 44 | 0.2% | 99.9% |  |
+| 45 | 0.6% | 99.7% |  |
+| 46 | 1.4% | 99.2% |  |
+| 47 | 3% | 98% |  |
+| 48 | 5% | 95% |  |
+| 49 | 8% | 90% |  |
+| 50 | 10% | 83% |  |
+| 51 | 12% | 72% |  |
+| 52 | 13% | 60% | Median |
+| 53 | 12% | 48% |  |
+| 54 | 11% | 36% |  |
+| 55 | 8% | 25% |  |
+| 56 | 6% | 17% |  |
+| 57 | 4% | 10% |  |
+| 58 | 3% | 6% |  |
+| 59 | 2% | 3% |  |
+| 60 | 0.9% | 2% |  |
+| 61 | 0.4% | 0.8% |  |
+| 62 | 0.2% | 0.3% |  |
+| 63 | 0.1% | 0.1% |  |
 | 64 | 0% | 0% |  |
 | 65 | 0% | 0% |  |
 | 66 | 0% | 0% |  |

@@ -18,11 +18,11 @@ At least one member in **15 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Greens–European Free Alliance | EU | 53 | 41 | 38–44 | 37–45 | 37–46 | 35–48 |
+| Greens–European Free Alliance | EU | 53 | 41 | 38–44 | 37–45 | 36–46 | 35–48 |
 | Bündnis 90/Die Grünen | DE | | 15 | 13–16 | 13–17 | 12–18 | 11–18 |
-| Progressief Nederland | NL | | 4 | 4 | 4 | 4 | 4 |
+| Progressief Nederland | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Die Grünen–Die Grüne Alternative | AT | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
-| Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–4 | 2–5 |
+| Europa Verde | IT | | 3 | 3–4 | 2–5 | 2–5 | 2–5 |
 | Catalunya en Comú–Més–Compromís–Más País–Chunta | ES | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
 | Miljöpartiet de gröna | SE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Možemo! | HR | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -65,20 +65,21 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 34 | 0.2% | 100% |  |
-| 35 | 0.5% | 99.8% |  |
-| 36 | 1.5% | 99.3% |  |
-| 37 | 3% | 98% |  |
-| 38 | 7% | 94% |  |
-| 39 | 11% | 87% |  |
-| 40 | 15% | 76% |  |
-| 41 | 17% | 61% | Median |
-| 42 | 16% | 45% |  |
-| 43 | 12% | 29% |  |
-| 44 | 8% | 16% |  |
-| 45 | 5% | 8% |  |
+| 33 | 0.1% | 100% |  |
+| 34 | 0.2% | 99.9% |  |
+| 35 | 0.8% | 99.7% |  |
+| 36 | 2% | 98.9% |  |
+| 37 | 4% | 97% |  |
+| 38 | 8% | 93% |  |
+| 39 | 12% | 85% |  |
+| 40 | 15% | 73% |  |
+| 41 | 16% | 57% | Median |
+| 42 | 15% | 41% |  |
+| 43 | 11% | 26% |  |
+| 44 | 7% | 15% |  |
+| 45 | 4% | 8% |  |
 | 46 | 2% | 4% |  |
-| 47 | 1.0% | 2% |  |
+| 47 | 0.9% | 2% |  |
 | 48 | 0.4% | 0.7% |  |
 | 49 | 0.2% | 0.3% |  |
 | 50 | 0.1% | 0.1% |  |

@@ -8,7 +8,7 @@ Members registered from **17 countries**:
 
 Last result: **84** seats (General Election of 26 May 2019)
 
-Current median: **96** seats (+12 seats)
+Current median: **95** seats (+11 seats)
 
 At least one member in **15 countries** have a median of 1 seat or more:
 
@@ -18,15 +18,15 @@ At least one member in **15 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Patriots for Europe | EU | 84 | 96 | 92–99 | 91–100 | 90–101 | 88–103 |
+| Patriots for Europe | EU | 84 | 95 | 92–99 | 91–100 | 90–101 | 88–103 |
 | Rassemblement national | FR | | 31 | 28–33 | 28–33 | 28–34 | 27–35 |
 | Vox | ES | | 12 | 11–14 | 10–14 | 10–14 | 10–15 |
 | ANO 2011 | CZ | | 9 | 8–10 | 8–10 | 7–10 | 7–10 |
 | Freiheitliche Partei Österreichs | AT | | 9 | 8–9 | 8–9 | 8–10 | 7–10 |
 | Chega | PT | | 6 | 5–7 | 5–7 | 5–7 | 4–7 |
 | Fidesz–Kereszténydemokrata Néppárt | HU | | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
-| Lega Nord | IT | | 5 | 4–6 | 4–6 | 3–6 | 0–7 |
-| Partij voor de Vrijheid | NL | | 5 | 5 | 5 | 5 | 5 |
+| Lega Nord | IT | | 5 | 4–6 | 4–6 | 3–7 | 0–7 |
+| Partij voor de Vrijheid | NL | | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
 | Vlaams Belang | BE-VLG | | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
 | Ruch Narodowy | PL | | 3 | 2–4 | 2–4 | 2–5 | 2–5 |
 | Dansk Folkeparti | DK | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -53,21 +53,21 @@ The following table shows the probability mass function per seat for the [poll a
 | 85 | 0% | 100% |  |
 | 86 | 0.1% | 100% |  |
 | 87 | 0.2% | 99.9% |  |
-| 88 | 0.4% | 99.8% |  |
-| 89 | 1.0% | 99.3% |  |
+| 88 | 0.5% | 99.7% |  |
+| 89 | 1.1% | 99.3% |  |
 | 90 | 2% | 98% |  |
 | 91 | 4% | 96% |  |
-| 92 | 6% | 92% |  |
-| 93 | 9% | 86% |  |
-| 94 | 12% | 77% |  |
-| 95 | 14% | 64% |  |
-| 96 | 14% | 51% | Median |
-| 97 | 12% | 37% |  |
-| 98 | 10% | 25% |  |
-| 99 | 7% | 15% |  |
+| 92 | 7% | 92% |  |
+| 93 | 10% | 85% |  |
+| 94 | 12% | 75% |  |
+| 95 | 14% | 63% | Median |
+| 96 | 14% | 49% |  |
+| 97 | 12% | 35% |  |
+| 98 | 9% | 23% |  |
+| 99 | 6% | 14% |  |
 | 100 | 4% | 8% |  |
 | 101 | 2% | 4% |  |
-| 102 | 1.1% | 2% |  |
+| 102 | 1.0% | 2% |  |
 | 103 | 0.5% | 0.8% |  |
 | 104 | 0.2% | 0.3% |  |
 | 105 | 0.1% | 0.1% |  |

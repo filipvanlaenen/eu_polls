@@ -8,7 +8,7 @@ Members registered from **18 countries**:
 
 Last result: **1** seats (General Election of 26 May 2019)
 
-Current median: **23** seats (+22 seats)
+Current median: **22** seats (+21 seats)
 
 At least one member in **6 countries** have a median of 1 seat or more:
 
@@ -18,10 +18,10 @@ At least one member in **6 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Parties currently not represented in the EP | EU | 1 | 23 | 18–26 | 16–27 | 15–27 | 14–29 |
+| Parties currently not represented in the EP | EU | 1 | 22 | 17–25 | 15–26 | 14–27 | 13–28 |
 | Nouvelle Énergie [FR] (*) | FR | | 13 | 8–16 | 7–16 | 6–17 | 5–18 |
 | Ελληνική Αριστερή Συμπαράταξη [GR] (*) | GR | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| VooruitCVN [NL] (*) | NL | | 2 | 2 | 2 | 2 | 2 |
+| VooruitCVN [NL] (*) | NL | | 2 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Adelante Andalucía [ES] (*) | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Aontú [IE] (*) | IE | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Suverēnā vara–Apvienība Jaunlatvieši [LV] (*) | LV | | 1 | 1 | 1 | 1 | 1 |
@@ -88,24 +88,24 @@ The following table shows the probability mass function per seat for the [poll a
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0% | 100% |  |
-| 13 | 0.1% | 100% |  |
-| 14 | 0.7% | 99.8% |  |
-| 15 | 2% | 99.1% |  |
-| 16 | 3% | 97% |  |
-| 17 | 3% | 94% |  |
-| 18 | 4% | 91% |  |
-| 19 | 5% | 87% |  |
-| 20 | 7% | 82% |  |
-| 21 | 9% | 75% |  |
-| 22 | 12% | 65% |  |
-| 23 | 14% | 53% | Median |
-| 24 | 13% | 39% |  |
-| 25 | 11% | 25% |  |
-| 26 | 8% | 14% |  |
-| 27 | 4% | 6% |  |
-| 28 | 2% | 2% |  |
-| 29 | 0.5% | 0.6% |  |
+| 12 | 0.2% | 100% |  |
+| 13 | 0.7% | 99.7% |  |
+| 14 | 2% | 99.0% |  |
+| 15 | 3% | 97% |  |
+| 16 | 3% | 95% |  |
+| 17 | 4% | 92% |  |
+| 18 | 5% | 88% |  |
+| 19 | 7% | 82% |  |
+| 20 | 9% | 76% |  |
+| 21 | 11% | 67% |  |
+| 22 | 13% | 55% | Median |
+| 23 | 13% | 42% |  |
+| 24 | 11% | 29% |  |
+| 25 | 8% | 18% |  |
+| 26 | 5% | 9% |  |
+| 27 | 3% | 4% |  |
+| 28 | 0.9% | 1.3% |  |
+| 29 | 0.3% | 0.3% |  |
 | 30 | 0.1% | 0.1% |  |
 | 31 | 0% | 0% |  |
 

@@ -18,14 +18,14 @@ At least one member in **13 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 66 | 62–71 | 61–72 | 60–73 | 59–75 |
+| European United Left–Nordic Green Left | EU | 46 | 66 | 62–70 | 61–72 | 60–73 | 58–75 |
 | La France insoumise | FR | | 17 | 15–20 | 15–21 | 15–22 | 14–22 |
-| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 9–13 | 8–15 |
+| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 9–13 | 8–14 |
 | Die Linke | DE | | 10 | 8–11 | 8–12 | 7–12 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
 | Parti du Travail de Belgique | BE-FRC | | 2 | 2 | 1–3 | 1–3 | 1–3 |
-| Sinistra Italiana | IT | | 2 | 1–3 | 1–3 | 1–3 | 1–4 |
+| Sinistra Italiana | IT | | 2 | 1–3 | 1–3 | 1–3 | 1–3 |
 | Social Democrats | IE | | 2 | 1–3 | 1–3 | 1–3 | 0–3 |
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
 | Vänsterpartiet | SE | | 2 | 2 | 1–2 | 1–2 | 1–2 |
@@ -35,8 +35,8 @@ At least one member in **13 countries** have a median of 1 seat or more:
 | Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
 | Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
 | Partij van de Arbeid van België | BE-VLG | | 1 | 1 | 0–2 | 0–2 | 0–2 |
-| Partij voor de Dieren | NL | | 1 | 1 | 1 | 1 | 1 |
-| Socialistische Partij | NL | | 1 | 1 | 1 | 1 | 1 |
+| Partij voor de Dieren | NL | | 1 | 1 | 0–1 | 0–1 | 0–1 |
+| Socialistische Partij | NL | | 1 | 1 | 0–1 | 0–1 | 0–1 |
 | Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής | GR | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Bloco de Esquerda | PT | | 0 | 0 | 0 | 0 | 0–1 |
 | Coligação Democrática Unitária | PT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -73,28 +73,27 @@ The following table shows the probability mass function per seat for the [poll a
 | 54 | 0% | 100% |  |
 | 55 | 0% | 100% |  |
 | 56 | 0% | 100% |  |
-| 57 | 0.1% | 100% |  |
-| 58 | 0.3% | 99.8% |  |
-| 59 | 0.8% | 99.5% |  |
-| 60 | 2% | 98.8% |  |
-| 61 | 3% | 97% |  |
-| 62 | 5% | 94% |  |
-| 63 | 7% | 89% |  |
-| 64 | 10% | 81% |  |
-| 65 | 11% | 72% |  |
-| 66 | 12% | 60% | Median |
-| 67 | 12% | 48% |  |
-| 68 | 10% | 36% |  |
-| 69 | 9% | 26% |  |
-| 70 | 6% | 18% |  |
-| 71 | 5% | 11% |  |
-| 72 | 3% | 7% |  |
-| 73 | 2% | 4% |  |
-| 74 | 1.0% | 2% |  |
-| 75 | 0.5% | 0.9% |  |
-| 76 | 0.2% | 0.4% |  |
-| 77 | 0.1% | 0.2% |  |
-| 78 | 0% | 0.1% |  |
-| 79 | 0% | 0% |  |
+| 57 | 0.1% | 99.9% |  |
+| 58 | 0.4% | 99.8% |  |
+| 59 | 1.0% | 99.4% |  |
+| 60 | 2% | 98% |  |
+| 61 | 4% | 96% |  |
+| 62 | 6% | 93% |  |
+| 63 | 8% | 87% |  |
+| 64 | 10% | 79% |  |
+| 65 | 12% | 68% |  |
+| 66 | 12% | 56% | Median |
+| 67 | 11% | 44% |  |
+| 68 | 10% | 33% |  |
+| 69 | 8% | 23% |  |
+| 70 | 6% | 15% |  |
+| 71 | 4% | 9% |  |
+| 72 | 2% | 5% |  |
+| 73 | 1.4% | 3% |  |
+| 74 | 0.8% | 1.5% |  |
+| 75 | 0.4% | 0.7% |  |
+| 76 | 0.2% | 0.3% |  |
+| 77 | 0.1% | 0.1% |  |
+| 78 | 0% | 0% |  |
 
 
