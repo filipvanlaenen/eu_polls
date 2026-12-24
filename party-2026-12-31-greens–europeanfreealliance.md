@@ -19,7 +19,7 @@ At least one member in **15 countries** have a median of 1 seat or more:
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Greens–European Free Alliance | EU | 53 | 41 | 38–44 | 37–45 | 37–46 | 35–48 |
-| Bündnis 90/Die Grünen | DE | | 15 | 13–16 | 13–17 | 12–18 | 12–18 |
+| Bündnis 90/Die Grünen | DE | | 15 | 13–16 | 13–17 | 12–18 | 11–18 |
 | Progressief Nederland | NL | | 4 | 4 | 4 | 4 | 4 |
 | Die Grünen–Die Grüne Alternative | AT | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Europa Verde | IT | | 3 | 2–4 | 2–4 | 2–4 | 2–5 |
@@ -34,7 +34,7 @@ At least one member in **15 countries** have a median of 1 seat or more:
 | LIVRE | PT | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | PROGRESĪVIE | LV | | 1 | 1 | 1 | 1 | 1 |
 | Vihreä liitto | FI | | 1 | 1 | 1 | 1–2 | 1–2 |
-| Volt Europa | DE | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
+| Volt Europa | DE | | 1 | 1 | 0–1 | 0–2 | 0–2 |
 | déi gréng | LU | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Alternativet | DK | | 0 | 0 | 0 | 0 | 0 |
 | Bloque Nacionalista Galego–Nós Candidatura Galega | ES | | 0 | 0 | 0–1 | 0–1 | 0–1 |
@@ -65,18 +65,18 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 34 | 0.1% | 100% |  |
+| 34 | 0.2% | 100% |  |
 | 35 | 0.5% | 99.8% |  |
 | 36 | 1.5% | 99.3% |  |
-| 37 | 4% | 98% |  |
+| 37 | 3% | 98% |  |
 | 38 | 7% | 94% |  |
 | 39 | 11% | 87% |  |
 | 40 | 15% | 76% |  |
 | 41 | 17% | 61% | Median |
-| 42 | 16% | 44% |  |
+| 42 | 16% | 45% |  |
 | 43 | 12% | 29% |  |
 | 44 | 8% | 16% |  |
-| 45 | 4% | 8% |  |
+| 45 | 5% | 8% |  |
 | 46 | 2% | 4% |  |
 | 47 | 1.0% | 2% |  |
 | 48 | 0.4% | 0.7% |  |

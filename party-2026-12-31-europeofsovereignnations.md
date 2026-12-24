@@ -8,7 +8,7 @@ Members registered from **11 countries**:
 
 Last result: **25** seats (General Election of 26 May 2019)
 
-Current median: **45** seats (+20 seats)
+Current median: **46** seats (+21 seats)
 
 At least one member in **8 countries** have a median of 1 seat or more:
 
@@ -18,7 +18,7 @@ At least one member in **8 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Europe of Sovereign Nations | EU | 25 | 45 | 43–49 | 42–50 | 41–51 | 39–53 |
+| Europe of Sovereign Nations | EU | 25 | 46 | 43–49 | 42–50 | 41–51 | 39–53 |
 | Alternative für Deutschland | DE | | 27 | 25–29 | 25–29 | 24–30 | 23–30 |
 | Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–7 | 0–8 |
 | Nowa Nadzieja | PL | | 5 | 4–6 | 3–6 | 3–6 | 3–7 |
@@ -54,13 +54,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 37 | 0.1% | 100% |  |
 | 38 | 0.2% | 99.9% |  |
 | 39 | 0.4% | 99.7% |  |
-| 40 | 1.0% | 99.3% |  |
+| 40 | 0.9% | 99.3% |  |
 | 41 | 2% | 98% |  |
 | 42 | 5% | 96% |  |
 | 43 | 10% | 91% |  |
 | 44 | 14% | 81% |  |
-| 45 | 17% | 67% | Median |
-| 46 | 17% | 50% |  |
+| 45 | 17% | 67% |  |
+| 46 | 17% | 50% | Median |
 | 47 | 13% | 33% |  |
 | 48 | 9% | 20% |  |
 | 49 | 5% | 11% |  |

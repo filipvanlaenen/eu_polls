@@ -30,7 +30,7 @@ At least one member in **13 countries** have a median of 1 seat or more:
 | Vasemmistoliitto | FI | | 2 | 2 | 2 | 2 | 2 |
 | Vänsterpartiet | SE | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Ανορθωτικό Κόμμα Εργαζόμενου Λαού | CY | | 2 | 2 | 2 | 2 | 2 |
-| Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1 | 1–2 | 1–2 |
+| Enhedslisten–De Rød-Grønne | DK | | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | Euskal Herria Bildu | ES | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
 | Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
@@ -76,18 +76,18 @@ The following table shows the probability mass function per seat for the [poll a
 | 57 | 0.1% | 100% |  |
 | 58 | 0.3% | 99.8% |  |
 | 59 | 0.8% | 99.5% |  |
-| 60 | 2% | 98.7% |  |
+| 60 | 2% | 98.8% |  |
 | 61 | 3% | 97% |  |
 | 62 | 5% | 94% |  |
-| 63 | 8% | 89% |  |
+| 63 | 7% | 89% |  |
 | 64 | 10% | 81% |  |
-| 65 | 11% | 71% |  |
+| 65 | 11% | 72% |  |
 | 66 | 12% | 60% | Median |
 | 67 | 12% | 48% |  |
 | 68 | 10% | 36% |  |
-| 69 | 8% | 26% |  |
-| 70 | 6% | 17% |  |
-| 71 | 4% | 11% |  |
+| 69 | 9% | 26% |  |
+| 70 | 6% | 18% |  |
+| 71 | 5% | 11% |  |
 | 72 | 3% | 7% |  |
 | 73 | 2% | 4% |  |
 | 74 | 1.0% | 2% |  |
