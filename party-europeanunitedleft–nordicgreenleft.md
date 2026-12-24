@@ -8,19 +8,19 @@ Members registered from **18 countries**:
 
 Last result: **46** seats (General Election of 26 May 2019)
 
-Current median: **65** seats (+19 seats)
+Current median: **66** seats (+20 seats)
 
-At least one member in **12 countries** have a median of 1 seat or more:
+At least one member in **13 countries** have a median of 1 seat or more:
 
-> BE, CY, DE, DK, ES, FI, FR, GR, IE, IT, SE, SI
+> BE, CY, DE, DK, ES, FI, FR, GR, IE, IT, NL, SE, SI
 
 ### Confidence Intervals
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European United Left–Nordic Green Left | EU | 46 | 65 | 61–69 | 60–71 | 59–72 | 57–74 |
+| European United Left–Nordic Green Left | EU | 46 | 66 | 62–71 | 61–72 | 60–73 | 59–75 |
 | La France insoumise | FR | | 17 | 15–20 | 15–21 | 15–22 | 14–22 |
-| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 8–13 | 8–15 |
+| Movimento 5 Stelle | IT | | 11 | 10–13 | 9–13 | 9–13 | 8–15 |
 | Die Linke | DE | | 10 | 8–11 | 8–12 | 7–12 | 7–12 |
 | Sinn Féin | IE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Movimiento Sumar–Izquierda Unida | ES | | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
@@ -35,6 +35,8 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Levica | SI | | 1 | 1 | 1 | 1 | 1–2 |
 | Partei Mensch Klima Tierschutz | DE | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
 | Partij van de Arbeid van België | BE-VLG | | 1 | 1 | 0–2 | 0–2 | 0–2 |
+| Partij voor de Dieren | NL | | 1 | 1 | 1 | 1 | 1 |
+| Socialistische Partij | NL | | 1 | 1 | 1 | 1 | 1 |
 | Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής | GR | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Bloco de Esquerda | PT | | 0 | 0 | 0 | 0 | 0–1 |
 | Coligação Democrática Unitária | PT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -44,11 +46,9 @@ At least one member in **12 countries** have a median of 1 seat or more:
 | Kommunistische Partei Österreichs | AT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Lewica Razem | PL | | 0 | 0–3 | 0–3 | 0–3 | 0–3 |
 | Parti communiste français | FR | | 0 | 0 | 0 | 0 | 0 |
-| Partij voor de Dieren | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Partito della Rifondazione Comunista | IT | | 0 | 0 | 0 | 0 | 0 |
 | Podemos | ES | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Potere al Popolo | IT | | 0 | 0 | 0 | 0 | 0 |
-| Socialistische Partij | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Solidarity–People Before Profit | IE | | 0 | 0 | 0 | 0–1 | 0–1 |
 | déi Lénk | LU | | 0 | 0 | 0 | 0 | 0 |
 | Νέα Αριστερά | GR | | 0 | 0 | 0 | 0 | 0 |
@@ -71,29 +71,30 @@ The following table shows the probability mass function per seat for the [poll a
 | 52 | 0% | 100% |  |
 | 53 | 0% | 100% |  |
 | 54 | 0% | 100% |  |
-| 55 | 0.1% | 100% |  |
-| 56 | 0.2% | 99.9% |  |
-| 57 | 0.6% | 99.6% |  |
-| 58 | 1.3% | 99.1% |  |
-| 59 | 2% | 98% |  |
-| 60 | 4% | 95% |  |
-| 61 | 6% | 91% |  |
-| 62 | 8% | 85% |  |
-| 63 | 10% | 77% |  |
-| 64 | 11% | 66% |  |
-| 65 | 12% | 55% | Median |
-| 66 | 11% | 43% |  |
-| 67 | 9% | 33% |  |
-| 68 | 8% | 23% |  |
-| 69 | 6% | 16% |  |
-| 70 | 4% | 10% |  |
-| 71 | 3% | 6% |  |
-| 72 | 2% | 3% |  |
-| 73 | 0.9% | 2% |  |
-| 74 | 0.5% | 0.8% |  |
-| 75 | 0.2% | 0.4% |  |
-| 76 | 0.1% | 0.2% |  |
-| 77 | 0% | 0.1% |  |
-| 78 | 0% | 0% |  |
+| 55 | 0% | 100% |  |
+| 56 | 0% | 100% |  |
+| 57 | 0.1% | 100% |  |
+| 58 | 0.3% | 99.8% |  |
+| 59 | 0.8% | 99.5% |  |
+| 60 | 2% | 98.7% |  |
+| 61 | 3% | 97% |  |
+| 62 | 5% | 94% |  |
+| 63 | 8% | 89% |  |
+| 64 | 10% | 81% |  |
+| 65 | 11% | 71% |  |
+| 66 | 12% | 60% | Median |
+| 67 | 12% | 48% |  |
+| 68 | 10% | 36% |  |
+| 69 | 8% | 26% |  |
+| 70 | 6% | 17% |  |
+| 71 | 4% | 11% |  |
+| 72 | 3% | 7% |  |
+| 73 | 2% | 4% |  |
+| 74 | 1.0% | 2% |  |
+| 75 | 0.5% | 0.9% |  |
+| 76 | 0.2% | 0.4% |  |
+| 77 | 0.1% | 0.2% |  |
+| 78 | 0% | 0.1% |  |
+| 79 | 0% | 0% |  |
 
 

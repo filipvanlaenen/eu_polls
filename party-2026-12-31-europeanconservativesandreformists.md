@@ -8,7 +8,7 @@ Members registered from **19 countries**:
 
 Last result: **78** seats (General Election of 26 May 2019)
 
-Current median: **82** seats (+4 seats)
+Current median: **80** seats (+2 seats)
 
 At least one member in **18 countries** have a median of 1 seat or more:
 
@@ -18,23 +18,24 @@ At least one member in **18 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European Conservatives and Reformists | EU | 78 | 82 | 78–86 | 77–87 | 76–88 | 74–90 |
-| Fratelli d’Italia | IT | | 23 | 21–25 | 21–25 | 20–26 | 19–27 |
+| European Conservatives and Reformists | EU | 78 | 80 | 76–84 | 76–85 | 75–86 | 73–88 |
+| Fratelli d’Italia | IT | | 23 | 21–25 | 21–26 | 20–26 | 19–27 |
 | Alianța pentru Unirea Românilor | RO | | 14 | 13–15 | 12–15 | 12–15 | 12–16 |
 | Zjednoczona Prawica | PL | | 13 | 10–16 | 10–17 | 9–17 | 8–18 |
-| Juiste Antwoord 2021 | NL | | 4 | 3–6 | 3–6 | 3–6 | 3–6 |
 | Sverigedemokraterna | SE | | 4 | 3–4 | 3–4 | 3–4 | 3–5 |
+| Juiste Antwoord 2021 | NL | | 3 | 3 | 3 | 3 | 3 |
 | Nieuw-Vlaamse Alliantie | BE-VLG | | 3 | 3 | 3–4 | 3–4 | 3–4 |
 | Občanská demokratická strana | CZ | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Perussuomalaiset | FI | | 3 | 3 | 3 | 2–3 | 2–3 |
 | Rozwój Plus | PL | | 3 | 0–4 | 0–4 | 0–4 | 0–5 |
+| Eesti Keskerakond | EE | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Most nezavisnih lista | HR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Ελληνική Λύση | GR | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Alternativ Demokratesch Reformpartei | LU | | 1 | 1 | 1 | 1 | 0–1 |
 | Danmarksdemokraterne | DK | | 1 | 1 | 1 | 1 | 0–1 |
-| Eesti Keskerakond | EE | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| Lietuvos lenkų rinkimų akcija | LT | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Lietuvos valstiečių ir žaliųjų sąjunga | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Nacionalinis Susivienijimas | LT | | 1 | 1 | 1 | 1 | 0–1 |
+| Nacionalinis Susivienijimas | LT | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Nacionālā apvienība „Visu Latvijai!”–„Tēvzemei un Brīvībai/LNNK” | LV | | 1 | 1 | 1 | 1 | 1 |
 | Sloboda a Solidarita | SK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Εθνικό Λαϊκό Μέτωπο | CY | | 1 | 1 | 1 | 1 | 1 |
@@ -46,9 +47,8 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Erakond ERK | EE | | 0 | 0 | 0 | 0 | 0 |
 | Hrvatski suverenisti | HR | | 0 | 0 | 0 | 0 | 0 |
 | Kresťanská únia | SK | | 0 | 0 | 0 | 0 | 0 |
-| Lietuvos lenkų rinkimų akcija | LT | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Partidul Oamenilor Tineri | RO | | 0 | 0 | 0 | 0 | 0 |
-| Staatkundig Gereformeerde Partij | NL | | 0 | 0 | 0 | 0 | 0–1 |
+| Staatkundig Gereformeerde Partij | NL | | 0 | 0 | 0 | 0 | 0 |
 
 ### Probability Mass Function
 
@@ -58,26 +58,26 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 73 | 0.1% | 100% |  |
-| 74 | 0.4% | 99.8% |  |
-| 75 | 0.9% | 99.5% |  |
-| 76 | 2% | 98.5% |  |
-| 77 | 4% | 96% |  |
-| 78 | 6% | 93% | Last Result |
-| 79 | 9% | 86% |  |
-| 80 | 12% | 77% |  |
-| 81 | 13% | 65% |  |
-| 82 | 13% | 52% | Median |
-| 83 | 12% | 39% |  |
-| 84 | 10% | 27% |  |
-| 85 | 7% | 18% |  |
-| 86 | 5% | 11% |  |
-| 87 | 3% | 6% |  |
-| 88 | 2% | 3% |  |
-| 89 | 0.9% | 2% |  |
-| 90 | 0.4% | 0.7% |  |
-| 91 | 0.2% | 0.3% |  |
-| 92 | 0.1% | 0.1% |  |
-| 93 | 0% | 0% |  |
+| 71 | 0% | 100% |  |
+| 72 | 0.2% | 99.9% |  |
+| 73 | 0.5% | 99.8% |  |
+| 74 | 1.3% | 99.3% |  |
+| 75 | 3% | 98% |  |
+| 76 | 5% | 95% |  |
+| 77 | 9% | 90% |  |
+| 78 | 12% | 81% | Last Result |
+| 79 | 14% | 70% |  |
+| 80 | 14% | 56% | Median |
+| 81 | 13% | 42% |  |
+| 82 | 10% | 29% |  |
+| 83 | 8% | 19% |  |
+| 84 | 5% | 11% |  |
+| 85 | 3% | 6% |  |
+| 86 | 2% | 3% |  |
+| 87 | 0.8% | 1.4% |  |
+| 88 | 0.4% | 0.6% |  |
+| 89 | 0.2% | 0.2% |  |
+| 90 | 0.1% | 0.1% |  |
+| 91 | 0% | 0% |  |
 
 

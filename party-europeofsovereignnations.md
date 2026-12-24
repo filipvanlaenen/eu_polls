@@ -8,7 +8,7 @@ Members registered from **11 countries**:
 
 Last result: **25** seats (General Election of 26 May 2019)
 
-Current median: **46** seats (+21 seats)
+Current median: **45** seats (+20 seats)
 
 At least one member in **8 countries** have a median of 1 seat or more:
 
@@ -18,11 +18,11 @@ At least one member in **8 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Europe of Sovereign Nations | EU | 25 | 46 | 43–49 | 42–50 | 41–51 | 40–53 |
+| Europe of Sovereign Nations | EU | 25 | 45 | 43–49 | 42–50 | 41–51 | 39–53 |
 | Alternative für Deutschland | DE | | 27 | 25–29 | 25–29 | 24–30 | 23–30 |
 | Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–7 | 0–8 |
 | Nowa Nadzieja | PL | | 5 | 4–6 | 3–6 | 3–6 | 3–7 |
-| Forum voor Democratie | NL | | 2 | 2–3 | 2–3 | 2–3 | 2–4 |
+| Forum voor Democratie | NL | | 2 | 2 | 2 | 2 | 2 |
 | Mi Hazánk Mozgalom | HU | | 2 | 1–2 | 1–2 | 1–2 | 0–2 |
 | REPUBLIKA | SK | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Svoboda a přímá demokracie | CZ | | 2 | 1–2 | 1–2 | 1–2 | 0–3 |
@@ -51,26 +51,25 @@ The following table shows the probability mass function per seat for the [poll a
 | 34 | 0% | 100% |  |
 | 35 | 0% | 100% |  |
 | 36 | 0% | 100% |  |
-| 37 | 0% | 100% |  |
-| 38 | 0.1% | 99.9% |  |
-| 39 | 0.3% | 99.8% |  |
-| 40 | 0.7% | 99.6% |  |
-| 41 | 2% | 98.9% |  |
-| 42 | 4% | 97% |  |
-| 43 | 8% | 93% |  |
-| 44 | 13% | 84% |  |
-| 45 | 16% | 72% |  |
-| 46 | 17% | 55% | Median |
-| 47 | 14% | 38% |  |
-| 48 | 10% | 24% |  |
-| 49 | 7% | 14% |  |
-| 50 | 4% | 7% |  |
-| 51 | 2% | 4% |  |
-| 52 | 0.9% | 2% |  |
-| 53 | 0.5% | 0.8% |  |
-| 54 | 0.2% | 0.4% |  |
+| 37 | 0.1% | 100% |  |
+| 38 | 0.2% | 99.9% |  |
+| 39 | 0.4% | 99.7% |  |
+| 40 | 1.0% | 99.3% |  |
+| 41 | 2% | 98% |  |
+| 42 | 5% | 96% |  |
+| 43 | 10% | 91% |  |
+| 44 | 14% | 81% |  |
+| 45 | 17% | 67% | Median |
+| 46 | 17% | 50% |  |
+| 47 | 13% | 33% |  |
+| 48 | 9% | 20% |  |
+| 49 | 5% | 11% |  |
+| 50 | 3% | 5% |  |
+| 51 | 1.4% | 3% |  |
+| 52 | 0.7% | 1.3% |  |
+| 53 | 0.3% | 0.6% |  |
+| 54 | 0.2% | 0.2% |  |
 | 55 | 0.1% | 0.1% |  |
-| 56 | 0% | 0.1% |  |
-| 57 | 0% | 0% |  |
+| 56 | 0% | 0% |  |
 
 

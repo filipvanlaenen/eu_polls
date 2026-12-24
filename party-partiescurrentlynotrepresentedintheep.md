@@ -1,26 +1,27 @@
 # Parties currently not represented in the EP
 
-Members registered from **17 countries**:
+Members registered from **18 countries**:
 
-> BE, BG, CY, CZ, DE, EE, ES, FR, GR, HR, IE, IT, LU, LV, NL, SI, SK
+> BE, BG, CY, CZ, DE, EE, ES, FR, GR, HR, IE, IT, LT, LU, LV, NL, SI, SK
 
 ## Seats
 
 Last result: **1** seats (General Election of 26 May 2019)
 
-Current median: **21** seats (+20 seats)
+Current median: **23** seats (+22 seats)
 
-At least one member in **5 countries** have a median of 1 seat or more:
+At least one member in **6 countries** have a median of 1 seat or more:
 
-> ES, FR, GR, IE, LV
+> ES, FR, GR, IE, LV, NL
 
 ### Confidence Intervals
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Parties currently not represented in the EP | EU | 1 | 21 | 16–24 | 14–25 | 13–25 | 12–27 |
+| Parties currently not represented in the EP | EU | 1 | 23 | 18–26 | 16–27 | 15–27 | 14–29 |
 | Nouvelle Énergie [FR] (*) | FR | | 13 | 8–16 | 7–16 | 6–17 | 5–18 |
 | Ελληνική Αριστερή Συμπαράταξη [GR] (*) | GR | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
+| VooruitCVN [NL] (*) | NL | | 2 | 2 | 2 | 2 | 2 |
 | Adelante Andalucía [ES] (*) | ES | | 1 | 0–1 | 0–1 | 0–2 | 0–2 |
 | Aontú [IE] (*) | IE | | 1 | 1 | 1 | 0–1 | 0–1 |
 | Suverēnā vara–Apvienība Jaunlatvieši [LV] (*) | LV | | 1 | 1 | 1 | 1 | 1 |
@@ -41,8 +42,10 @@ At least one member in **5 countries** have a median of 1 seat or more:
 | Independents [IE] (*) | IE | | 0 | 0 | 0 | 0 | 0 |
 | Kommunistesch Partei Lëtzebuerg [LU] (*) | LU | | 0 | 0 | 0 | 0 | 0 |
 | Koos [EE] (*) | EE | | 0 | 0 | 0 | 0 | 0 |
+| Krikščionių sąjunga [LT] (*) | LT | | 0 | 0 | 0 | 0 | 0 |
 | La France humaniste [FR] (*) | FR | | 0 | 0 | 0 | 0 | 0 |
 | Liberté – Fräiheet! [LU] (*) | LU | | 0 | 0 | 0 | 0 | 0 |
+| Lietuva – visų [LT] (*) | LT | | 0 | 0 | 0 | 0 | 0 |
 | Lutte Ouvrière [FR] (*) | FR | | 0 | 0 | 0 | 0 | 0 |
 | Mi, socialisti! [SI] (*) | SI | | 0 | 0 | 0 | 0 | 0 |
 | Mēs mainām noteikumus [LV] (*) | LV | | 0 | 0 | 0 | 0 | 0 |
@@ -84,24 +87,26 @@ The following table shows the probability mass function per seat for the [poll a
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
-| 11 | 0.1% | 100% |  |
-| 12 | 0.7% | 99.8% |  |
-| 13 | 2% | 99.1% |  |
-| 14 | 3% | 97% |  |
-| 15 | 3% | 94% |  |
-| 16 | 4% | 91% |  |
-| 17 | 5% | 87% |  |
-| 18 | 7% | 82% |  |
-| 19 | 9% | 75% |  |
-| 20 | 12% | 65% |  |
-| 21 | 14% | 53% | Median |
-| 22 | 13% | 39% |  |
-| 23 | 11% | 25% |  |
-| 24 | 8% | 14% |  |
-| 25 | 4% | 7% |  |
-| 26 | 2% | 2% |  |
-| 27 | 0.5% | 0.6% |  |
-| 28 | 0.1% | 0.1% |  |
-| 29 | 0% | 0% |  |
+| 11 | 0% | 100% |  |
+| 12 | 0% | 100% |  |
+| 13 | 0.1% | 100% |  |
+| 14 | 0.7% | 99.8% |  |
+| 15 | 2% | 99.1% |  |
+| 16 | 3% | 97% |  |
+| 17 | 3% | 94% |  |
+| 18 | 4% | 91% |  |
+| 19 | 5% | 87% |  |
+| 20 | 7% | 82% |  |
+| 21 | 9% | 75% |  |
+| 22 | 12% | 65% |  |
+| 23 | 14% | 53% | Median |
+| 24 | 13% | 39% |  |
+| 25 | 11% | 25% |  |
+| 26 | 8% | 14% |  |
+| 27 | 4% | 7% |  |
+| 28 | 2% | 2% |  |
+| 29 | 0.5% | 0.6% |  |
+| 30 | 0.1% | 0.1% |  |
+| 31 | 0% | 0% |  |
 
 

@@ -30,7 +30,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 | Slovenska demokratska stranka | SI | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Πλεύση Ελευθερίας | GR | | 1 | 1 | 1–2 | 1–2 | 0–2 |
 | Borgernes Parti | DK | | 0 | 0 | 0 | 0 | 0 |
-| Darbo Partija | LT | | 0 | 0 | 0 | 0 | 0 |
+| Darbo Partija | LT | | 0 | 0 | 0 | 0–1 | 0–1 |
 | Junts per Catalunya | ES | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Komunistická strana Čech a Moravy–Spojení demokraté - Sdružení nezávislých–Stačilo! | CZ | | 0 | 0 | 0 | 0 | 0 |
 | Kotleba–Ľudová strana Naše Slovensko | SK | | 0 | 0 | 0 | 0 | 0 |
@@ -53,13 +53,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 17 | 0.1% | 100% |  |
 | 18 | 0.2% | 99.9% |  |
 | 19 | 0.5% | 99.7% |  |
-| 20 | 1.3% | 99.2% |  |
+| 20 | 1.2% | 99.2% |  |
 | 21 | 3% | 98% |  |
-| 22 | 8% | 94% |  |
-| 23 | 14% | 86% |  |
+| 22 | 8% | 95% |  |
+| 23 | 14% | 87% |  |
 | 24 | 19% | 72% |  |
-| 25 | 19% | 53% | Median |
-| 26 | 15% | 34% |  |
+| 25 | 19% | 54% | Median |
+| 26 | 16% | 35% |  |
 | 27 | 10% | 19% |  |
 | 28 | 5% | 9% |  |
 | 29 | 2% | 3% |  |
