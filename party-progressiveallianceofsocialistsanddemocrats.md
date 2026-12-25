@@ -23,7 +23,7 @@ At least one member in **21 countries** have a median of 1 seat or more:
 | Partito Democratico | IT | | 17 | 15–18 | 15–19 | 14–19 | 13–20 |
 | Sozialdemokratische Partei Deutschlands | DE | | 13 | 12–15 | 11–16 | 11–16 | 10–17 |
 | Parti socialiste–Place Publique | FR | | 12 | 9–13 | 9–13 | 9–14 | 8–15 |
-| Partidul Social Democrat | RO | | 9 | 7–10 | 7–10 | 7–11 | 6–11 |
+| Partidul Social Democrat | RO | | 9 | 7–10 | 7–11 | 7–11 | 6–11 |
 | Partido Socialista | PT | | 7 | 6–7 | 5–7 | 5–8 | 5–8 |
 | Sveriges socialdemokratiska arbetareparti | SE | | 6 | 5–6 | 5–6 | 5–7 | 5–7 |
 | Progressief Nederland | NL | | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
@@ -62,8 +62,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 108 | 0.1% | 99.9% |  |
 | 109 | 0.2% | 99.9% |  |
 | 110 | 0.3% | 99.7% |  |
-| 111 | 0.6% | 99.4% |  |
-| 112 | 1.0% | 98.7% |  |
+| 111 | 0.6% | 99.3% |  |
+| 112 | 1.1% | 98.7% |  |
 | 113 | 2% | 98% |  |
 | 114 | 3% | 96% |  |
 | 115 | 4% | 93% |  |
@@ -75,13 +75,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 121 | 10% | 52% | Median |
 | 122 | 9% | 42% |  |
 | 123 | 8% | 33% |  |
-| 124 | 7% | 25% |  |
-| 125 | 6% | 18% |  |
+| 124 | 7% | 24% |  |
+| 125 | 6% | 17% |  |
 | 126 | 4% | 12% |  |
 | 127 | 3% | 8% |  |
 | 128 | 2% | 5% |  |
 | 129 | 1.2% | 3% |  |
-| 130 | 0.7% | 2% |  |
+| 130 | 0.7% | 1.5% |  |
 | 131 | 0.4% | 0.8% |  |
 | 132 | 0.2% | 0.4% |  |
 | 133 | 0.1% | 0.2% |  |

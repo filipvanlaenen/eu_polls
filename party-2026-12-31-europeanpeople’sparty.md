@@ -91,7 +91,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 155 | 0.9% | 98.9% |  |
 | 156 | 1.4% | 98% |  |
 | 157 | 2% | 97% |  |
-| 158 | 3% | 94% |  |
+| 158 | 3% | 95% |  |
 | 159 | 4% | 91% |  |
 | 160 | 6% | 87% |  |
 | 161 | 7% | 81% |  |
@@ -99,7 +99,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 163 | 9% | 66% |  |
 | 164 | 9% | 57% | Median |
 | 165 | 9% | 48% |  |
-| 166 | 9% | 38% |  |
+| 166 | 9% | 39% |  |
 | 167 | 8% | 30% |  |
 | 168 | 6% | 22% |  |
 | 169 | 5% | 16% |  |
@@ -107,7 +107,7 @@ The following table shows the probability mass function per seat for the [poll a
 | 171 | 3% | 7% |  |
 | 172 | 2% | 4% |  |
 | 173 | 1.1% | 3% |  |
-| 174 | 0.7% | 1.4% |  |
+| 174 | 0.7% | 1.5% |  |
 | 175 | 0.4% | 0.8% |  |
 | 176 | 0.2% | 0.4% |  |
 | 177 | 0.1% | 0.2% |  |
