@@ -8,7 +8,7 @@ Members registered from **17 countries**:
 
 Last result: **84** seats (General Election of 26 May 2019)
 
-Current median: **95** seats (+11 seats)
+Current median: **94** seats (+10 seats)
 
 At least one member in **15 countries** have a median of 1 seat or more:
 
@@ -18,22 +18,22 @@ At least one member in **15 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Patriots for Europe | EU | 84 | 95 | 92–99 | 91–100 | 90–101 | 88–103 |
-| Rassemblement national | FR | | 31 | 28–33 | 28–33 | 28–34 | 27–35 |
+| Patriots for Europe | EU | 84 | 94 | 91–99 | 90–100 | 89–101 | 87–103 |
+| Rassemblement national | FR | | 30 | 28–33 | 28–35 | 27–35 | 26–36 |
 | Vox | ES | | 12 | 11–14 | 10–14 | 10–14 | 10–15 |
 | ANO 2011 | CZ | | 9 | 8–10 | 8–10 | 7–10 | 7–10 |
 | Freiheitliche Partei Österreichs | AT | | 9 | 8–9 | 8–9 | 8–10 | 7–10 |
 | Chega | PT | | 6 | 5–7 | 5–7 | 5–7 | 4–7 |
-| Fidesz–Kereszténydemokrata Néppárt | HU | | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
 | Lega Nord | IT | | 5 | 4–6 | 4–6 | 3–7 | 0–7 |
-| Partij voor de Vrijheid | NL | | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
+| Partij voor de Vrijheid | NL | | 5 | 5 | 4–5 | 4–5 | 4–6 |
+| Fidesz–Kereszténydemokrata Néppárt | HU | | 4 | 4–6 | 3–6 | 3–6 | 3–7 |
 | Vlaams Belang | BE-VLG | | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
-| Ruch Narodowy | PL | | 3 | 2–4 | 2–4 | 2–5 | 2–5 |
+| Ruch Narodowy | PL | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Dansk Folkeparti | DK | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Eesti Konservatiivne Rahvaerakond | EE | | 1 | 1 | 1 | 1 | 1 |
 | Latvija pirmajā vietā | LV | | 1 | 1 | 1 | 1 | 1 |
 | Nemuno aušra | LT | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Φωνή Λογικής | GR | | 1 | 1 | 0–1 | 0–1 | 0–2 |
+| Φωνή Λογικής | GR | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | Chez Nous | BE-FRC | | 0 | 0 | 0 | 0 | 0 |
 | Motoristé sobě | CZ | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Přísaha | CZ | | 0 | 0 | 0 | 0 | 0 |
@@ -50,27 +50,28 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 84 | 0% | 100% | Last Result |
-| 85 | 0% | 100% |  |
-| 86 | 0.1% | 100% |  |
-| 87 | 0.2% | 99.9% |  |
-| 88 | 0.5% | 99.7% |  |
-| 89 | 1.1% | 99.3% |  |
-| 90 | 2% | 98% |  |
-| 91 | 4% | 96% |  |
-| 92 | 7% | 92% |  |
-| 93 | 10% | 85% |  |
-| 94 | 12% | 75% |  |
-| 95 | 14% | 63% | Median |
-| 96 | 14% | 49% |  |
-| 97 | 12% | 35% |  |
-| 98 | 9% | 23% |  |
-| 99 | 6% | 14% |  |
-| 100 | 4% | 8% |  |
+| 85 | 0.1% | 100% |  |
+| 86 | 0.2% | 99.9% |  |
+| 87 | 0.6% | 99.6% |  |
+| 88 | 1.3% | 99.1% |  |
+| 89 | 3% | 98% |  |
+| 90 | 5% | 95% |  |
+| 91 | 7% | 90% |  |
+| 92 | 10% | 83% |  |
+| 93 | 12% | 73% |  |
+| 94 | 13% | 61% | Median |
+| 95 | 12% | 48% |  |
+| 96 | 11% | 36% |  |
+| 97 | 8% | 25% |  |
+| 98 | 6% | 17% |  |
+| 99 | 4% | 10% |  |
+| 100 | 3% | 6% |  |
 | 101 | 2% | 4% |  |
 | 102 | 1.0% | 2% |  |
-| 103 | 0.5% | 0.8% |  |
-| 104 | 0.2% | 0.3% |  |
-| 105 | 0.1% | 0.1% |  |
-| 106 | 0% | 0% |  |
+| 103 | 0.5% | 0.9% |  |
+| 104 | 0.3% | 0.4% |  |
+| 105 | 0.1% | 0.2% |  |
+| 106 | 0% | 0.1% |  |
+| 107 | 0% | 0% |  |
 
 
