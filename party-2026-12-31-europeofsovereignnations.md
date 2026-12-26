@@ -18,13 +18,13 @@ At least one member in **8 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Europe of Sovereign Nations | EU | 25 | 46 | 43–49 | 42–50 | 41–50 | 40–52 |
+| Europe of Sovereign Nations | EU | 25 | 46 | 43–49 | 42–49 | 41–50 | 40–52 |
 | Alternative für Deutschland | DE | | 27 | 25–29 | 25–29 | 24–30 | 23–30 |
 | Futuro Nazionale | IT | | 5 | 4–7 | 4–7 | 4–7 | 0–8 |
 | Nowa Nadzieja | PL | | 4 | 4–5 | 3–6 | 3–6 | 3–6 |
 | Forum voor Democratie | NL | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
 | Mi Hazánk Mozgalom | HU | | 2 | 1–2 | 1–2 | 1–2 | 1–3 |
-| REPUBLIKA | SK | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
+| REPUBLIKA | SK | | 2 | 2–3 | 2–3 | 2–3 | 1–3 |
 | Svoboda a přímá demokracie | CZ | | 2 | 1–2 | 1–2 | 1–2 | 0–3 |
 | Възраждане | BG | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Reconquête | FR | | 0 | 0 | 0 | 0 | 0–5 |
@@ -53,21 +53,21 @@ The following table shows the probability mass function per seat for the [poll a
 | 36 | 0% | 100% |  |
 | 37 | 0% | 100% |  |
 | 38 | 0.1% | 99.9% |  |
-| 39 | 0.3% | 99.8% |  |
+| 39 | 0.3% | 99.9% |  |
 | 40 | 0.8% | 99.6% |  |
 | 41 | 2% | 98.8% |  |
 | 42 | 5% | 97% |  |
 | 43 | 9% | 92% |  |
-| 44 | 14% | 83% |  |
+| 44 | 14% | 82% |  |
 | 45 | 17% | 68% |  |
 | 46 | 17% | 51% | Median |
 | 47 | 14% | 34% |  |
-| 48 | 10% | 20% |  |
-| 49 | 6% | 11% |  |
+| 48 | 9% | 20% |  |
+| 49 | 5% | 10% |  |
 | 50 | 3% | 5% |  |
 | 51 | 1.3% | 2% |  |
-| 52 | 0.6% | 1.0% |  |
-| 53 | 0.3% | 0.4% |  |
+| 52 | 0.5% | 0.9% |  |
+| 53 | 0.2% | 0.4% |  |
 | 54 | 0.1% | 0.2% |  |
 | 55 | 0% | 0.1% |  |
 | 56 | 0% | 0% |  |

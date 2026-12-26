@@ -53,7 +53,7 @@ At least one member in **6 countries** have a median of 1 seat or more:
 | Nezavisna Platforma Sjever [HR] (*) | HR | | 0 | 0 | 0 | 0 | 0 |
 | Nič od tega [SI] (*) | SI | | 0 | 0 | 0 | 0 | 0 |
 | Ora! [IT] (*) | IT | | 0 | 0 | 0 | 0 | 0 |
-| Partidul Naționalist Reformarea României [RO] (*) | RO | | 0 | 0 | 0 | 0–2 | 0–2 |
+| Partidul Naționalist Reformarea României [RO] (*) | RO | | 0 | 0 | 0–1 | 0–2 | 0–2 |
 | Partito Progressista [IT] (*) | IT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Progetto Civico Italia [IT] (*) | IT | | 0 | 0 | 0 | 0 | 0 |
 | Právo Respekt Odbornost [CZ] (*) | CZ | | 0 | 0 | 0 | 0 | 0 |
@@ -94,19 +94,19 @@ The following table shows the probability mass function per seat for the [poll a
 | 14 | 0% | 100% |  |
 | 15 | 0.2% | 100% |  |
 | 16 | 0.8% | 99.8% |  |
-| 17 | 2% | 99.1% |  |
+| 17 | 2% | 99.0% |  |
 | 18 | 4% | 97% |  |
-| 19 | 7% | 93% |  |
-| 20 | 10% | 86% |  |
-| 21 | 12% | 76% |  |
-| 22 | 14% | 63% | Median |
-| 23 | 14% | 50% |  |
-| 24 | 13% | 36% |  |
-| 25 | 10% | 24% |  |
+| 19 | 7% | 92% |  |
+| 20 | 10% | 85% |  |
+| 21 | 13% | 75% |  |
+| 22 | 14% | 62% | Median |
+| 23 | 14% | 49% |  |
+| 24 | 12% | 35% |  |
+| 25 | 10% | 23% |  |
 | 26 | 7% | 13% |  |
 | 27 | 4% | 6% |  |
 | 28 | 2% | 2% |  |
-| 29 | 0.6% | 0.7% |  |
+| 29 | 0.5% | 0.7% |  |
 | 30 | 0.1% | 0.2% |  |
 | 31 | 0% | 0% |  |
 

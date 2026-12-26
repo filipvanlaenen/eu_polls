@@ -24,13 +24,13 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Democraten 66 | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Fianna Fáil | IE | | 3 | 2–3 | 2–3 | 1–4 | 1–4 |
 | Freie Demokratische Partei | DE | | 3 | 2–5 | 2–5 | 2–5 | 2–6 |
-| Gibanje Svoboda | SI | | 3 | 3 | 3 | 3–4 | 2–4 |
+| Gibanje Svoboda | SI | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Progresívne Slovensko | SK | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3–4 | 3–4 | 2–4 | 2–4 |
+| Volkspartij voor Vrijheid en Democratie | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | Freie Wähler | DE | | 2 | 1–2 | 1–3 | 1–3 | 1–3 |
 | Mouvement Réformateur | BE-FRC | | 2 | 2 | 1–2 | 1–2 | 1–2 |
 | Suomen Keskusta | FI | | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
-| Продължаваме промяната | BG | | 2 | 2–3 | 1–3 | 1–3 | 1–3 |
+| Продължаваме промяната | BG | | 2 | 1–3 | 1–3 | 1–3 | 1–3 |
 | Centerpartiet | SE | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
 | Demokratesch Partei | LU | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Eesti Keskerakond | EE | | 1 | 1 | 1 | 1 | 1 |
@@ -48,7 +48,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Centro dešinės sąjunga | LT | | 0 | 0 | 0 | 0 | 0 |
 | Coalición Canaria–Partido Nacionalista Canario | ES | | 0 | 0 | 0 | 0 | 0–1 |
 | Dreptate și Respect în Europa Pentru Toți | RO | | 0 | 0 | 0 | 0 | 0 |
-| Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0 | 0–1 | 0–1 |
+| Euzko Alderdi Jeltzalea/Partido Nacionalista Vasco | ES | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Fokus na bitno | HR | | 0 | 0 | 0 | 0 | 0 |
 | Građansko-liberalni savez | HR | | 0 | 0 | 0 | 0 | 0 |
 | Hrvatska narodna stranka–liberalni demokrati | HR | | 0 | 0 | 0 | 0 | 0 |
@@ -57,7 +57,7 @@ At least one member in **17 countries** have a median of 1 seat or more:
 | Independents | IE | | 0 | 0 | 0 | 0 | 0–1 |
 | Istarski demokratski sabor | HR | | 0 | 0 | 0 | 0 | 0 |
 | Italia Viva | IT | | 0 | 0 | 0 | 0 | 0–3 |
-| Laisvės partija | LT | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| Laisvės partija | LT | | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | Latvijas attīstībai | LV | | 0 | 0 | 0 | 0 | 0 |
 | Liberalerna | SE | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Partito Liberaldemocratico | IT | | 0 | 0 | 0 | 0 | 0 |
@@ -82,21 +82,21 @@ The following table shows the probability mass function per seat for the [poll a
 | 41 | 0.1% | 99.9% |  |
 | 42 | 0.2% | 99.8% |  |
 | 43 | 0.4% | 99.6% |  |
-| 44 | 0.8% | 99.3% |  |
+| 44 | 0.9% | 99.2% |  |
 | 45 | 2% | 98% |  |
 | 46 | 3% | 97% |  |
 | 47 | 5% | 93% |  |
 | 48 | 8% | 88% |  |
 | 49 | 10% | 80% |  |
 | 50 | 12% | 70% |  |
-| 51 | 13% | 58% | Median |
+| 51 | 12% | 58% | Median |
 | 52 | 12% | 46% |  |
 | 53 | 10% | 34% |  |
 | 54 | 8% | 24% |  |
 | 55 | 6% | 16% |  |
 | 56 | 4% | 10% |  |
 | 57 | 3% | 6% |  |
-| 58 | 1.5% | 3% |  |
+| 58 | 2% | 3% |  |
 | 59 | 0.8% | 1.5% |  |
 | 60 | 0.4% | 0.7% |  |
 | 61 | 0.2% | 0.3% |  |

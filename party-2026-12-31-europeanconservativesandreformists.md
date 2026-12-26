@@ -8,7 +8,7 @@ Members registered from **19 countries**:
 
 Last result: **78** seats (General Election of 26 May 2019)
 
-Current median: **81** seats (+3 seats)
+Current median: **82** seats (+4 seats)
 
 At least one member in **18 countries** have a median of 1 seat or more:
 
@@ -18,12 +18,12 @@ At least one member in **18 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European Conservatives and Reformists | EU | 78 | 81 | 78–85 | 77–86 | 76–87 | 74–89 |
+| European Conservatives and Reformists | EU | 78 | 82 | 78–86 | 77–87 | 76–88 | 75–90 |
 | Fratelli d’Italia | IT | | 23 | 21–25 | 21–25 | 20–26 | 19–27 |
 | Zjednoczona Prawica | PL | | 14 | 11–16 | 11–17 | 10–17 | 9–18 |
-| Alianța pentru Unirea Românilor | RO | | 13 | 13–14 | 12–15 | 12–15 | 12–16 |
+| Alianța pentru Unirea Românilor | RO | | 13 | 13–15 | 12–15 | 12–15 | 12–16 |
+| Juiste Antwoord 2021 | NL | | 4 | 3–5 | 3–5 | 3–5 | 3–5 |
 | Sverigedemokraterna | SE | | 4 | 4 | 3–4 | 3–5 | 3–5 |
-| Juiste Antwoord 2021 | NL | | 3 | 3–4 | 3–4 | 3–4 | 3–5 |
 | Nieuw-Vlaamse Alliantie | BE-VLG | | 3 | 3 | 3–4 | 3–4 | 3–4 |
 | Občanská demokratická strana | CZ | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Perussuomalaiset | FI | | 3 | 3 | 3 | 2–3 | 2–3 |
@@ -48,7 +48,7 @@ At least one member in **18 countries** have a median of 1 seat or more:
 | Kresťanská únia | SK | | 0 | 0 | 0 | 0 | 0 |
 | Partidul Oamenilor Tineri | RO | | 0 | 0 | 0 | 0 | 0 |
 | Rozwój Plus | PL | | 0 | 0–3 | 0–4 | 0–4 | 0–5 |
-| Staatkundig Gereformeerde Partij | NL | | 0 | 0 | 0–1 | 0–1 | 0–1 |
+| Staatkundig Gereformeerde Partij | NL | | 0 | 0 | 0 | 0 | 0–1 |
 
 ### Probability Mass Function
 
@@ -59,24 +59,25 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 73 | 0.1% | 100% |  |
-| 74 | 0.4% | 99.8% |  |
-| 75 | 1.0% | 99.5% |  |
-| 76 | 2% | 98% |  |
-| 77 | 4% | 96% |  |
-| 78 | 7% | 92% | Last Result |
-| 79 | 10% | 85% |  |
-| 80 | 13% | 75% |  |
-| 81 | 14% | 62% | Median |
-| 82 | 13% | 48% |  |
-| 83 | 12% | 35% |  |
-| 84 | 9% | 23% |  |
-| 85 | 6% | 14% |  |
-| 86 | 4% | 8% |  |
-| 87 | 2% | 4% |  |
-| 88 | 1.2% | 2% |  |
-| 89 | 0.5% | 0.9% |  |
-| 90 | 0.2% | 0.3% |  |
-| 91 | 0.1% | 0.1% |  |
-| 92 | 0% | 0% |  |
+| 74 | 0.2% | 99.9% |  |
+| 75 | 0.7% | 99.7% |  |
+| 76 | 2% | 99.0% |  |
+| 77 | 3% | 97% |  |
+| 78 | 6% | 94% | Last Result |
+| 79 | 9% | 88% |  |
+| 80 | 12% | 80% |  |
+| 81 | 13% | 68% |  |
+| 82 | 14% | 55% | Median |
+| 83 | 13% | 41% |  |
+| 84 | 10% | 28% |  |
+| 85 | 7% | 18% |  |
+| 86 | 5% | 11% |  |
+| 87 | 3% | 6% |  |
+| 88 | 2% | 3% |  |
+| 89 | 0.8% | 1.3% |  |
+| 90 | 0.3% | 0.5% |  |
+| 91 | 0.1% | 0.2% |  |
+| 92 | 0% | 0.1% |  |
+| 93 | 0% | 0% |  |
 
 

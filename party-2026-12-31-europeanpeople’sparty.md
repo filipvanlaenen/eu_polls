@@ -18,14 +18,14 @@ At least one member in **26 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| European People’s Party | EU | 188 | 164 | 159–170 | 157–171 | 156–173 | 153–175 |
-| Partido Popular | ES | | 22 | 19–23 | 19–24 | 18–24 | 17–25 |
+| European People’s Party | EU | 188 | 164 | 159–170 | 158–171 | 156–172 | 154–175 |
+| Partido Popular | ES | | 22 | 20–24 | 19–24 | 19–25 | 19–26 |
 | Koalicja Obywatelska | PL | | 20 | 18–24 | 17–25 | 17–25 | 16–26 |
 | Christlich Demokratische Union Deutschlands | DE | | 15 | 14–16 | 13–17 | 13–17 | 13–18 |
 | Tisztelet és Szabadság | HU | | 15 | 13–16 | 13–16 | 12–16 | 12–17 |
 | Aliança Democrática | PT | | 6 | 5–6 | 5–7 | 4–7 | 4–7 |
 | Moderata samlingspartiet | SE | | 6 | 5–6 | 5–6 | 4–6 | 4–6 |
-| Partidul Național Liberal | RO | | 6 | 5–7 | 5–7 | 5–8 | 4–8 |
+| Partidul Național Liberal | RO | | 6 | 5–7 | 5–7 | 5–7 | 5–8 |
 | Νέα Δημοκρατία | GR | | 6 | 6–7 | 6–7 | 5–7 | 5–8 |
 | Forza Italia | IT | | 5 | 4–6 | 4–6 | 3–6 | 0–7 |
 | Hrvatska demokratska zajednica | HR | | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
@@ -33,19 +33,19 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Christlich-Soziale Union in Bayern | DE | | 4 | 3–5 | 3–5 | 3–5 | 3–6 |
 | Latvijas Reģionu Apvienība | LV | | 4 | 4 | 4 | 4 | 4 |
 | Österreichische Volkspartei | AT | | 4 | 4–5 | 3–5 | 3–5 | 3–5 |
-| Christen-Democratisch Appèl | NL | | 3 | 3–4 | 2–4 | 2–4 | 2–4 |
+| Christen-Democratisch Appèl | NL | | 3 | 3 | 2–3 | 2–3 | 2–4 |
 | Fine Gael | IE | | 3 | 3–4 | 3–4 | 3–4 | 2–4 |
 | Kansallinen Kokoomus | FI | | 3 | 3 | 2–3 | 2–3 | 2–3 |
 | Partit Nazzjonalista | MT | | 3 | 3 | 3 | 3 | 3 |
-| Slovenska demokratska stranka | SI | | 3 | 2–3 | 2–4 | 2–4 | 2–4 |
+| Slovenska demokratska stranka | SI | | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
 | Граждани за европейско развитие на България | BG | | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
 | Christen-Democratisch en Vlaams | BE-VLG | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Chrëschtlech-Sozial Vollekspartei | LU | | 2 | 2 | 2 | 1–2 | 1–2 |
 | Det Konservative Folkeparti | DK | | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Slovensko | SK | | 2 | 1–2 | 1–2 | 1–2 | 1–3 |
+| Slovensko | SK | | 2 | 2 | 1–2 | 1–2 | 1–3 |
 | Tėvynės sąjunga–Lietuvos krikščionys demokratai | LT | | 2 | 2–3 | 2–3 | 2–3 | 1–3 |
 | Δημοκρατικός Συναγερμός | CY | | 2 | 2 | 2 | 2 | 2 |
-| 50Plus | NL | | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
+| 50Plus | NL | | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | Christlich-Soziale Partei | BE-DEG | | 1 | 1 | 1 | 1 | 1 |
 | Demokrati | SK | | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Erakond Isamaa | EE | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
@@ -53,10 +53,10 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Kresťanskodemokratické hnutie | SK | | 1 | 1 | 1–2 | 0–2 | 0–2 |
 | Kristdemokraterna | SE | | 1 | 1 | 1 | 1–2 | 1–2 |
 | Liberal Alliance | DK | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
-| Демократична България | BG | | 1 | 1–2 | 1–2 | 1–2 | 1–3 |
+| Демократична България | BG | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | BoerBurgerBeweging | NL | | 0 | 0 | 0 | 0 | 0 |
-| ChristenUnie | NL | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| Demokrati | SI | | 0 | 0 | 0 | 0 | 0–1 |
+| ChristenUnie | NL | | 0 | 0 | 0 | 0–1 | 0–1 |
+| Demokrati | SI | | 0 | 0 | 0 | 0 | 0 |
 | Eesti 200 | EE | | 0 | 0 | 0 | 0 | 0 |
 | Erakond Parempoolsed | EE | | 0 | 0 | 0 | 0 | 0–1 |
 | Inicjatywa Polska | PL | | 0 | 0 | 0 | 0 | 0–1 |
@@ -64,7 +64,7 @@ At least one member in **26 countries** have a median of 1 seat or more:
 | Kristillisdemokraatit | FI | | 0 | 0 | 0 | 0 | 0 |
 | Křesťanská a demokratická unie–Československá strana lidová | CZ | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Les Républicains | FR | | 0 | 0 | 0 | 0 | 0 |
-| Magyar Szövetség | SK | | 0 | 0 | 0–1 | 0–1 | 0–1 |
+| Magyar Szövetség | SK | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Noi Moderati | IT | | 0 | 0 | 0 | 0 | 0 |
 | Nova Slovenija–Krščanski demokrati | SI | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Partidul Mișcarea Populară | RO | | 0 | 0 | 0 | 0 | 0 |
@@ -83,34 +83,33 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 150 | 0% | 100% |  |
-| 151 | 0.1% | 99.9% |  |
+| 151 | 0% | 100% |  |
 | 152 | 0.1% | 99.9% |  |
-| 153 | 0.3% | 99.7% |  |
-| 154 | 0.5% | 99.4% |  |
-| 155 | 0.9% | 98.9% |  |
-| 156 | 1.4% | 98% |  |
+| 153 | 0.2% | 99.8% |  |
+| 154 | 0.4% | 99.6% |  |
+| 155 | 0.7% | 99.2% |  |
+| 156 | 1.2% | 98.5% |  |
 | 157 | 2% | 97% |  |
 | 158 | 3% | 95% |  |
-| 159 | 4% | 91% |  |
-| 160 | 6% | 87% |  |
-| 161 | 7% | 81% |  |
-| 162 | 8% | 74% |  |
-| 163 | 9% | 66% |  |
-| 164 | 9% | 57% | Median |
-| 165 | 9% | 48% |  |
+| 159 | 4% | 92% |  |
+| 160 | 6% | 88% |  |
+| 161 | 7% | 83% |  |
+| 162 | 8% | 76% |  |
+| 163 | 9% | 67% |  |
+| 164 | 10% | 58% | Median |
+| 165 | 10% | 48% |  |
 | 166 | 9% | 39% |  |
 | 167 | 8% | 30% |  |
 | 168 | 6% | 22% |  |
-| 169 | 5% | 16% |  |
-| 170 | 4% | 11% |  |
+| 169 | 5% | 15% |  |
+| 170 | 4% | 10% |  |
 | 171 | 3% | 7% |  |
 | 172 | 2% | 4% |  |
-| 173 | 1.1% | 3% |  |
-| 174 | 0.7% | 1.5% |  |
-| 175 | 0.4% | 0.8% |  |
-| 176 | 0.2% | 0.4% |  |
-| 177 | 0.1% | 0.2% |  |
+| 173 | 1.1% | 2% |  |
+| 174 | 0.6% | 1.3% |  |
+| 175 | 0.3% | 0.6% |  |
+| 176 | 0.2% | 0.3% |  |
+| 177 | 0.1% | 0.1% |  |
 | 178 | 0% | 0.1% |  |
 | 179 | 0% | 0% |  |
 | 180 | 0% | 0% |  |

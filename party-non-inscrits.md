@@ -18,7 +18,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 
 | Party | Area | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Non-Inscrits | EU | 32 | 25 | 23–28 | 22–29 | 22–29 | 21–31 |
+| Non-Inscrits | EU | 32 | 25 | 23–28 | 22–29 | 21–29 | 20–31 |
 | Прогресивна България | BG | | 8 | 7–8 | 7–9 | 6–9 | 6–9 |
 | Konfederacja Korony Polskiej | PL | | 5 | 4–6 | 4–6 | 4–7 | 3–7 |
 | Bündnis Sahra Wagenknecht | DE | | 4 | 2–5 | 2–5 | 1–6 | 1–6 |
@@ -30,7 +30,7 @@ At least one member in **7 countries** have a median of 1 seat or more:
 | Κομμουνιστικό Κόμμα Ελλάδας | GR | | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | Πλεύση Ελευθερίας | GR | | 1 | 1–2 | 1–2 | 1–2 | 0–2 |
 | Borgernes Parti | DK | | 0 | 0 | 0 | 0 | 0 |
-| Darbo Partija | LT | | 0 | 0 | 0 | 0–1 | 0–1 |
+| Darbo Partija | LT | | 0 | 0 | 0 | 0 | 0–1 |
 | Junts per Catalunya | ES | | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | Komunistická strana Čech a Moravy–Spojení demokraté - Sdružení nezávislých–Stačilo! | CZ | | 0 | 0 | 0 | 0 | 0 |
 | Kotleba–Ľudová strana Naše Slovensko | SK | | 0 | 0 | 0 | 0 | 0 |
@@ -51,19 +51,19 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 19 | 0.1% | 100% |  |
-| 20 | 0.4% | 99.9% |  |
-| 21 | 2% | 99.5% |  |
-| 22 | 5% | 98% |  |
-| 23 | 11% | 93% |  |
-| 24 | 17% | 82% |  |
-| 25 | 20% | 65% | Median |
-| 26 | 18% | 45% |  |
-| 27 | 13% | 27% |  |
-| 28 | 8% | 14% |  |
-| 29 | 4% | 6% |  |
-| 30 | 1.5% | 2% |  |
-| 31 | 0.5% | 0.6% |  |
-| 32 | 0.1% | 0.2% | Last Result |
+| 20 | 0.5% | 99.9% |  |
+| 21 | 2% | 99.4% |  |
+| 22 | 6% | 97% |  |
+| 23 | 12% | 91% |  |
+| 24 | 17% | 80% |  |
+| 25 | 20% | 63% | Median |
+| 26 | 18% | 43% |  |
+| 27 | 13% | 26% |  |
+| 28 | 7% | 13% |  |
+| 29 | 3% | 5% |  |
+| 30 | 1.3% | 2% |  |
+| 31 | 0.4% | 0.5% |  |
+| 32 | 0.1% | 0.1% | Last Result |
 | 33 | 0% | 0% |  |
 
 
